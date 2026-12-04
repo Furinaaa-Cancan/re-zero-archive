@@ -1,11 +1,24 @@
 # Special illustrations and event artwork
 
-217 images · Page 3 of 3 · [Image folder](../../assets/media/special-art/) · [All categories](../../README.md)
+230 images · Page 3 of 3 · [Image folder](../../assets/media/special-art/) · [All categories](../../README.md)
 
 [1](special-art.md) · [2](special-art-2.md) · 3
 
 | Title | Dimensions | Image | Source | MD5 prefix |
 | --- | ---: | --- | --- | --- |
+| 9 | 4000 × 2667 | [Preview](../../assets/media/special-art/tv-assets-special-4th-premier-9--ab3630d4d9cf.webp) | [Original file](https://re-zero-anime.jp/tv/assets/special-4th/premier/9.webp) · [Page](https://re-zero-anime.jp/tv/special/) | `ab3630d4d9cf` |
+| 9a | 1280 × 853 | [Preview](../../assets/media/special-art/tv-assets-event-report-9a--c0c7771393a7.webp) | [Original file](https://re-zero-anime.jp/tv/assets/event/report/9a.webp) · [Page](https://re-zero-anime.jp/tv/event/tv3.html) | `c0c7771393a7` |
+| 9b | 1280 × 853 | [Preview](../../assets/media/special-art/tv-assets-event-report-9b--126ad0140cfe.webp) | [Original file](https://re-zero-anime.jp/tv/assets/event/report/9b.webp) · [Page](https://re-zero-anime.jp/tv/event/tv3.html) | `126ad0140cfe` |
+| 9c | 1280 × 853 | [Preview](../../assets/media/special-art/tv-assets-event-report-9c--ed4b4b34aa95.webp) | [Original file](https://re-zero-anime.jp/tv/assets/event/report/9c.webp) · [Page](https://re-zero-anime.jp/tv/event/tv3.html) | `ed4b4b34aa95` |
+| Memory Snow · introduction illustration | 1800 × 761 | [Preview](../../assets/media/special-art/memorysnow-images-top-intro-fig2--7a9e57b07cd9.png) | [Original file](https://re-zero-anime.jp/memorysnow/images/top-intro-fig2.png) · [Page](https://re-zero-anime.jp/memorysnow/) | `7a9e57b07cd9` |
+| abema | 640 × 239 | [Preview](../../assets/media/special-art/tv-assets-event-sponsd-abema--36354e81f522.webp) | [Original file](https://re-zero-anime.jp/tv/assets/event/sponsd/abema.webp) · [Page](https://re-zero-anime.jp/tv/event/tv3.html) | `36354e81f522` |
+| bandai | 659 × 643 | [Preview](../../assets/media/special-art/tv-assets-event-sponsd-bandai--79e45c214571.webp) | [Original file](https://re-zero-anime.jp/tv/assets/event/sponsd/bandai.webp) · [Page](https://re-zero-anime.jp/tv/event/tv3.html) | `79e45c214571` |
+| bandai-sp | 1600 × 1560 | [Preview](../../assets/media/special-art/tv-assets-event-sponsd-bandai-sp--0a027768ac02.webp) | [Original file](https://re-zero-anime.jp/tv/assets/event/sponsd/bandai-sp.webp) · [Page](https://re-zero-anime.jp/tv/event/tv3.html) | `0a027768ac02` |
+| bn-daito | 240 × 50 | [Preview](../../assets/media/special-art/tv-assets-event-sponsd-bn-daito--6e2387419f39.webp) | [Original file](https://re-zero-anime.jp/tv/assets/event/sponsd/bn-daito.webp) · [Page](https://re-zero-anime.jp/tv/event/tv3.html) | `6e2387419f39` |
+| bn-fesba | 480 × 230 | [Preview](../../assets/media/special-art/tv-assets-event-sponsd-bn-fesba--ea7f87de6a17.webp) | [Original file](https://re-zero-anime.jp/tv/assets/event/sponsd/bn-fesba.webp?v1) · [Page](https://re-zero-anime.jp/tv/event/tv3.html) | `ea7f87de6a17` |
+| bn-rebirth-fy | 240 × 50 | [Preview](../../assets/media/special-art/tv-assets-event-sponsd-bn-rebirth-fy--f6b0f47b1d0a.webp) | [Original file](https://re-zero-anime.jp/tv/assets/event/sponsd/bn-rebirth-fy.webp) · [Page](https://re-zero-anime.jp/tv/event/tv3.html) | `f6b0f47b1d0a` |
+| bn-weiss-schwarz | 240 × 50 | [Preview](../../assets/media/special-art/tv-assets-event-sponsd-bn-weiss-schwarz--e7170ffadd9c.webp) | [Original file](https://re-zero-anime.jp/tv/assets/event/sponsd/bn-weiss-schwarz.webp) · [Page](https://re-zero-anime.jp/tv/event/tv3.html) | `e7170ffadd9c` |
+| bnf | 1785 × 1257 | [Preview](../../assets/media/special-art/tv-assets-event-tck-bnf--7d5e7838fb76.webp) | [Original file](https://re-zero-anime.jp/tv/assets/event/tck/bnf.webp) · [Page](https://re-zero-anime.jp/tv/event/tv3.html) | `7d5e7838fb76` |
 | bushiroad | 1574 × 306 | [Preview](../../assets/media/special-art/tv-assets-event-sponsd-bushiroad--68ab6764d02b.webp) | [Original file](https://re-zero-anime.jp/tv/assets/event/sponsd/bushiroad.webp) · [Page](https://re-zero-anime.jp/tv/event/tv3.html) | `68ab6764d02b` |
 | bushiroad-cr | 1574 × 434 | [Preview](../../assets/media/special-art/tv-assets-event-sponsd-bushiroad-cr--6223ea5c152f.webp) | [Original file](https://re-zero-anime.jp/tv/assets/event/sponsd/bushiroad-cr.webp) · [Page](https://re-zero-anime.jp/tv/event/tv3.html) | `6223ea5c152f` |
 | daito-giken | 1920 × 1080 | [Preview](../../assets/media/special-art/tv-assets-event-sponsd-daito-giken--c9a3bcb6a444.webp) | [Original file](https://re-zero-anime.jp/tv/assets/event/sponsd/daito-giken.webp) · [Page](https://re-zero-anime.jp/tv/event/tv3.html) | `c9a3bcb6a444` |

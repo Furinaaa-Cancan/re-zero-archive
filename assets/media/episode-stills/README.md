@@ -1,6 +1,6 @@
 # Episode stills
 
-715 original images. Open a filename above to preview it, then choose **Download raw file** to save it.
+719 original images. Open a filename above to preview it, then choose **Download raw file** to save it.
 
 [Titles, dimensions, and sources](../../../catalog/categories/episode-stills.md) · [All categories](../../../README.md)
 

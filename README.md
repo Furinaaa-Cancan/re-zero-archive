@@ -4,7 +4,7 @@ A visual reference library for *Re:ZERO − Starting Life in Another World* (Re:
 
 [Browse all image folders](assets/media/) · [File manifest](catalog/assets.csv) · [Source records](catalog/provenance.csv)
 
-The December 4, 2026 snapshot contains **2,709 unique images (350.3 MiB)** from 123 source pages and 2,772 verified image URLs. Each file retains the bytes and format served by its source.
+The December 4, 2026 snapshot contains **3,247 unique images (559.1 MiB)** from 351 source pages and 3,316 verified image URLs. Each file retains the bytes and format served by its source.
 
 ## Browse and download
 
@@ -12,21 +12,21 @@ Choose a folder below and click a filename to preview the image on GitHub. Use *
 
 | Folder | Files | Title index |
 | --- | ---: | --- |
-| [Character illustrations](assets/media/character-art/) | 78 | [View titles](catalog/categories/character-art.md) |
+| [Character illustrations](assets/media/character-art/) | 96 | [View titles](catalog/categories/character-art.md) |
 | [Character portraits](assets/media/character-portraits/) | 45 | [View titles](catalog/categories/character-portraits.md) |
-| [Key visuals](assets/media/key-visuals/) | 29 | [View titles](catalog/categories/key-visuals.md) |
-| [Logos](assets/media/logos/) | 12 | [View titles](catalog/categories/logos.md) |
-| [Episode stills](assets/media/episode-stills/) | 715 | [View titles](catalog/categories/episode-stills.md) |
-| [Game cards](assets/media/cards/) | 14 | [View titles](catalog/categories/cards.md) |
+| [Key visuals](assets/media/key-visuals/) | 41 | [View titles](catalog/categories/key-visuals.md) |
+| [Logos](assets/media/logos/) | 14 | [View titles](catalog/categories/logos.md) |
+| [Episode stills](assets/media/episode-stills/) | 719 | [View titles](catalog/categories/episode-stills.md) |
+| [Game cards](assets/media/cards/) | 26 | [View titles](catalog/categories/cards.md) |
 | [Official video thumbnails](assets/media/video-thumbnails/) | 163 | [View titles](catalog/categories/video-thumbnails.md) |
-| [Acrylic stands](assets/media/acrylic-stands/) | 3 | [View titles](catalog/categories/acrylic-stands.md) |
-| [Merchandise, tickets, and admission bonuses](assets/media/merchandise/) | 54 | [View titles](catalog/categories/merchandise.md) |
-| [Special illustrations and event artwork](assets/media/special-art/) | 217 | [View titles](catalog/categories/special-art.md) |
+| [Acrylic stands](assets/media/acrylic-stands/) | 5 | [View titles](catalog/categories/acrylic-stands.md) |
+| [Merchandise, tickets, and admission bonuses](assets/media/merchandise/) | 82 | [View titles](catalog/categories/merchandise.md) |
+| [Special illustrations and event artwork](assets/media/special-art/) | 230 | [View titles](catalog/categories/special-art.md) |
 | [Music artwork](assets/media/music-art/) | 71 | [View titles](catalog/categories/music-art.md) |
 | [Blu-ray, DVD, and bonus artwork](assets/media/disc-art/) | 165 | [View titles](catalog/categories/disc-art.md) |
 | [Novel and manga covers](assets/media/book-covers/) | 225 | [View titles](catalog/categories/book-covers.md) |
 | [Character icons](assets/media/character-icons/) | 48 | [View titles](catalog/categories/character-icons.md) |
-| [Publicity images](assets/media/publicity/) | 870 | [View titles](catalog/categories/publicity.md) |
+| [Publicity images](assets/media/publicity/) | 1,317 | [View titles](catalog/categories/publicity.md) |
 | [Character palettes](assets/palettes/) | 48 palettes | [Swatches](assets/palettes/README.md) |
 | [Noto Serif JP](assets/fonts/noto-serif-jp/) | 1 font family | [Font and license](assets/fonts/noto-serif-jp/README.md) |
 
@@ -34,9 +34,9 @@ To download the full collection, choose **Code → Download ZIP** on the reposit
 
 ## Sources and coverage
 
-Episode stills come from the anime's episode previews. Game cards are memory crystals identified in SEGA's public *Lost in Memories* announcements. Acrylic stand images show the merchandise as advertised. Character palettes were sampled from illustrations for reference.
+The stills folder includes TV episode previews and story stills from *The Frozen Bond*. Game cards are memory crystals identified in SEGA's public *Lost in Memories* announcements. Acrylic stand images show the merchandise as advertised. Character palettes were sampled from illustrations for reference.
 
-The collection covers files found on the [TV anime site](https://re-zero-anime.jp/tv/), the film sites for [Memory Snow](https://re-zero-anime.jp/memorysnow/) and [The Frozen Bond](https://re-zero-anime.jp/hyoketsu/), the [novel site](https://re-zero.com/), and the linked SEGA announcements. It does not cover every frame of the anime, unpublished artwork, print production files, or every game card. See the [page inventory](catalog/sources.json), [unavailable image URLs](catalog/download-errors.json), and [category counts](catalog/summary.json).
+The collection covers files found on the [TV anime site](https://re-zero-anime.jp/tv/), the film sites for [Memory Snow](https://re-zero-anime.jp/memorysnow/) and [The Frozen Bond](https://re-zero-anime.jp/hyoketsu/), the [novel site](https://re-zero.com/) and its [news archive](https://re-zero.com/news/), the [Pacific League collaboration](https://re-zero-anime.jp/pl/), the [10th anniversary site's public pages](https://10th.re-zero-anime.jp/), and the linked SEGA announcements, including its [Ram and Rem birthday gallery](https://prtimes.jp/main/html/rd/p/000004302.000005397.html). It does not cover every frame of the anime, unpublished artwork, print production files, or every game card. The anniversary site’s members-only features are outside this snapshot. See the [page inventory](catalog/sources.json), [unavailable image URLs](catalog/download-errors.json), and [category counts](catalog/summary.json).
 
 ## Verify or restore files
 

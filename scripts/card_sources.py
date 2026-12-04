@@ -5,7 +5,30 @@ from urllib.parse import urlsplit
 import re
 from bs4 import BeautifulSoup
 
-RELEASES = (3385, 3449, 3653, 4070, 4303, 4548, 4723, 4829, 4958, 4996)
+RELEASES = (
+    3385,
+    3449,
+    3653,
+    3699,
+    3749,
+    4070,
+    4302,
+    4303,
+    4316,
+    4548,
+    4589,
+    4596,
+    4632,
+    4643,
+    4723,
+    4748,
+    4829,
+    4847,
+    4924,
+    4946,
+    4958,
+    4996,
+)
 
 
 def discover_cards(get, permitted):
@@ -27,19 +50,33 @@ def discover_cards(get, permitted):
                 url = image["src"]
                 if urlsplit(url).hostname != "prcdn.freetls.fastly.net":
                     continue
-                caption = image.find_previous(string=lambda t: t.strip())
-                if not caption or caption.find_next("img") is not image:
-                    continue
-                label = str(caption).strip().lstrip("▲ ").strip()
-                # A short card caption rather than a paragraph mentioning the gacha.
-                if len(label) > 100 or not re.match(
-                    r"^(?:想い出|カスタム)?記憶結晶.{0,3}[「【]", label
-                ):
-                    continue
                 if not re.search(r"/5397/" + str(number) + r"/", url):
                     continue
+                caption = image.find_previous(string=lambda t: t.strip())
+                label = str(caption).strip().lstrip("▲ ").strip()
+                category = "cards"
+                if not (
+                    caption
+                    and caption.find_next("img") is image
+                    and len(label) <= 100
+                    and re.match(
+                        r"^(?:想い出|カスタム|描き下ろし)?記憶結晶.{0,3}[「【]", label
+                    )
+                ):
+                    # In SEGA's birthday gallery the character caption follows the illustration.
+                    if number != 4302:
+                        continue
+                    caption = image.find_next(string=lambda t: t.strip())
+                    if (
+                        not caption
+                        or caption.find_previous("img") is not image
+                        or not str(caption).strip().startswith("▲【")
+                    ):
+                        continue
+                    label = str(caption).strip().lstrip("▲ ")
+                    category = "character-art"
                 found[url] = {
-                    "category": "cards",
+                    "category": category,
                     "title": label.strip("▲ ■\n"),
                     "url": url,
                     "source_page": page,

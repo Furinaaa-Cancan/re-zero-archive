@@ -30,5 +30,13 @@
   {
     "url": "https://re-zero-anime.jp/tv/assets/character/f/48.webp",
     "error": "404 Client Error: Not Found for url: https://re-zero-anime.jp/tv/assets/character/f/48.webp"
+  },
+  {
+    "url": "https://re-zero-anime.jp/tv/assets/top/main-tv5-oa1-sp.webp",
+    "error": "404 Client Error: Not Found for url: https://re-zero-anime.jp/tv/assets/top/main-tv5-oa1-sp.webp"
+  },
+  {
+    "url": "https://re-zero.com/sys/wp-content/uploads/2014/11/QR-269x300.png",
+    "error": "404 Client Error: Not Found for url: https://re-zero.com/sys/wp-content/uploads/2014/11/QR-269x300.png"
   }
 ]

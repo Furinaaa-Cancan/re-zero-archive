@@ -16,9 +16,9 @@ To download the full collection, choose **Code → Download ZIP** on the reposit
 
 ## Sources and coverage
 
-Episode stills come from the anime's episode previews. Game cards are memory crystals identified in SEGA's public *Lost in Memories* announcements. Acrylic stand images show the merchandise as advertised. Character palettes were sampled from illustrations for reference.
+The stills folder includes TV episode previews and story stills from *The Frozen Bond*. Game cards are memory crystals identified in SEGA's public *Lost in Memories* announcements. Acrylic stand images show the merchandise as advertised. Character palettes were sampled from illustrations for reference.
 
-The collection covers files found on the [TV anime site](https://re-zero-anime.jp/tv/), the film sites for [Memory Snow](https://re-zero-anime.jp/memorysnow/) and [The Frozen Bond](https://re-zero-anime.jp/hyoketsu/), the [novel site](https://re-zero.com/), and the linked SEGA announcements. It does not cover every frame of the anime, unpublished artwork, print production files, or every game card. See the [page inventory](catalog/sources.json), [unavailable image URLs](catalog/download-errors.json), and [category counts](catalog/summary.json).
+The collection covers files found on the [TV anime site](https://re-zero-anime.jp/tv/), the film sites for [Memory Snow](https://re-zero-anime.jp/memorysnow/) and [The Frozen Bond](https://re-zero-anime.jp/hyoketsu/), the [novel site](https://re-zero.com/) and its [news archive](https://re-zero.com/news/), the [Pacific League collaboration](https://re-zero-anime.jp/pl/), the [10th anniversary site's public pages](https://10th.re-zero-anime.jp/), and the linked SEGA announcements, including its [Ram and Rem birthday gallery](https://prtimes.jp/main/html/rd/p/000004302.000005397.html). It does not cover every frame of the anime, unpublished artwork, print production files, or every game card. The anniversary site’s members-only features are outside this snapshot. See the [page inventory](catalog/sources.json), [unavailable image URLs](catalog/download-errors.json), and [category counts](catalog/summary.json).
 
 ## Verify or restore files
 

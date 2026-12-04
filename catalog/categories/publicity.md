@@ -1,11 +1,16 @@
 # Publicity images
 
-870 images · Page 1 of 9 · [Image folder](../../assets/media/publicity/) · [All categories](../../README.md)
+1,317 images · Page 1 of 14 · [Image folder](../../assets/media/publicity/) · [All categories](../../README.md)
 
-1 · [2](publicity-2.md) · [3](publicity-3.md) · [4](publicity-4.md) · [5](publicity-5.md) · [6](publicity-6.md) · [7](publicity-7.md) · [8](publicity-8.md) · [9](publicity-9.md)
+1 · [2](publicity-2.md) · [3](publicity-3.md) · [4](publicity-4.md) · [5](publicity-5.md) · [6](publicity-6.md) · [7](publicity-7.md) · [8](publicity-8.md) · [9](publicity-9.md) · [10](publicity-10.md) · [11](publicity-11.md) · [12](publicity-12.md) · [13](publicity-13.md) · [14](publicity-14.md)
 
 | Title | Dimensions | Image | Source | MD5 prefix |
 | --- | ---: | --- | --- | --- |
+| 001_ティザービジュアル_原図 | 800 × 1137 | [Preview](../../assets/media/publicity/novel-news/wp-content-uploads-2015-07-6da11255aa92513f1e5fef751c24b5b61--a04469f0402f.png) | [Original file](https://re-zero.com/wp-content/uploads/2015/07/6da11255aa92513f1e5fef751c24b5b61.png) · [Page](https://re-zero.com/news/page/14/) | `a04469f0402f` |
+| 001_ティザービジュアル_原図 | 211 × 300 | [Preview](../../assets/media/publicity/novel-news/wp-content-uploads-2015-07-6da11255aa92513f1e5fef751c24b5b61-211x300--d677f0c67287.png) | [Original file](https://re-zero.com/wp-content/uploads/2015/07/6da11255aa92513f1e5fef751c24b5b61-211x300.png) · [Page](https://re-zero.com/news/page/14/) | `d677f0c67287` |
+| 001_ティザービジュアル_原図 | 720 × 1024 | [Preview](../../assets/media/publicity/novel-news/wp-content-uploads-2015-07-6da11255aa92513f1e5fef751c24b5b61-720x1024--752dcbd05963.png) | [Original file](https://re-zero.com/wp-content/uploads/2015/07/6da11255aa92513f1e5fef751c24b5b61-720x1024.png) · [Page](https://re-zero.com/news/page/14/) | `752dcbd05963` |
+| 01e897d4a21b3fbdf677d93a76587a5b | 600 × 838 | [Preview](../../assets/media/publicity/novel-news/wp-content-uploads-2018-03-01e897d4a21b3fbdf677d93a76587a5b--4aae3ff24bb9.jpg) | [Original file](https://re-zero.com/wp-content/uploads/2018/03/01e897d4a21b3fbdf677d93a76587a5b.jpg) · [Page](https://re-zero.com/news/page/8/) | `4aae3ff24bb9` |
+| 01e897d4a21b3fbdf677d93a76587a5b-215x300 | 215 × 300 | [Preview](../../assets/media/publicity/novel-news/wp-content-uploads-2018-03-01e897d4a21b3fbdf677d93a76587a5b-215x300--fce8466e684e.jpg) | [Original file](https://re-zero.com/wp-content/uploads/2018/03/01e897d4a21b3fbdf677d93a76587a5b-215x300.jpg) · [Page](https://re-zero.com/news/page/8/) | `fce8466e684e` |
 | 1 | 860 × 517 | [Preview](../../assets/media/publicity/assets-news-200124-p-1-1--89c6aab38320.png) | [Original file](https://re-zero-anime.jp/assets/news/200124-p-1/1.png) · [Page](https://re-zero-anime.jp/hyoketsu/news/) | `89c6aab38320` |
 | 1 | 765 × 473 | [Preview](../../assets/media/publicity/assets-news-200129-p-1-1--500ebf96386d.png) | [Original file](https://re-zero-anime.jp/assets/news/200129-p-1/1.png) · [Page](https://re-zero-anime.jp/hyoketsu/news/) | `500ebf96386d` |
 | 1 | 1000 × 1000 | [Preview](../../assets/media/publicity/assets-news-240227-p-2-1--43209fb46b7a.webp) | [Original file](https://re-zero-anime.jp/assets/news/240227-p-2/1.webp) · [Page](https://re-zero-anime.jp/news/index_16.html) | `43209fb46b7a` |
@@ -101,8 +106,3 @@
 | 200101-tv-1 | 702 × 328 | [Preview](../../assets/media/publicity/tv-assets-news-200101-tv-1--0a35d7823a72.png) | [Original file](https://re-zero-anime.jp/tv/assets/news/200101-tv-1.png) · [Page](https://re-zero-anime.jp/news/index_1.html) | `0a35d7823a72` |
 | 200113-p-1 | 960 × 540 | [Preview](../../assets/media/publicity/assets-news-200113-p-1--2b745e9ff698.jpg) | [Original file](https://re-zero-anime.jp/assets/news/200113-p-1.jpg) · [Page](https://re-zero-anime.jp/news/index_1.html) | `2b745e9ff698` |
 | 200115-tv-1 | 702 × 233 | [Preview](../../assets/media/publicity/tv-assets-news-200115-tv-1--33320fcdf304.jpg) | [Original file](https://re-zero-anime.jp/tv/assets/news/200115-tv-1.jpg) · [Page](https://re-zero-anime.jp/news/index_2.html) | `33320fcdf304` |
-| 200213-p-1 | 765 × 430 | [Preview](../../assets/media/publicity/assets-news-200213-p-1--adae83f742ff.jpg) | [Original file](https://re-zero-anime.jp/assets/news/200213-p-1.jpg) · [Page](https://re-zero-anime.jp/hyoketsu/news/) | `adae83f742ff` |
-| 200304-p-1 | 1280 × 720 | [Preview](../../assets/media/publicity/assets-news-200304-p-1--3e845570b5f6.jpg) | [Original file](https://re-zero-anime.jp/assets/news/200304-p-1.jpg) · [Page](https://re-zero-anime.jp/hyoketsu/news/) | `3e845570b5f6` |
-| 200307-th2-2 | 758 × 523 | [Preview](../../assets/media/publicity/hyoketsu-assets-news-200307-th2-2--d4fc47296d19.jpg) | [Original file](https://re-zero-anime.jp/hyoketsu/assets/news/200307-th2-2.jpg) · [Page](https://re-zero-anime.jp/hyoketsu/news/) | `d4fc47296d19` |
-| 200310-p-1 | 814 × 340 | [Preview](../../assets/media/publicity/assets-news-200310-p-1--f08ec97cae36.jpg) | [Original file](https://re-zero-anime.jp/assets/news/200310-p-1.jpg) · [Page](https://re-zero-anime.jp/news/index_3.html) | `f08ec97cae36` |
-| 200311-tv-1 | 860 × 600 | [Preview](../../assets/media/publicity/tv-assets-news-200311-tv-1--b1fa8932073a.png) | [Original file](https://re-zero-anime.jp/tv/assets/news/200311-tv-1.png) · [Page](https://re-zero-anime.jp/news/index_3.html) | `b1fa8932073a` |

@@ -26,6 +26,7 @@ CAT.mkdir(exist_ok=True)
 CACHE.mkdir(exist_ok=True)
 ANIME = "re-zero-anime.jp"
 NOVEL = "re-zero.com"
+ANNIVERSARY = "10th.re-zero-anime.jp"
 UA = "ReZeroFanArchive/1.0 (+https://github.com/Furinaaa-Cancan/re-zero-archive)"
 LOCAL = threading.local()
 ROBOTS = {}
@@ -49,6 +50,7 @@ SEEDS = [
     )
 ]
 SEEDS += [f"https://{NOVEL}/{p}" for p in ("", "character/", "books/")]
+SEEDS.append(f"https://{ANNIVERSARY}/")
 IMG = re.compile(r"\.(?:png|jpe?g|webp|gif)$", re.I)
 FIELDS = [
     "category",
@@ -140,13 +142,19 @@ def absolute(page, value):
 
 def page_ok(url):
     u = urlsplit(url)
-    if u.query or u.hostname not in (ANIME, NOVEL):
+    if u.query or u.hostname not in (ANIME, NOVEL, ANNIVERSARY):
         return False
+    if u.hostname == ANNIVERSARY:
+        return u.path == "/" or bool(
+            re.fullmatch(r"/s/special/news/(?:list|detail/\d+)", u.path)
+        )
     if u.hostname == NOVEL:
-        return u.path in ("/", "/character/", "/books/")
+        return u.path in ("/", "/character/", "/books/", "/story/") or bool(
+            re.fullmatch(r"/news/(?:\d+/|page/\d+/)?", u.path)
+        )
     return bool(
         re.fullmatch(
-            r"/(?:|(?:books|bddvd|news|tv|hyoketsu|memorysnow)/(?:[\w-]+/)?(?:[\w-]+\.html)?)",
+            r"/(?:|(?:books|bddvd|news|tv|hyoketsu|memorysnow|pl)/(?:[\w-]+/)?(?:[\w-]+\.html)?)",
             u.path,
         )
     )
@@ -166,6 +174,64 @@ def classify(page, url, tag):
         return None
     title = tag.get("alt", "").strip()[:95]
     name = slug(Path(p).stem)
+    if u.hostname == ANNIVERSARY:
+        if not p.startswith("/images/100/"):
+            return None
+        if urlsplit(page).path == "/":
+            return (
+                ("special-art", f"10th anniversary · {title}")
+                if title
+                else ("key-visuals", "10th anniversary · main visual")
+            )
+        heading = tag.find_previous(class_="n-tit")
+        label = heading.get_text(" ", strip=True)[:95] if heading else ""
+        return (
+            "publicity",
+            title or label or f"10th anniversary · news {page.rsplit('/', 1)[-1]}",
+        )
+    if p == "/common/img/header_logo01.png" and u.hostname == NOVEL:
+        return "logos", title or "Re:Zero novel logo"
+    if u.hostname == NOVEL and re.fullmatch(
+        r"/common/img/story/character_img\d+\.png", p
+    ):
+        return "character-art", f"Novel story illustration · {name}"
+    if p == "/pl/assets/top/kv/vis.png":
+        return "key-visuals", "Re:Zero × Pacific League · key visual"
+    if re.fullmatch(r"/pl/assets/top/goods-catch-chara-[lr](?:-sp)?\.png", p):
+        return "character-art", f"Re:Zero × Pacific League · {name}"
+    if p.startswith("/pl/assets/goods/") or p.startswith("/tv/assets/theater/gd/"):
+        if p.startswith("/pl/"):
+            section = tag.find_parent("section")
+            caption = section.select_one(".entry-title") if section else None
+        else:
+            caption = tag.find_previous("p", class_="pre")
+        label = caption.get_text(" ", strip=True) if caption else title or name
+        kind = (
+            "acrylic-stands"
+            if re.search("アクリルスタンド|アクスタ|アクリルフィギュア", label)
+            else "merchandise"
+        )
+        return kind, label.split("\n")[0][:120]
+    if p.startswith("/tv/assets/theater/"):
+        if file == "main.webp":
+            return "key-visuals", "Season 3 theatrical premiere"
+        if file.startswith(("tb", "tk-")):
+            return "merchandise", f"Season 3 theatrical tickets and bonuses · {name}"
+        return "publicity", f"Season 3 theatrical release · {name}"
+    if re.fullmatch(r"/tv/assets/intro/kv\d+\.(?:png|webp)", p):
+        return "key-visuals", f"Season {name[2:]} story key visual"
+    if re.fullmatch(
+        r"/memorysnow/images/(?:main_(?:\d+|all)|top-op-vis(?:-smp)?)\.(?:png|jpg)", p
+    ):
+        return "key-visuals", f"Memory Snow · {name}"
+    if p == "/memorysnow/images/top-intro-fig2.png":
+        return "special-art", "Memory Snow · introduction illustration"
+    if p.startswith("/memorysnow/assets/tieup/"):
+        return "publicity", f"Memory Snow · promotional collaboration {name}"
+    if re.fullmatch(r"/hyoketsu/images/character-fig(?:-sp)?\.png", p):
+        return "character-art", f"The Frozen Bond · {name}"
+    if re.fullmatch(r"/hyoketsu/images/story-fig\d+\.png", p):
+        return "episode-stills", f"The Frozen Bond · story still {name[-1]}"
     if re.search(r"(^|[-_/])logo[-./]", p) and not any(
         t in p
         for t in (
@@ -184,6 +250,12 @@ def classify(page, url, tag):
     ):
         return "logos", title or name
     if u.hostname == NOVEL:
+        if (
+            "/news/" in urlsplit(page).path
+            and "/wp-content/uploads/" in p
+            and tag.find_parent(id="main-content")
+        ):
+            return "publicity", title or name
         section = tag.find_parent("section")
         heading = section.select_one("h2") if section else None
         label = heading.get_text(" ", strip=True) if heading else title or name
@@ -255,29 +327,55 @@ def scrape(page):
         raise ValueError("robots.txt disallows page")
     r = http().get(page, timeout=(7, 25))
     r.raise_for_status()
-    if urlsplit(r.url).hostname not in (ANIME, NOVEL):
+    if urlsplit(r.url).hostname not in (ANIME, NOVEL, ANNIVERSARY):
         raise ValueError("off-site page redirect")
     soup = BeautifulSoup(r.content, "html.parser")
     links = set()
     items = []
     for a in soup.select("a[href]"):
         u = absolute(r.url, a["href"])
+        bits = urlsplit(u)
+        if bits.hostname == ANNIVERSARY and re.fullmatch(r"ima=\d+", bits.query):
+            u = bits._replace(query="").geturl()
         if page_ok(u):
             if u.endswith("/index.html"):
                 u = u[:-10]
             links.add(u)
-    for tag in soup.select("img, a[href]"):
-        raw = tag.get("data-src") or tag.get("src") or tag.get("href")
-        if not raw:
-            continue
-        url = absolute(r.url, raw)
-        if urlsplit(url).hostname not in (ANIME, NOVEL):
-            continue
+
+    def add(url, tag):
+        if urlsplit(url).hostname not in (ANIME, NOVEL, ANNIVERSARY):
+            return
         info = classify(page, url, tag)
         if info:
             items.append(
                 dict(url=url, category=info[0], title=info[1], source_page=page)
             )
+
+    for tag in soup.select("img, picture source, a[href]"):
+        for attr in ("data-src", "src", "href"):
+            if tag.get(attr):
+                add(absolute(r.url, tag[attr]), tag)
+        for attr in ("srcset", "data-srcset"):
+            for entry in tag.get(attr, "").split(","):
+                if entry.strip():
+                    add(absolute(r.url, entry.split()[0]), tag)
+    sheets = {
+        f"https://{NOVEL}/story/": "/common/css/story.css",
+        f"https://{ANIME}/pl/": "/pl/css/style.css",
+    }
+    if page in sheets:
+        for tag in soup.select('link[rel~="stylesheet"][href]'):
+            sheet = absolute(r.url, tag["href"])
+            if (
+                urlsplit(sheet).hostname != urlsplit(page).hostname
+                or urlsplit(sheet).path != sheets[page]
+                or not permitted(sheet)
+            ):
+                continue
+            css = http().get(sheet, timeout=(7, 25))
+            css.raise_for_status()
+            for raw in re.findall(r"url\(\s*['\"]?([^)'\"]+)['\"]?\s*\)", css.text):
+                add(absolute(css.url, raw.strip()), tag)
     return links, items
 
 
@@ -362,7 +460,14 @@ def download(row):
         and " / " in row["title"]
     ):
         key = slug(row["title"].split(" / ")[0]) + "-" + key
-    path = row.get("path") or f"assets/media/{row['category']}/{key}--{md5[:12]}.{ext}"
+    folder = Path("assets/media") / row["category"]
+    if row["category"] == "publicity":
+        host = urlsplit(row["source_page"]).hostname
+        if host == NOVEL:
+            folder /= "novel-news"
+        elif host == ANNIVERSARY:
+            folder /= "anniversary-news"
+    path = row.get("path") or (folder / f"{key}--{md5[:12]}.{ext}").as_posix()
     return dict(
         row, path=path, md5=md5, sha256=sha, width=width, height=height, bytes=len(data)
     ), data
@@ -413,9 +518,9 @@ def run_downloads(rows, collect):
             continue
         pending.append(row)
     # Bounded batches avoid retaining a full site's worth of blobs in memory.
-    with journal.open("a") as log, ThreadPoolExecutor(8) as pool:
-        for start in range(0, len(pending), 32):
-            jobs = [(r, pool.submit(download, r)) for r in pending[start : start + 32]]
+    with journal.open("a") as log, ThreadPoolExecutor(2) as pool:
+        for start in range(0, len(pending), 4):
+            jobs = [(r, pool.submit(download, r)) for r in pending[start : start + 4]]
             for row, job in jobs:
                 try:
                     result, data = job.result()

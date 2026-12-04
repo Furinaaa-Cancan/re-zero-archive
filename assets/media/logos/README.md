@@ -1,6 +1,6 @@
 # Logos
 
-12 original images. Open a filename above to preview it, then choose **Download raw file** to save it.
+14 original images. Open a filename above to preview it, then choose **Download raw file** to save it.
 
 [Titles, dimensions, and sources](../../../catalog/categories/logos.md) · [All categories](../../../README.md)
 

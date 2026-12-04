@@ -1,11 +1,23 @@
 # Key visuals
 
-29 images · Page 1 of 1 · [Image folder](../../assets/media/key-visuals/) · [All categories](../../README.md)
+41 images · Page 1 of 1 · [Image folder](../../assets/media/key-visuals/) · [All categories](../../README.md)
 
 1
 
 | Title | Dimensions | Image | Source | MD5 prefix |
 | --- | ---: | --- | --- | --- |
+| 10th anniversary · main visual | 2400 × 1696 | [Preview](../../assets/media/key-visuals/images-100-373-f99dc6237875292af9bf7bfa3826e--8ffd85e09a98.jpg) | [Original file](https://10th.re-zero-anime.jp/images/100/373/f99dc6237875292af9bf7bfa3826e.jpg) · [Page](https://10th.re-zero-anime.jp/) | `8ffd85e09a98` |
+| Memory Snow · main-1 | 1800 × 1107 | [Preview](../../assets/media/key-visuals/memorysnow-images-main-1--32792072ba4e.jpg) | [Original file](https://re-zero-anime.jp/memorysnow/images/main_1.jpg) · [Page](https://re-zero-anime.jp/memorysnow/) | `32792072ba4e` |
+| Memory Snow · main-2 | 1800 × 1107 | [Preview](../../assets/media/key-visuals/memorysnow-images-main-2--4a5bba109258.png) | [Original file](https://re-zero-anime.jp/memorysnow/images/main_2.png) · [Page](https://re-zero-anime.jp/memorysnow/) | `4a5bba109258` |
+| Memory Snow · main-3 | 1800 × 1107 | [Preview](../../assets/media/key-visuals/memorysnow-images-main-3--ad7a0d59034e.png) | [Original file](https://re-zero-anime.jp/memorysnow/images/main_3.png) · [Page](https://re-zero-anime.jp/memorysnow/) | `ad7a0d59034e` |
+| Memory Snow · main-all | 1800 × 1107 | [Preview](../../assets/media/key-visuals/memorysnow-images-main-all--f2ae65c55907.jpg) | [Original file](https://re-zero-anime.jp/memorysnow/images/main_all.jpg) · [Page](https://re-zero-anime.jp/memorysnow/) | `f2ae65c55907` |
+| Memory Snow · top-op-vis | 1230 × 1080 | [Preview](../../assets/media/key-visuals/memorysnow-images-top-op-vis--6cfc7e03cffc.jpg) | [Original file](https://re-zero-anime.jp/memorysnow/images/top-op-vis.jpg) · [Page](https://re-zero-anime.jp/memorysnow/) | `6cfc7e03cffc` |
+| Memory Snow · top-op-vis-smp | 960 × 1320 | [Preview](../../assets/media/key-visuals/memorysnow-images-top-op-vis-smp--6b55d8bbdb64.png) | [Original file](https://re-zero-anime.jp/memorysnow/images/top-op-vis-smp.png) · [Page](https://re-zero-anime.jp/memorysnow/) | `6b55d8bbdb64` |
+| Re:Zero × Pacific League · key visual | 3000 × 1970 | [Preview](../../assets/media/key-visuals/pl-assets-top-kv-vis--f6a837a6a5b5.png) | [Original file](https://re-zero-anime.jp/pl/assets/top/kv/vis.png) · [Page](https://re-zero-anime.jp/pl/) | `f6a837a6a5b5` |
+| Season 2 story key visual | 580 × 794 | [Preview](../../assets/media/key-visuals/tv-assets-intro-kv2--fe217214ca96.png) | [Original file](https://re-zero-anime.jp/tv/assets/intro/kv2.png) · [Page](https://re-zero-anime.jp/tv/story/tv2.html) | `fe217214ca96` |
+| Season 3 story key visual | 580 × 770 | [Preview](../../assets/media/key-visuals/tv-assets-intro-kv3--3036eace62ea.webp) | [Original file](https://re-zero-anime.jp/tv/assets/intro/kv3.webp?v3) · [Page](https://re-zero-anime.jp/tv/story/tv3.html) | `3036eace62ea` |
+| Season 3 theatrical premiere | 1920 × 2710 | [Preview](../../assets/media/key-visuals/tv-assets-theater-main--d372294e5276.webp) | [Original file](https://re-zero-anime.jp/tv/assets/theater/main.webp) · [Page](https://re-zero-anime.jp/news/index_16.html) | `d372294e5276` |
+| Season 4 story key visual | 580 × 770 | [Preview](../../assets/media/key-visuals/tv-assets-intro-kv4--000525bbc35e.webp) | [Original file](https://re-zero-anime.jp/tv/assets/intro/kv4.webp?v1) · [Page](https://re-zero-anime.jp/tv/story/) | `000525bbc35e` |
 | kv | 580 × 823 | [Preview](../../assets/media/key-visuals/tv-assets-intro-kv--ae599d1ed397.png) | [Original file](https://re-zero-anime.jp/tv/assets/intro/kv.png) · [Page](https://re-zero-anime.jp/tv/story/tv1r.html) | `ae599d1ed397` |
 | kv-tv2-2 | 760 × 1042 | [Preview](../../assets/media/key-visuals/tv-assets-news-kv-tv2-2--3c694e7d1f5e.png) | [Original file](https://re-zero-anime.jp/tv/assets/news/kv-tv2-2.png) · [Page](https://re-zero-anime.jp/news/index_5.html) | `3c694e7d1f5e` |
 | kv-tv3 | 1600 × 2267 | [Preview](../../assets/media/key-visuals/tv-assets-news-kv-tv3--975fa8caf031.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/kv-tv3.webp) · [Page](https://re-zero-anime.jp/news/index_16.html) | `975fa8caf031` |

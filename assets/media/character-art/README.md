@@ -1,6 +1,6 @@
 # Character illustrations
 
-78 original images. Open a filename above to preview it, then choose **Download raw file** to save it.
+96 original images. Open a filename above to preview it, then choose **Download raw file** to save it.
 
 [Titles, dimensions, and sources](../../../catalog/categories/character-art.md) · [All categories](../../../README.md)
 

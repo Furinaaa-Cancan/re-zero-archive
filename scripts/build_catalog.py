@@ -49,12 +49,20 @@ def write_folder_guide(category, rows):
         "",
     ]
     samples = min(3, len(rows))
+    subfolders = Counter((ROOT / r["path"]).parent.relative_to(directory) for r in rows)
+    for folder, count in sorted(subfolders.items()):
+        if folder != Path("."):
+            lines.append(
+                f"- [{folder.name.replace('-', ' ').capitalize()}](./{folder}/) ({count} images)"
+            )
+    if len(subfolders) > 1 or Path(".") not in subfolders:
+        lines.append("")
     for part in range(samples):
         selection = rows[
             part * len(rows) // samples : (part + 1) * len(rows) // samples
         ]
         row = min(selection, key=lambda r: abs(int(r["bytes"]) - 65536))
-        name = md_url(Path(row["path"]).name)
+        name = md_url((ROOT / row["path"]).relative_to(directory).as_posix())
         title = html.escape(row["title"], quote=True)
         lines.append(
             f'<a href="./{name}"><img src="./{name}" alt="{title}" width="160"></a>'
