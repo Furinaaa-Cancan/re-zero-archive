@@ -1,0 +1,550 @@
+{
+  "pages": [
+    {
+      "page": "https://re-zero-anime.jp/",
+      "image_urls": 18
+    },
+    {
+      "page": "https://re-zero-anime.jp/bddvd/",
+      "image_urls": 29
+    },
+    {
+      "page": "https://re-zero-anime.jp/books/",
+      "image_urls": 48
+    },
+    {
+      "page": "https://re-zero-anime.jp/hyoketsu/",
+      "image_urls": 29
+    },
+    {
+      "page": "https://re-zero-anime.jp/memorysnow/",
+      "image_urls": 20
+    },
+    {
+      "page": "https://re-zero-anime.jp/news/",
+      "image_urls": 160
+    },
+    {
+      "page": "https://re-zero-anime.jp/tv/",
+      "image_urls": 18
+    },
+    {
+      "page": "https://re-zero-anime.jp/tv/bluray/",
+      "image_urls": 27
+    },
+    {
+      "page": "https://re-zero-anime.jp/tv/character/",
+      "image_urls": 145
+    },
+    {
+      "page": "https://re-zero-anime.jp/tv/movie/",
+      "image_urls": 9
+    },
+    {
+      "page": "https://re-zero-anime.jp/tv/music/",
+      "image_urls": 8
+    },
+    {
+      "page": "https://re-zero-anime.jp/tv/news/",
+      "image_urls": 158
+    },
+    {
+      "page": "https://re-zero-anime.jp/tv/special/",
+      "image_urls": 84
+    },
+    {
+      "page": "https://re-zero-anime.jp/tv/story/",
+      "image_urls": 228
+    },
+    {
+      "page": "https://re-zero.com/",
+      "image_urls": 46
+    },
+    {
+      "page": "https://re-zero.com/books/",
+      "image_urls": 100
+    },
+    {
+      "page": "https://re-zero.com/character/",
+      "image_urls": 29
+    },
+    {
+      "page": "https://re-zero-anime.jp/books/comic.html",
+      "image_urls": 36
+    },
+    {
+      "page": "https://re-zero-anime.jp/books/mook.html",
+      "image_urls": 7
+    },
+    {
+      "page": "https://re-zero-anime.jp/hyoketsu/bddvd/",
+      "image_urls": 20
+    },
+    {
+      "page": "https://re-zero-anime.jp/hyoketsu/goods/",
+      "image_urls": 13
+    },
+    {
+      "page": "https://re-zero-anime.jp/hyoketsu/music/",
+      "image_urls": 3
+    },
+    {
+      "page": "https://re-zero-anime.jp/hyoketsu/news/",
+      "image_urls": 54
+    },
+    {
+      "page": "https://re-zero-anime.jp/hyoketsu/novelty/",
+      "image_urls": 9
+    },
+    {
+      "page": "https://re-zero-anime.jp/hyoketsu/ticket/",
+      "image_urls": 11
+    },
+    {
+      "page": "https://re-zero-anime.jp/memorysnow/bddvd/",
+      "image_urls": 21
+    },
+    {
+      "page": "https://re-zero-anime.jp/memorysnow/music/",
+      "image_urls": 4
+    },
+    {
+      "page": "https://re-zero-anime.jp/memorysnow/news/",
+      "image_urls": 158
+    },
+    {
+      "page": "https://re-zero-anime.jp/memorysnow/novelty/",
+      "image_urls": 7
+    },
+    {
+      "page": "https://re-zero-anime.jp/memorysnow/ticket/",
+      "image_urls": 10
+    },
+    {
+      "page": "https://re-zero-anime.jp/news/index_28.html",
+      "image_urls": 17
+    },
+    {
+      "page": "https://re-zero-anime.jp/tv/bluray/tv1r.html",
+      "image_urls": 8
+    },
+    {
+      "page": "https://re-zero-anime.jp/tv/bluray/tv2.html",
+      "image_urls": 34
+    },
+    {
+      "page": "https://re-zero-anime.jp/tv/bluray/tv3.html",
+      "image_urls": 26
+    },
+    {
+      "page": "https://re-zero-anime.jp/tv/event/",
+      "image_urls": 52
+    },
+    {
+      "page": "https://re-zero-anime.jp/tv/movie/tv1r.html",
+      "image_urls": 4
+    },
+    {
+      "page": "https://re-zero-anime.jp/tv/movie/tv2.html",
+      "image_urls": 10
+    },
+    {
+      "page": "https://re-zero-anime.jp/tv/movie/tv3.html",
+      "image_urls": 9
+    },
+    {
+      "page": "https://re-zero-anime.jp/tv/music/tv1r.html",
+      "image_urls": 7
+    },
+    {
+      "page": "https://re-zero-anime.jp/tv/music/tv2.html",
+      "image_urls": 48
+    },
+    {
+      "page": "https://re-zero-anime.jp/tv/music/tv3.html",
+      "image_urls": 9
+    },
+    {
+      "page": "https://re-zero-anime.jp/tv/news/index_28.html",
+      "image_urls": 15
+    },
+    {
+      "page": "https://re-zero-anime.jp/tv/onair/",
+      "image_urls": 3
+    },
+    {
+      "page": "https://re-zero-anime.jp/tv/special/tv3.html",
+      "image_urls": 114
+    },
+    {
+      "page": "https://re-zero-anime.jp/tv/staffcast/",
+      "image_urls": 1
+    },
+    {
+      "page": "https://re-zero-anime.jp/tv/story/tv1r.html",
+      "image_urls": 159
+    },
+    {
+      "page": "https://re-zero-anime.jp/tv/story/tv2.html",
+      "image_urls": 199
+    },
+    {
+      "page": "https://re-zero-anime.jp/tv/story/tv3.html",
+      "image_urls": 183
+    },
+    {
+      "page": "https://re-zero-anime.jp/tv/theater/",
+      "image_urls": 1
+    },
+    {
+      "page": "https://re-zero-anime.jp/hyoketsu/news/3.html",
+      "image_urls": 36
+    },
+    {
+      "page": "https://re-zero-anime.jp/news/index_27.html",
+      "image_urls": 43
+    },
+    {
+      "page": "https://re-zero-anime.jp/tv/event/tv3.html",
+      "image_urls": 47
+    },
+    {
+      "page": "https://re-zero-anime.jp/tv/news/index_27.html",
+      "image_urls": 26
+    },
+    {
+      "page": "https://re-zero-anime.jp/tv/onair/tv1r.html",
+      "image_urls": 1
+    },
+    {
+      "page": "https://re-zero-anime.jp/tv/onair/tv2.html",
+      "image_urls": 3
+    },
+    {
+      "page": "https://re-zero-anime.jp/tv/onair/tv3.html",
+      "image_urls": 3
+    },
+    {
+      "page": "https://re-zero-anime.jp/tv/staffcast/tv1r.html",
+      "image_urls": 1
+    },
+    {
+      "page": "https://re-zero-anime.jp/tv/staffcast/tv2.html",
+      "image_urls": 1
+    },
+    {
+      "page": "https://re-zero-anime.jp/tv/staffcast/tv3.html",
+      "image_urls": 1
+    },
+    {
+      "page": "https://re-zero-anime.jp/hyoketsu/news/2.html",
+      "image_urls": 35
+    },
+    {
+      "page": "https://re-zero-anime.jp/news/index_26.html",
+      "image_urls": 41
+    },
+    {
+      "page": "https://re-zero-anime.jp/tv/news/index_26.html",
+      "image_urls": 35
+    },
+    {
+      "page": "https://re-zero-anime.jp/hyoketsu/news/1.html",
+      "image_urls": 26
+    },
+    {
+      "page": "https://re-zero-anime.jp/news/index_25.html",
+      "image_urls": 28
+    },
+    {
+      "page": "https://re-zero-anime.jp/tv/news/index_25.html",
+      "image_urls": 32
+    },
+    {
+      "page": "https://re-zero-anime.jp/news/index_24.html",
+      "image_urls": 49
+    },
+    {
+      "page": "https://re-zero-anime.jp/tv/news/index_24.html",
+      "image_urls": 33
+    },
+    {
+      "page": "https://re-zero-anime.jp/news/index_23.html",
+      "image_urls": 24
+    },
+    {
+      "page": "https://re-zero-anime.jp/tv/news/index_23.html",
+      "image_urls": 32
+    },
+    {
+      "page": "https://re-zero-anime.jp/news/index_22.html",
+      "image_urls": 53
+    },
+    {
+      "page": "https://re-zero-anime.jp/tv/news/index_22.html",
+      "image_urls": 25
+    },
+    {
+      "page": "https://re-zero-anime.jp/news/index_21.html",
+      "image_urls": 35
+    },
+    {
+      "page": "https://re-zero-anime.jp/tv/news/index_21.html",
+      "image_urls": 52
+    },
+    {
+      "page": "https://re-zero-anime.jp/news/index_20.html",
+      "image_urls": 23
+    },
+    {
+      "page": "https://re-zero-anime.jp/tv/news/index_20.html",
+      "image_urls": 31
+    },
+    {
+      "page": "https://re-zero-anime.jp/news/index_19.html",
+      "image_urls": 55
+    },
+    {
+      "page": "https://re-zero-anime.jp/tv/news/index_19.html",
+      "image_urls": 21
+    },
+    {
+      "page": "https://re-zero-anime.jp/news/index_18.html",
+      "image_urls": 29
+    },
+    {
+      "page": "https://re-zero-anime.jp/tv/news/index_18.html",
+      "image_urls": 59
+    },
+    {
+      "page": "https://re-zero-anime.jp/news/index_17.html",
+      "image_urls": 40
+    },
+    {
+      "page": "https://re-zero-anime.jp/tv/news/index_17.html",
+      "image_urls": 24
+    },
+    {
+      "page": "https://re-zero-anime.jp/news/index_16.html",
+      "image_urls": 27
+    },
+    {
+      "page": "https://re-zero-anime.jp/tv/news/index_16.html",
+      "image_urls": 34
+    },
+    {
+      "page": "https://re-zero-anime.jp/news/index_15.html",
+      "image_urls": 46
+    },
+    {
+      "page": "https://re-zero-anime.jp/tv/news/index_15.html",
+      "image_urls": 26
+    },
+    {
+      "page": "https://re-zero-anime.jp/news/index_14.html",
+      "image_urls": 35
+    },
+    {
+      "page": "https://re-zero-anime.jp/tv/news/index_14.html",
+      "image_urls": 47
+    },
+    {
+      "page": "https://re-zero-anime.jp/news/index_13.html",
+      "image_urls": 29
+    },
+    {
+      "page": "https://re-zero-anime.jp/tv/news/index_13.html",
+      "image_urls": 28
+    },
+    {
+      "page": "https://re-zero-anime.jp/news/index_12.html",
+      "image_urls": 21
+    },
+    {
+      "page": "https://re-zero-anime.jp/tv/news/index_12.html",
+      "image_urls": 27
+    },
+    {
+      "page": "https://re-zero-anime.jp/news/index_11.html",
+      "image_urls": 21
+    },
+    {
+      "page": "https://re-zero-anime.jp/tv/news/index_11.html",
+      "image_urls": 19
+    },
+    {
+      "page": "https://re-zero-anime.jp/news/index_10.html",
+      "image_urls": 22
+    },
+    {
+      "page": "https://re-zero-anime.jp/tv/news/index_10.html",
+      "image_urls": 20
+    },
+    {
+      "page": "https://re-zero-anime.jp/news/index_9.html",
+      "image_urls": 22
+    },
+    {
+      "page": "https://re-zero-anime.jp/tv/news/index_9.html",
+      "image_urls": 21
+    },
+    {
+      "page": "https://re-zero-anime.jp/news/index_8.html",
+      "image_urls": 33
+    },
+    {
+      "page": "https://re-zero-anime.jp/tv/news/index_8.html",
+      "image_urls": 20
+    },
+    {
+      "page": "https://re-zero-anime.jp/news/index_7.html",
+      "image_urls": 18
+    },
+    {
+      "page": "https://re-zero-anime.jp/tv/news/index_7.html",
+      "image_urls": 31
+    },
+    {
+      "page": "https://re-zero-anime.jp/news/index_6.html",
+      "image_urls": 21
+    },
+    {
+      "page": "https://re-zero-anime.jp/tv/news/index_6.html",
+      "image_urls": 17
+    },
+    {
+      "page": "https://re-zero-anime.jp/news/index_5.html",
+      "image_urls": 21
+    },
+    {
+      "page": "https://re-zero-anime.jp/tv/news/index_5.html",
+      "image_urls": 19
+    },
+    {
+      "page": "https://re-zero-anime.jp/news/index_4.html",
+      "image_urls": 23
+    },
+    {
+      "page": "https://re-zero-anime.jp/tv/news/index_4.html",
+      "image_urls": 16
+    },
+    {
+      "page": "https://re-zero-anime.jp/news/index_3.html",
+      "image_urls": 43
+    },
+    {
+      "page": "https://re-zero-anime.jp/tv/news/index_3.html",
+      "image_urls": 24
+    },
+    {
+      "page": "https://re-zero-anime.jp/news/index_2.html",
+      "image_urls": 24
+    },
+    {
+      "page": "https://re-zero-anime.jp/tv/news/index_2.html",
+      "image_urls": 19
+    },
+    {
+      "page": "https://re-zero-anime.jp/news/index_1.html",
+      "image_urls": 22
+    },
+    {
+      "page": "https://re-zero-anime.jp/tv/news/index_1.html",
+      "image_urls": 24
+    },
+    {
+      "page": "https://prtimes.jp/main/html/rd/p/000003385.000005397.html",
+      "image_urls": 0
+    },
+    {
+      "page": "https://prtimes.jp/main/html/rd/p/000003449.000005397.html",
+      "image_urls": 0
+    },
+    {
+      "page": "https://prtimes.jp/main/html/rd/p/000003653.000005397.html",
+      "image_urls": 0
+    },
+    {
+      "page": "https://prtimes.jp/main/html/rd/p/000004070.000005397.html",
+      "image_urls": 0
+    },
+    {
+      "page": "https://prtimes.jp/main/html/rd/p/000004303.000005397.html",
+      "image_urls": 2
+    },
+    {
+      "page": "https://prtimes.jp/main/html/rd/p/000004548.000005397.html",
+      "image_urls": 1
+    },
+    {
+      "page": "https://prtimes.jp/main/html/rd/p/000004723.000005397.html",
+      "image_urls": 3
+    },
+    {
+      "page": "https://prtimes.jp/main/html/rd/p/000004829.000005397.html",
+      "image_urls": 2
+    },
+    {
+      "page": "https://prtimes.jp/main/html/rd/p/000004958.000005397.html",
+      "image_urls": 4
+    },
+    {
+      "page": "https://prtimes.jp/main/html/rd/p/000004996.000005397.html",
+      "image_urls": 2
+    }
+  ],
+  "page_errors": [
+    {
+      "page": "https://re-zero-anime.jp/bddvd/hyoketsu/",
+      "error": "404 Client Error: Not Found for url: https://re-zero-anime.jp/bddvd/hyoketsu/"
+    },
+    {
+      "page": "https://re-zero-anime.jp/bddvd/memorysnow/",
+      "error": "404 Client Error: Not Found for url: https://re-zero-anime.jp/bddvd/memorysnow/"
+    },
+    {
+      "page": "https://re-zero-anime.jp/bddvd/tv/",
+      "error": "404 Client Error: Not Found for url: https://re-zero-anime.jp/bddvd/tv/"
+    },
+    {
+      "page": "https://re-zero-anime.jp/books/hyoketsu/",
+      "error": "404 Client Error: Not Found for url: https://re-zero-anime.jp/books/hyoketsu/"
+    },
+    {
+      "page": "https://re-zero-anime.jp/books/memorysnow/",
+      "error": "404 Client Error: Not Found for url: https://re-zero-anime.jp/books/memorysnow/"
+    },
+    {
+      "page": "https://re-zero-anime.jp/books/tv/",
+      "error": "404 Client Error: Not Found for url: https://re-zero-anime.jp/books/tv/"
+    },
+    {
+      "page": "https://re-zero-anime.jp/memorysnow/hyoketsu/",
+      "error": "404 Client Error: Not Found for url: https://re-zero-anime.jp/memorysnow/hyoketsu/"
+    },
+    {
+      "page": "https://re-zero-anime.jp/memorysnow/tv/",
+      "error": "404 Client Error: Not Found for url: https://re-zero-anime.jp/memorysnow/tv/"
+    },
+    {
+      "page": "https://re-zero-anime.jp/memorysnow/tv2/",
+      "error": "404 Client Error: Not Found for url: https://re-zero-anime.jp/memorysnow/tv2/"
+    },
+    {
+      "page": "https://re-zero-anime.jp/news/hyoketsu/",
+      "error": "404 Client Error: Not Found for url: https://re-zero-anime.jp/news/hyoketsu/"
+    },
+    {
+      "page": "https://re-zero-anime.jp/news/memorysnow/",
+      "error": "404 Client Error: Not Found for url: https://re-zero-anime.jp/news/memorysnow/"
+    },
+    {
+      "page": "https://re-zero-anime.jp/news/tv/",
+      "error": "404 Client Error: Not Found for url: https://re-zero-anime.jp/news/tv/"
+    },
+    {
+      "page": "https://re-zero-anime.jp/tv/special/cmt-cast.html",
+      "error": "404 Client Error: Not Found for url: https://re-zero-anime.jp/tv/special/cmt-cast.html"
+    }
+  ]
+}

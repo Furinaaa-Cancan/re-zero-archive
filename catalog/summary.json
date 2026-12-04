@@ -1,0 +1,26 @@
+{
+  "unique_images": 2709,
+  "image_bytes": 367277935,
+  "distinct_asset_urls": 2772,
+  "source_pages_read": 123,
+  "source_page_errors": 13,
+  "image_errors": 8,
+  "character_palettes": 48,
+  "categories": {
+    "acrylic-stands": 3,
+    "book-covers": 225,
+    "cards": 14,
+    "character-art": 78,
+    "character-icons": 48,
+    "character-portraits": 45,
+    "disc-art": 165,
+    "episode-stills": 715,
+    "key-visuals": 29,
+    "logos": 12,
+    "merchandise": 54,
+    "music-art": 71,
+    "publicity": 870,
+    "special-art": 217,
+    "video-thumbnails": 163
+  }
+}

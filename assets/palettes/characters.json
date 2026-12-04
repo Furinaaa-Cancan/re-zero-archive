@@ -1,0 +1,626 @@
+[
+  {
+    "name": "Al / アル",
+    "colors": [
+      "#655E5F",
+      "#EBC283",
+      "#F2E9CE",
+      "#CEA679",
+      "#E7CFAC",
+      "#F7F1DD"
+    ],
+    "source_md5": "54f0b279aabdf91f8f8cca84e85e293a",
+    "source_url": "https://re-zero-anime.jp/tv/assets/character/c/16c.webp"
+  },
+  {
+    "name": "Anastasia Hoshin / アナスタシア・ホーシン",
+    "colors": [
+      "#FBFBFB",
+      "#F1D7E8",
+      "#D2AED0",
+      "#F3EFF1",
+      "#FBF7FB",
+      "#FDF2EC"
+    ],
+    "source_md5": "e530e93b5edba62e1da0bdcec79223fc",
+    "source_url": "https://re-zero-anime.jp/tv/assets/character/c/13c.webp"
+  },
+  {
+    "name": "Beatrice / ベアトリス / 碧翠丝",
+    "colors": [
+      "#F2D1E7",
+      "#C03C6F",
+      "#FDF5E7",
+      "#F5A0CB",
+      "#D695AF",
+      "#F5EFE8"
+    ],
+    "source_md5": "33945cda09a927ef2f63ce10c4062063",
+    "source_url": "https://re-zero-anime.jp/tv/assets/character/c/6a.webp"
+  },
+  {
+    "name": "Capella Emerada Lugunica / カペラ・エメラダ・ルグニカ",
+    "colors": [
+      "#473B44",
+      "#3C3239",
+      "#B97EA1",
+      "#FFF2E5",
+      "#F2DCB8",
+      "#61445F"
+    ],
+    "source_md5": "65304a0e07e313f055fce2a39578d818",
+    "source_url": "https://re-zero-anime.jp/tv/assets/character/c/40b.webp"
+  },
+  {
+    "name": "Carmilla / カーミラ",
+    "colors": [
+      "#F2F2F2",
+      "#BBF4B4",
+      "#CC7E7E",
+      "#DFD4CC",
+      "#B8F4B2",
+      "#F5F5F5"
+    ],
+    "source_md5": "4a9ced0d197888d9f0f08e69b443077d",
+    "source_url": "https://re-zero-anime.jp/tv/assets/character/c/30.png"
+  },
+  {
+    "name": "Crusch Karsten / クルシュ・カルステン",
+    "colors": [
+      "#43506A",
+      "#414B67",
+      "#3C3D4E",
+      "#943745",
+      "#7F2631",
+      "#8A988E"
+    ],
+    "source_md5": "64775ed2078d36d6017b00ca60d335d7",
+    "source_url": "https://re-zero-anime.jp/tv/assets/character/c/10b.webp"
+  },
+  {
+    "name": "Daphne / ダフネ",
+    "colors": [
+      "#DAABEB",
+      "#504457",
+      "#9E7FAE",
+      "#D0B1DB",
+      "#DAAAEB",
+      "#E8D1EE"
+    ],
+    "source_md5": "9f29a5ea0f6ff85db64c431ccde9e11e",
+    "source_url": "https://re-zero-anime.jp/tv/assets/character/c/27.png"
+  },
+  {
+    "name": "Echidna / エキドナ / 艾姬多娜",
+    "colors": [
+      "#3B393A",
+      "#F3F2F2",
+      "#6F6C6D",
+      "#353334",
+      "#3D3A3B",
+      "#393939"
+    ],
+    "source_md5": "0784201b3fa1650e1c4362df37f67a91",
+    "source_url": "https://re-zero-anime.jp/tv/assets/character/c/25.png"
+  },
+  {
+    "name": "Elsa Granhiert / エルザ・グランヒルテ",
+    "colors": [
+      "#494148",
+      "#65505D",
+      "#9C4046",
+      "#8E6A71",
+      "#D6B4C1",
+      "#8D3F43"
+    ],
+    "source_md5": "073074c68ee5f4b10e5db7c7085546e9",
+    "source_url": "https://re-zero-anime.jp/tv/assets/character/c/17.webp"
+  },
+  {
+    "name": "Emilia / エミリア / 爱蜜莉雅 / 艾米莉娅",
+    "colors": [
+      "#FBFBFB",
+      "#A672C7",
+      "#D4CBE7",
+      "#CABCD8",
+      "#E7E0E6",
+      "#F9F8F8"
+    ],
+    "source_md5": "a40992d85147783b39b32ddec91e9ee7",
+    "source_url": "https://re-zero-anime.jp/tv/assets/character/c/2a.webp?v2"
+  },
+  {
+    "name": "Felt / フェルト / 菲鲁特",
+    "colors": [
+      "#514B48",
+      "#7780A9",
+      "#866C60",
+      "#FCE7CC",
+      "#C7B39E",
+      "#444752"
+    ],
+    "source_md5": "883f157daf94d4320156b2721b59bec8",
+    "source_url": "https://re-zero-anime.jp/tv/assets/character/c/8b.webp"
+  },
+  {
+    "name": "Ferris / フェリス",
+    "colors": [
+      "#FBFBFB",
+      "#8AC2ED",
+      "#C6B7C6",
+      "#7D77A4",
+      "#FEEBDE",
+      "#C4DCEC"
+    ],
+    "source_md5": "10e0336c4d073f6b67a5b420aa109950",
+    "source_url": "https://re-zero-anime.jp/tv/assets/character/c/11c.webp"
+  },
+  {
+    "name": "Frederica Baumann / フレデリカ・バウマン",
+    "colors": [
+      "#424244",
+      "#F5F3EE",
+      "#C4BAAB",
+      "#373638",
+      "#4D4B4E",
+      "#414344"
+    ],
+    "source_md5": "51e5e668582607ed6dd59a7a86f06a26",
+    "source_url": "https://re-zero-anime.jp/tv/assets/character/c/19.webp"
+  },
+  {
+    "name": "Garfiel Tinsel / ガーフィール・ティンゼル",
+    "colors": [
+      "#4F484D",
+      "#A274A9",
+      "#FFECCE",
+      "#3F3D3D",
+      "#973869",
+      "#E7D1B2"
+    ],
+    "source_md5": "3d4944ca5921d651efcd2ab0901140a5",
+    "source_url": "https://re-zero-anime.jp/tv/assets/character/c/23.webp?v2"
+  },
+  {
+    "name": "Heinkel Astrea / ハインケル・アストレア",
+    "colors": [
+      "#534042",
+      "#775F53",
+      "#443B3C",
+      "#654E4C",
+      "#A38B74",
+      "#574242"
+    ],
+    "source_md5": "8e1bdfcfc723141c068ec36bf0902f6e",
+    "source_url": "https://re-zero-anime.jp/tv/assets/character/c/39.webp"
+  },
+  {
+    "name": "Hetaro Pearlbaton / ヘータロー・パールバトン",
+    "colors": [
+      "#F2F2F2",
+      "#CB987E",
+      "#EDD1B2",
+      "#F5F5F5",
+      "#F8EFE4",
+      "#EFF1F1"
+    ],
+    "source_md5": "9fd96299d4da18f8246b39aefc4ee4fd",
+    "source_url": "https://re-zero-anime.jp/tv/assets/character/c/42.webp"
+  },
+  {
+    "name": "Joshua Juukulius / ヨシュア・ユークリウス",
+    "colors": [
+      "#49414D",
+      "#DCB99D",
+      "#413B44",
+      "#49414B",
+      "#7B6666",
+      "#48414D"
+    ],
+    "source_md5": "8e65b1517def224854f1e06efabb7b9e",
+    "source_url": "https://re-zero-anime.jp/tv/assets/character/c/37.webp"
+  },
+  {
+    "name": "Julius Juukulius / ユリウス・ユークリウス",
+    "colors": [
+      "#803754",
+      "#FAFAFA",
+      "#9B5A6E",
+      "#E1DBE3",
+      "#FDFDFD",
+      "#FAFBF7"
+    ],
+    "source_md5": "90c941acc876adfa39fcd4dce0b8f499",
+    "source_url": "https://re-zero-anime.jp/tv/assets/character/c/14c.webp"
+  },
+  {
+    "name": "Kiritaka Muse / キリタカ・ミューズ",
+    "colors": [
+      "#F2F2F2",
+      "#DDD9DC",
+      "#AF9191",
+      "#F7F6F6",
+      "#F4F2F1",
+      "#E8F4F3"
+    ],
+    "source_md5": "6aa5fa51fb75a8388e11a3dbae87f6f4",
+    "source_url": "https://re-zero-anime.jp/tv/assets/character/c/38.webp"
+  },
+  {
+    "name": "Liliana Masquerade / リリアナ・マスカレード",
+    "colors": [
+      "#C86748",
+      "#C79D6A",
+      "#FEEFD7",
+      "#ECC6A4",
+      "#D5B995",
+      "#FBD79C"
+    ],
+    "source_md5": "c1735e16a2aa78fbbc257207550ff497",
+    "source_url": "https://re-zero-anime.jp/tv/assets/character/c/35b.webp"
+  },
+  {
+    "name": "Meili Portroute / メィリィ・ポートルート",
+    "colors": [
+      "#B43534",
+      "#48454D",
+      "#906A7C",
+      "#DCD2D8",
+      "#794958",
+      "#6C3237"
+    ],
+    "source_md5": "37d0163f5c6a4dbec618da1cdf83b840",
+    "source_url": "https://re-zero-anime.jp/tv/assets/character/c/22b.webp"
+  },
+  {
+    "name": "Mimi Pearlbaton / ミミ・パールバトン",
+    "colors": [
+      "#F2F2F2",
+      "#E6C59F",
+      "#B57F5F",
+      "#F5F5F4",
+      "#FBEBDF",
+      "#EDEDED"
+    ],
+    "source_md5": "0ed0818d94da37161db0b104b9f9d012",
+    "source_url": "https://re-zero-anime.jp/tv/assets/character/c/41.webp"
+  },
+  {
+    "name": "Minerva / ミネルヴァ",
+    "colors": [
+      "#F4F4F4",
+      "#6697C9",
+      "#7B75B1",
+      "#D8D5C5",
+      "#FEF8B2",
+      "#FBECD9"
+    ],
+    "source_md5": "1fb90ae9bb454d75dc2538c820db4f9e",
+    "source_url": "https://re-zero-anime.jp/tv/assets/character/c/26.png"
+  },
+  {
+    "name": "Otto Suwen / オットー・スーウェン",
+    "colors": [
+      "#3B5C64",
+      "#6FC196",
+      "#4A4747",
+      "#D1DDA0",
+      "#6C544C",
+      "#5B8E73"
+    ],
+    "source_md5": "1cf48b4c9745777c3223cea460c90cb9",
+    "source_url": "https://re-zero-anime.jp/tv/assets/character/c/21.webp?v2"
+  },
+  {
+    "name": "Pack / パック / 帕克",
+    "colors": [
+      "#EFEFEF",
+      "#D3D2C9",
+      "#947D97",
+      "#C7C4BF",
+      "#E0DFDA",
+      "#F3F4F4"
+    ],
+    "source_md5": "bd1dba05599af5e55c0d5232eca3c788",
+    "source_url": "https://re-zero-anime.jp/tv/assets/character/c/3.png"
+  },
+  {
+    "name": "Patrasche / パトラッシュ",
+    "colors": [
+      "#474342",
+      "#AF9B82",
+      "#806D59",
+      "#3D3939",
+      "#675245",
+      "#9F8B71"
+    ],
+    "source_md5": "f4bb4eb8052c62d61676ea4ed7bafb30",
+    "source_url": "https://re-zero-anime.jp/tv/assets/character/c/34.png"
+  },
+  {
+    "name": "Petelgeuse Romaneeconti / ペテルギウス・ロマネコンティ",
+    "colors": [
+      "#42324A",
+      "#332839",
+      "#701E4A",
+      "#434B4C",
+      "#3C3345",
+      "#393244"
+    ],
+    "source_md5": "e6a4b70a216b7f93a336dadd2308512e",
+    "source_url": "https://re-zero-anime.jp/tv/assets/character/c/18.png"
+  },
+  {
+    "name": "Petra Leyte / ペトラ・レイテ",
+    "colors": [
+      "#403F40",
+      "#F4F4F4",
+      "#DFD2CB",
+      "#A49087",
+      "#F6F1EF",
+      "#675259"
+    ],
+    "source_md5": "a2e3042a3e01972753b6e1e0cfe13e1f",
+    "source_url": "https://re-zero-anime.jp/tv/assets/character/c/20.webp"
+  },
+  {
+    "name": "Priscilla Barielle / プリシラ・バーリエル",
+    "colors": [
+      "#323339",
+      "#A84140",
+      "#D7AA8D",
+      "#282A31",
+      "#64373A",
+      "#542D31"
+    ],
+    "source_md5": "059981d2198c57068db88f08321c5e18",
+    "source_url": "https://re-zero-anime.jp/tv/assets/character/c/15c.webp"
+  },
+  {
+    "name": "Ram / ラム / 拉姆",
+    "colors": [
+      "#94E9D4",
+      "#DACDE5",
+      "#9F7685",
+      "#F4EFF2",
+      "#AAC8D2",
+      "#BBE5E0"
+    ],
+    "source_md5": "abf00e4ec649a53c10a848ed62f5ab9e",
+    "source_url": "https://re-zero-anime.jp/tv/assets/character/c/5c.webp"
+  },
+  {
+    "name": "Regulus Corneus / レグルス・コルニアス",
+    "colors": [
+      "#FAFAFA",
+      "#C5BBAF",
+      "#FBFAF8",
+      "#FCFDFD",
+      "#FBFAFB",
+      "#F9FAFB"
+    ],
+    "source_md5": "3da26fa1726d75c14c1f9dc8d0cfb56d",
+    "source_url": "https://re-zero-anime.jp/tv/assets/character/c/32b.webp"
+  },
+  {
+    "name": "Reid Astrea / レイド・アストレア",
+    "colors": [
+      "#CC384D",
+      "#F8D0B6",
+      "#933039",
+      "#7F5952",
+      "#E1B096",
+      "#D16D65"
+    ],
+    "source_md5": "187669b4d9b1dc711179d0fde1e00ea0",
+    "source_url": "https://re-zero-anime.jp/tv/assets/character/c/46.webp?v2"
+  },
+  {
+    "name": "Reinhard Van Astrea / ラインハルト・ヴァン・アストレア",
+    "colors": [
+      "#C1BAC6",
+      "#FAFAFA",
+      "#907785",
+      "#EDECEC",
+      "#FDFDFC",
+      "#F9FBFB"
+    ],
+    "source_md5": "04191abd56e10c16058e25030ff0a8c8",
+    "source_url": "https://re-zero-anime.jp/tv/assets/character/c/9b.webp"
+  },
+  {
+    "name": "Rem / レム / 蕾姆",
+    "colors": [
+      "#433E44",
+      "#FFB2CF",
+      "#8D7A83",
+      "#9FCD91",
+      "#E9DBDA",
+      "#C5AEA5"
+    ],
+    "source_md5": "111825d11c3b3fa38bab25881f7c6638",
+    "source_url": "https://re-zero-anime.jp/tv/assets/character/c/4c.webp"
+  },
+  {
+    "name": "Ricardo Welkin / リカード・ウェルキン",
+    "colors": [
+      "#464646",
+      "#594436",
+      "#9F7D64",
+      "#3B3A39",
+      "#D3B8A0",
+      "#785A44"
+    ],
+    "source_md5": "a850b2180cc3280d72f23b9ea0635172",
+    "source_url": "https://re-zero-anime.jp/tv/assets/character/c/44.webp"
+  },
+  {
+    "name": "Roswaal L Mathers / ロズワール・L・メイザース",
+    "colors": [
+      "#743C5B",
+      "#2B3C8A",
+      "#C694DD",
+      "#A35B94",
+      "#E5DAC8",
+      "#5056A0"
+    ],
+    "source_md5": "9b6cef1fde68d7fab6c839fbc720cae4",
+    "source_url": "https://re-zero-anime.jp/tv/assets/character/c/7b.webp"
+  },
+  {
+    "name": "Roy Alphard / ロイ・アルファルド",
+    "colors": [
+      "#395F4F",
+      "#29473C",
+      "#AE9A87",
+      "#64463D",
+      "#394643",
+      "#4D6755"
+    ],
+    "source_md5": "ae1840167067ce076e01a3b82b9bc7f9",
+    "source_url": "https://re-zero-anime.jp/tv/assets/character/c/47.webp"
+  },
+  {
+    "name": "Rui Arneb / ルイ・アルネブ",
+    "colors": [
+      "#F0C899",
+      "#FEDFA5",
+      "#E3A37D",
+      "#FBFBF9",
+      "#FBECD2",
+      "#F0DBBD"
+    ],
+    "source_md5": "f5620643ba0de2e15775e962436d3f80",
+    "source_url": "https://re-zero-anime.jp/tv/assets/character/c/48.webp"
+  },
+  {
+    "name": "Rye Batenkaitos / ライ・バテンカイトス",
+    "colors": [
+      "#3C3547",
+      "#6C6662",
+      "#613C43",
+      "#685347",
+      "#A28879",
+      "#595350"
+    ],
+    "source_md5": "d17dead24635e7d77e7a461d2f73124d",
+    "source_url": "https://re-zero-anime.jp/tv/assets/character/c/33b.webp"
+  },
+  {
+    "name": "Ryuzu Birma / リューズ・ビルマ",
+    "colors": [
+      "#54415A",
+      "#C098B2",
+      "#503D53",
+      "#57415B",
+      "#534158",
+      "#544158"
+    ],
+    "source_md5": "770d6beb958b39e199838018305fd82f",
+    "source_url": "https://re-zero-anime.jp/tv/assets/character/c/24.png"
+  },
+  {
+    "name": "Sekhmet / セクメト",
+    "colors": [
+      "#9F9F9F",
+      "#443C3E",
+      "#B15092",
+      "#8D798A",
+      "#3B3334",
+      "#BAB7BC"
+    ],
+    "source_md5": "881e96f02cf9c67dd696355d5e86ba54",
+    "source_url": "https://re-zero-anime.jp/tv/assets/character/c/29.png?0924"
+  },
+  {
+    "name": "Shaula / シャウラ",
+    "colors": [
+      "#E6901D",
+      "#554248",
+      "#FBA82E",
+      "#FFF1DD",
+      "#F3DDC9",
+      "#EBA546"
+    ],
+    "source_md5": "4a9d72ffed3c42afe77c9ffb110b3628",
+    "source_url": "https://re-zero-anime.jp/tv/assets/character/c/45.webp"
+  },
+  {
+    "name": "Sirius Romaneeconti / シリウス・ロマネコンティ",
+    "colors": [
+      "#263B3D",
+      "#413348",
+      "#E6E3E2",
+      "#FBFBFA",
+      "#827D70",
+      "#543B4B"
+    ],
+    "source_md5": "ff85b823db6faaf39154cf67b268d785",
+    "source_url": "https://re-zero-anime.jp/tv/assets/character/c/36.webp"
+  },
+  {
+    "name": "Subaru Natsuki / ナツキ・スバル / 菜月昴",
+    "colors": [
+      "#4E4543",
+      "#3E3735",
+      "#49423F",
+      "#719169",
+      "#5E5148",
+      "#C0B896"
+    ],
+    "source_md5": "9e506c69bcc81221264492e3b4ae2fad",
+    "source_url": "https://re-zero-anime.jp/tv/assets/character/c/1c.webp?v2"
+  },
+  {
+    "name": "Tivey Pearlbaton / ティビー・パールバトン",
+    "colors": [
+      "#F3F3F3",
+      "#E0BD94",
+      "#C5978C",
+      "#D9E7E6",
+      "#FAEAD8",
+      "#F7F4EC"
+    ],
+    "source_md5": "a2749b02791845ead2b48c34f3c3a468",
+    "source_url": "https://re-zero-anime.jp/tv/assets/character/c/43.webp"
+  },
+  {
+    "name": "Typhon / テュフォン",
+    "colors": [
+      "#F2F2F2",
+      "#4B8EAB",
+      "#CCC6BF",
+      "#D2ECF2",
+      "#F6F4F3",
+      "#F4F0EE"
+    ],
+    "source_md5": "afbcc507f38446901537819e1e9a42f4",
+    "source_url": "https://re-zero-anime.jp/tv/assets/character/c/28.png?0901"
+  },
+  {
+    "name": "Volcanica / ボルカニカ",
+    "colors": [
+      "#1A1F30",
+      "#54689D",
+      "#7790C8",
+      "#384876",
+      "#283251",
+      "#9EB6E7"
+    ],
+    "source_md5": "9c9e78ec70487f7c8a1e399bedc0171d",
+    "source_url": "https://re-zero-anime.jp/tv/assets/character/c/49.webp"
+  },
+  {
+    "name": "Wilhelm Van Astrea / ヴィルヘルム・ヴァン・アストレア",
+    "colors": [
+      "#4D4C4F",
+      "#E5E2E0",
+      "#41444D",
+      "#4E4C4E",
+      "#5D616E",
+      "#434C62"
+    ],
+    "source_md5": "41f5357856c2f59d78e4600dd5ab99c6",
+    "source_url": "https://re-zero-anime.jp/tv/assets/character/c/12.webp"
+  }
+]
