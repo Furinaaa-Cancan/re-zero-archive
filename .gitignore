@@ -2,7 +2,6 @@
 ._*
 __pycache__/
 .cache/
-assets/media/
 .venv/
 
 .ruff_cache/
