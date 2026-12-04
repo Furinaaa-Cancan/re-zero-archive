@@ -1,108 +1,108 @@
-# 官方新闻配图
+# Publicity images
 
-共 870 份。第 8/9 页。 [返回目录](../../README.md)
+870 images · Page 8 of 9 · [Image folder](../../assets/media/publicity/) · [All categories](../../README.md)
 
 [1](publicity.md) · [2](publicity-2.md) · [3](publicity-3.md) · [4](publicity-4.md) · [5](publicity-5.md) · [6](publicity-6.md) · [7](publicity-7.md) · 8 · [9](publicity-9.md)
 
-| 条目 | 尺寸 | 图像 | 出处 | MD5 前缀 |
+| Title | Dimensions | Image | Source | MD5 prefix |
 | --- | ---: | --- | --- | --- |
-| gd3 | 1280 × 1280 | [打开](https://re-zero-anime.jp/tv/assets/news/251212-tv-2/gd3.webp) | [来源页](https://re-zero-anime.jp/news/index_26.html) | `f0c620744b52` |
-| gd3 | 1280 × 1280 | [打开](https://re-zero-anime.jp/tv/assets/news/260107-tv-1/gd3.webp) | [来源页](https://re-zero-anime.jp/news/index_26.html) | `79639f702b4f` |
-| gd3 | 1280 × 1280 | [打开](https://re-zero-anime.jp/tv/assets/news/260128-tv-1/gd3.webp?v2) | [来源页](https://re-zero-anime.jp/news/index_26.html) | `8d646ab98939` |
-| gd3 | 2000 × 2000 | [打开](https://re-zero-anime.jp/tv/assets/news/260304-tv-1/gd3.webp?v1) | [来源页](https://re-zero-anime.jp/news/index_27.html) | `68161ac78404` |
-| gd3 | 1280 × 1280 | [打开](https://re-zero-anime.jp/tv/assets/news/260624-tv-1/gd3.webp) | [来源页](https://re-zero-anime.jp/news/) | `53df4fb8a751` |
-| gd3 | 2000 × 2000 | [打开](https://re-zero-anime.jp/tv/assets/news/260807-tv-1/gd3.webp) | [来源页](https://re-zero-anime.jp/news/) | `6d06c919bad5` |
-| gd3 | 1280 × 1280 | [打开](https://re-zero-anime.jp/tv/assets/news/260904-tv-1/gd3.webp) | [来源页](https://re-zero-anime.jp/news/) | `fd5e00970a74` |
-| gd3 | 1280 × 1280 | [打开](https://re-zero-anime.jp/tv/assets/news/261022-tv-1/gd3.webp) | [来源页](https://re-zero-anime.jp/news/) | `45b3891bc4ba` |
-| gd3 | 1280 × 1280 | [打开](https://re-zero-anime.jp/tv/assets/news/261031-tv-1/gd3.webp) | [来源页](https://re-zero-anime.jp/news/) | `6888b48ec2a8` |
-| gd3 | 1280 × 1280 | [打开](https://re-zero-anime.jp/tv/assets/news/261204-tv-1/gd3.webp) | [来源页](https://re-zero-anime.jp/news/) | `80c1ec3411aa` |
-| gd3a | 1280 × 1280 | [打开](https://re-zero-anime.jp/tv/assets/news/260722-tv-1/gd3a.webp) | [来源页](https://re-zero-anime.jp/news/) | `7f811b82edfa` |
-| gd3b | 1280 × 1280 | [打开](https://re-zero-anime.jp/tv/assets/news/260722-tv-1/gd3b.webp) | [来源页](https://re-zero-anime.jp/news/) | `f90c33d0a9fc` |
-| gd4 | 420 × 420 | [打开](https://re-zero-anime.jp/memorysnow/assets/news/109/gd4.jpg) | [来源页](https://re-zero-anime.jp/memorysnow/news/) | `3c831ae97d08` |
-| gd4 | 600 × 700 | [打开](https://re-zero-anime.jp/memorysnow/assets/news/115/gd4.png) | [来源页](https://re-zero-anime.jp/memorysnow/news/) | `fe0107656a0e` |
-| gd4 | 420 × 420 | [打开](https://re-zero-anime.jp/memorysnow/assets/news/33/gd4.jpg) | [来源页](https://re-zero-anime.jp/memorysnow/news/) | `837ab5d7521c` |
-| gd4 | 420 × 420 | [打开](https://re-zero-anime.jp/memorysnow/assets/news/36/gd4.jpg) | [来源页](https://re-zero-anime.jp/memorysnow/news/) | `36324837a42c` |
-| gd4 | 420 × 420 | [打开](https://re-zero-anime.jp/memorysnow/assets/news/51/gd4.jpg) | [来源页](https://re-zero-anime.jp/memorysnow/news/) | `89ebb687cbeb` |
-| gd4 | 420 × 203 | [打开](https://re-zero-anime.jp/memorysnow/assets/news/97/gd4.png) | [来源页](https://re-zero-anime.jp/memorysnow/news/) | `be7245249127` |
-| gd4 | 860 × 860 | [打开](https://re-zero-anime.jp/tv/assets/news/201005-tv-2/gd4.png) | [来源页](https://re-zero-anime.jp/news/index_8.html) | `d2f25709b2fc` |
-| gd4 | 1280 × 905 | [打开](https://re-zero-anime.jp/tv/assets/news/210617-tv-1/gd4.jpg) | [来源页](https://re-zero-anime.jp/news/index_14.html) | `d41bdf90ae38` |
-| gd4 | 1200 × 1037 | [打开](https://re-zero-anime.jp/tv/assets/news/240704-tv-1/gd4.webp) | [来源页](https://re-zero-anime.jp/news/index_17.html) | `57d6f4b26b6a` |
-| gd4 | 1200 × 1486 | [打开](https://re-zero-anime.jp/tv/assets/news/240719-tv-1/gd4.webp) | [来源页](https://re-zero-anime.jp/news/index_17.html) | `676f5b04f887` |
-| gd4 | 1200 × 1144 | [打开](https://re-zero-anime.jp/tv/assets/news/240906-tv-1/gd4.webp) | [来源页](https://re-zero-anime.jp/news/index_18.html) | `f182b9988ea5` |
-| gd4 | 1280 × 1280 | [打开](https://re-zero-anime.jp/tv/assets/news/241120-tv-1/gd4.webp) | [来源页](https://re-zero-anime.jp/news/index_22.html) | `1728030f0d9e` |
-| gd4 | 2000 × 2000 | [打开](https://re-zero-anime.jp/tv/assets/news/250124-tv-1/gd4.webp?v2) | [来源页](https://re-zero-anime.jp/news/index_22.html) | `2263753ca262` |
-| gd4 | 1280 × 1280 | [打开](https://re-zero-anime.jp/tv/assets/news/250307-tv-1/gd4.webp) | [来源页](https://re-zero-anime.jp/news/index_23.html) | `82be6d86d771` |
-| gd4 | 1280 × 1280 | [打开](https://re-zero-anime.jp/tv/assets/news/250612-tv-1/gd4.webp) | [来源页](https://re-zero-anime.jp/news/index_24.html) | `afc353900538` |
-| gd4 | 1280 × 1280 | [打开](https://re-zero-anime.jp/tv/assets/news/250630-tv-3/gd4.webp) | [来源页](https://re-zero-anime.jp/news/index_24.html) | `cdc84d6953fc` |
-| gd4 | 2000 × 2000 | [打开](https://re-zero-anime.jp/tv/assets/news/250801-tv-1/gd4.webp) | [来源页](https://re-zero-anime.jp/news/index_24.html) | `a83776d100f7` |
-| gd4 | 1200 × 1200 | [打开](https://re-zero-anime.jp/tv/assets/news/250904-tv-1/gd4.webp) | [来源页](https://re-zero-anime.jp/news/index_24.html) | `70315beb02a0` |
-| gd4 | 1280 × 1280 | [打开](https://re-zero-anime.jp/tv/assets/news/251031-tv-1/gd4.webp) | [来源页](https://re-zero-anime.jp/news/index_25.html) | `bbe61f7c42e6` |
-| gd4 | 1280 × 1280 | [打开](https://re-zero-anime.jp/tv/assets/news/251205-tv-1/gd4.webp) | [来源页](https://re-zero-anime.jp/news/index_25.html) | `51c7766761fd` |
-| gd4 | 1280 × 1280 | [打开](https://re-zero-anime.jp/tv/assets/news/251212-tv-2/gd4.webp) | [来源页](https://re-zero-anime.jp/news/index_26.html) | `da6ff8902525` |
-| gd4 | 1280 × 1280 | [打开](https://re-zero-anime.jp/tv/assets/news/260107-tv-1/gd4.webp?v2) | [来源页](https://re-zero-anime.jp/news/index_26.html) | `20d5b5192321` |
-| gd4 | 1280 × 1280 | [打开](https://re-zero-anime.jp/tv/assets/news/260128-tv-1/gd4.webp?v2) | [来源页](https://re-zero-anime.jp/news/index_26.html) | `25023d30bbfe` |
-| gd4 | 2000 × 2000 | [打开](https://re-zero-anime.jp/tv/assets/news/260304-tv-1/gd4.webp?v1) | [来源页](https://re-zero-anime.jp/news/index_27.html) | `998c40c782a9` |
-| gd4 | 1280 × 1280 | [打开](https://re-zero-anime.jp/tv/assets/news/260624-tv-1/gd4.webp) | [来源页](https://re-zero-anime.jp/news/) | `5179e7ea9642` |
-| gd4 | 1280 × 1280 | [打开](https://re-zero-anime.jp/tv/assets/news/260722-tv-1/gd4.webp) | [来源页](https://re-zero-anime.jp/news/) | `6e66b1ad8ecb` |
-| gd4 | 2000 × 2000 | [打开](https://re-zero-anime.jp/tv/assets/news/260807-tv-1/gd4.webp) | [来源页](https://re-zero-anime.jp/news/) | `8f6eba9f0d75` |
-| gd4 | 1280 × 1280 | [打开](https://re-zero-anime.jp/tv/assets/news/260904-tv-1/gd4.webp) | [来源页](https://re-zero-anime.jp/news/) | `18499ee913cd` |
-| gd4 | 1280 × 1280 | [打开](https://re-zero-anime.jp/tv/assets/news/261022-tv-1/gd4.webp) | [来源页](https://re-zero-anime.jp/news/) | `7207e8e60330` |
-| gd4 | 1280 × 1280 | [打开](https://re-zero-anime.jp/tv/assets/news/261031-tv-1/gd4.webp) | [来源页](https://re-zero-anime.jp/news/) | `56a66ea4d753` |
-| gd4 | 1280 × 1280 | [打开](https://re-zero-anime.jp/tv/assets/news/261204-tv-1/gd4.webp) | [来源页](https://re-zero-anime.jp/news/) | `5e8835386c2e` |
-| gd5 | 420 × 420 | [打开](https://re-zero-anime.jp/memorysnow/assets/news/109/gd5.jpg) | [来源页](https://re-zero-anime.jp/memorysnow/news/) | `349abf03b76c` |
-| gd5 | 600 × 700 | [打开](https://re-zero-anime.jp/memorysnow/assets/news/115/gd5.png) | [来源页](https://re-zero-anime.jp/memorysnow/news/) | `d81fd53df074` |
-| gd5 | 420 × 420 | [打开](https://re-zero-anime.jp/memorysnow/assets/news/33/gd5.jpg) | [来源页](https://re-zero-anime.jp/memorysnow/news/) | `0ed08b08b94a` |
-| gd5 | 420 × 420 | [打开](https://re-zero-anime.jp/memorysnow/assets/news/36/gd5.jpg) | [来源页](https://re-zero-anime.jp/memorysnow/news/) | `d2aabbe00a36` |
-| gd5 | 420 × 420 | [打开](https://re-zero-anime.jp/memorysnow/assets/news/51/gd5.jpg) | [来源页](https://re-zero-anime.jp/memorysnow/news/) | `0e17a2d3153a` |
-| gd5 | 204 × 248 | [打开](https://re-zero-anime.jp/memorysnow/assets/news/97/gd5.png) | [来源页](https://re-zero-anime.jp/memorysnow/news/) | `24f143544ed9` |
-| gd5 | 860 × 860 | [打开](https://re-zero-anime.jp/tv/assets/news/201005-tv-2/gd5.png) | [来源页](https://re-zero-anime.jp/news/index_8.html) | `8216894c890b` |
-| gd5 | 658 × 890 | [打开](https://re-zero-anime.jp/tv/assets/news/240704-tv-1/gd5.webp) | [来源页](https://re-zero-anime.jp/news/index_17.html) | `03eb16c94cd4` |
-| gd5 | 1200 × 997 | [打开](https://re-zero-anime.jp/tv/assets/news/240719-tv-1/gd5.webp) | [来源页](https://re-zero-anime.jp/news/index_17.html) | `bc397437fc57` |
-| gd5 | 1280 × 1280 | [打开](https://re-zero-anime.jp/tv/assets/news/241120-tv-1/gd5.webp) | [来源页](https://re-zero-anime.jp/news/index_22.html) | `bbf01c84277f` |
-| gd5 | 2000 × 2000 | [打开](https://re-zero-anime.jp/tv/assets/news/250124-tv-1/gd5.webp?v2) | [来源页](https://re-zero-anime.jp/news/index_22.html) | `dd3f7b4db895` |
-| gd5 | 1200 × 1355 | [打开](https://re-zero-anime.jp/tv/assets/news/250307-tv-1/gd5.webp) | [来源页](https://re-zero-anime.jp/news/index_23.html) | `38393cca47e2` |
-| gd5 | 1280 × 1280 | [打开](https://re-zero-anime.jp/tv/assets/news/250612-tv-1/gd5.webp) | [来源页](https://re-zero-anime.jp/news/index_24.html) | `03c98aee4a60` |
-| gd5 | 2000 × 2000 | [打开](https://re-zero-anime.jp/tv/assets/news/250801-tv-1/gd5.webp) | [来源页](https://re-zero-anime.jp/news/index_24.html) | `a52ca75f66a9` |
-| gd5 | 1280 × 1280 | [打开](https://re-zero-anime.jp/tv/assets/news/251205-tv-1/gd5.webp) | [来源页](https://re-zero-anime.jp/news/index_25.html) | `80cd581b65d2` |
-| gd5 | 1280 × 1280 | [打开](https://re-zero-anime.jp/tv/assets/news/260128-tv-1/gd5.webp?v2) | [来源页](https://re-zero-anime.jp/news/index_26.html) | `af0a4fa0fb43` |
-| gd5 | 2000 × 2000 | [打开](https://re-zero-anime.jp/tv/assets/news/260304-tv-1/gd5.webp?v1) | [来源页](https://re-zero-anime.jp/news/index_27.html) | `349b60ca187f` |
-| gd5 | 1280 × 1280 | [打开](https://re-zero-anime.jp/tv/assets/news/260624-tv-1/gd5.webp) | [来源页](https://re-zero-anime.jp/news/) | `756405fd76cd` |
-| gd5 | 1280 × 1280 | [打开](https://re-zero-anime.jp/tv/assets/news/260904-tv-1/gd5.webp) | [来源页](https://re-zero-anime.jp/news/) | `85340a1baccc` |
-| gd5 | 1280 × 1280 | [打开](https://re-zero-anime.jp/tv/assets/news/261022-tv-1/gd5.webp) | [来源页](https://re-zero-anime.jp/news/) | `068426b6683f` |
-| gd5 | 1280 × 1280 | [打开](https://re-zero-anime.jp/tv/assets/news/261204-tv-1/gd5.webp) | [来源页](https://re-zero-anime.jp/news/) | `725fac7c4b5c` |
-| gd6 | 420 × 420 | [打开](https://re-zero-anime.jp/memorysnow/assets/news/109/gd6.jpg) | [来源页](https://re-zero-anime.jp/memorysnow/news/) | `c8318f293887` |
-| gd6 | 420 × 420 | [打开](https://re-zero-anime.jp/memorysnow/assets/news/33/gd6.jpg) | [来源页](https://re-zero-anime.jp/memorysnow/news/) | `159a0f556e73` |
-| gd6 | 420 × 420 | [打开](https://re-zero-anime.jp/memorysnow/assets/news/36/gd6.jpg) | [来源页](https://re-zero-anime.jp/memorysnow/news/) | `0446e2b3dedb` |
-| gd6 | 420 × 420 | [打开](https://re-zero-anime.jp/memorysnow/assets/news/51/gd6.jpg) | [来源页](https://re-zero-anime.jp/memorysnow/news/) | `9b72e43f29cf` |
-| gd6 | 860 × 860 | [打开](https://re-zero-anime.jp/tv/assets/news/201005-tv-2/gd6.png) | [来源页](https://re-zero-anime.jp/news/index_8.html) | `65780bdda5b6` |
-| gd6 | 1200 × 622 | [打开](https://re-zero-anime.jp/tv/assets/news/240704-tv-1/gd6.webp) | [来源页](https://re-zero-anime.jp/news/index_17.html) | `808dc25f7c2a` |
-| gd6 | 1280 × 1280 | [打开](https://re-zero-anime.jp/tv/assets/news/241120-tv-1/gd6.webp) | [来源页](https://re-zero-anime.jp/news/index_22.html) | `0740f486378b` |
-| gd6 | 2000 × 2000 | [打开](https://re-zero-anime.jp/tv/assets/news/250124-tv-1/gd6.webp) | [来源页](https://re-zero-anime.jp/news/index_22.html) | `efeae99d90c3` |
-| gd6 | 1280 × 1280 | [打开](https://re-zero-anime.jp/tv/assets/news/260128-tv-1/gd6.webp?v2) | [来源页](https://re-zero-anime.jp/news/index_26.html) | `ec6ebe4a0a19` |
-| gd6 | 1280 × 1280 | [打开](https://re-zero-anime.jp/tv/assets/news/260624-tv-1/gd6.webp) | [来源页](https://re-zero-anime.jp/news/) | `59dc5a40c8d4` |
-| gd6 | 1280 × 1280 | [打开](https://re-zero-anime.jp/tv/assets/news/261022-tv-1/gd6.webp) | [来源页](https://re-zero-anime.jp/news/) | `bb4e823755d8` |
-| gd7 | 420 × 420 | [打开](https://re-zero-anime.jp/memorysnow/assets/news/109/gd7.jpg) | [来源页](https://re-zero-anime.jp/memorysnow/news/) | `8b5f75a195de` |
-| gd7 | 420 × 420 | [打开](https://re-zero-anime.jp/memorysnow/assets/news/36/gd7.jpg) | [来源页](https://re-zero-anime.jp/memorysnow/news/) | `dd5c9eb4d9bb` |
-| gd7 | 420 × 420 | [打开](https://re-zero-anime.jp/memorysnow/assets/news/51/gd7.jpg) | [来源页](https://re-zero-anime.jp/memorysnow/news/) | `1079a15d8ab6` |
-| gd7 | 860 × 860 | [打开](https://re-zero-anime.jp/tv/assets/news/201005-tv-2/gd7.png) | [来源页](https://re-zero-anime.jp/news/index_8.html) | `936a3d5d7eb0` |
-| gd7 | 1200 × 1032 | [打开](https://re-zero-anime.jp/tv/assets/news/240704-tv-1/gd7.webp) | [来源页](https://re-zero-anime.jp/news/index_17.html) | `f2effff225d6` |
-| gd7 | 1280 × 1280 | [打开](https://re-zero-anime.jp/tv/assets/news/241120-tv-1/gd7.webp) | [来源页](https://re-zero-anime.jp/news/index_22.html) | `cc91b3552e60` |
-| gd7 | 2000 × 2000 | [打开](https://re-zero-anime.jp/tv/assets/news/250124-tv-1/gd7.webp) | [来源页](https://re-zero-anime.jp/news/index_22.html) | `304e624148ca` |
-| gd7 | 1280 × 1280 | [打开](https://re-zero-anime.jp/tv/assets/news/260128-tv-1/gd7.webp?v2) | [来源页](https://re-zero-anime.jp/news/index_26.html) | `37c318cc369b` |
-| gd7 | 1280 × 1280 | [打开](https://re-zero-anime.jp/tv/assets/news/260624-tv-1/gd7.webp) | [来源页](https://re-zero-anime.jp/news/) | `212dd31d69d0` |
-| gd7 | 1280 × 1280 | [打开](https://re-zero-anime.jp/tv/assets/news/261022-tv-1/gd7.webp) | [来源页](https://re-zero-anime.jp/news/) | `aff471d68dac` |
-| gd8 | 420 × 420 | [打开](https://re-zero-anime.jp/memorysnow/assets/news/109/gd8.jpg) | [来源页](https://re-zero-anime.jp/memorysnow/news/) | `c3f2d23d6b88` |
-| gd8 | 420 × 420 | [打开](https://re-zero-anime.jp/memorysnow/assets/news/51/gd8.jpg) | [来源页](https://re-zero-anime.jp/memorysnow/news/) | `71ded75f1fa5` |
-| gd8 | 1280 × 1280 | [打开](https://re-zero-anime.jp/tv/assets/news/241120-tv-1/gd8.webp) | [来源页](https://re-zero-anime.jp/news/index_22.html) | `68e8750baa2e` |
-| gd8 | 2001 × 2001 | [打开](https://re-zero-anime.jp/tv/assets/news/250124-tv-1/gd8.webp?v2) | [来源页](https://re-zero-anime.jp/news/index_22.html) | `65746c35f7aa` |
-| gd8 | 1280 × 1280 | [打开](https://re-zero-anime.jp/tv/assets/news/260128-tv-1/gd8.webp?v2) | [来源页](https://re-zero-anime.jp/news/index_26.html) | `7e4bb4260858` |
-| gd8 | 1280 × 1280 | [打开](https://re-zero-anime.jp/tv/assets/news/260624-tv-1/gd8.webp) | [来源页](https://re-zero-anime.jp/news/) | `58a0f97ed631` |
-| gd8 | 1280 × 1280 | [打开](https://re-zero-anime.jp/tv/assets/news/261022-tv-1/gd8.webp) | [来源页](https://re-zero-anime.jp/news/) | `f61527f87f4d` |
-| gd9 | 420 × 420 | [打开](https://re-zero-anime.jp/memorysnow/assets/news/51/gd9.jpg) | [来源页](https://re-zero-anime.jp/memorysnow/news/) | `e4bf65500297` |
-| gd9 | 1280 × 1280 | [打开](https://re-zero-anime.jp/tv/assets/news/241120-tv-1/gd9.webp) | [来源页](https://re-zero-anime.jp/news/index_22.html) | `cf5cafbe8c1a` |
-| gd9 | 2000 × 2000 | [打开](https://re-zero-anime.jp/tv/assets/news/250124-tv-1/gd9.webp) | [来源页](https://re-zero-anime.jp/news/index_22.html) | `c65aef6933a9` |
-| gd9 | 1280 × 1280 | [打开](https://re-zero-anime.jp/tv/assets/news/260128-tv-1/gd9.webp?v2) | [来源页](https://re-zero-anime.jp/news/index_26.html) | `01594665ec0e` |
-| gd9 | 1280 × 1280 | [打开](https://re-zero-anime.jp/tv/assets/news/260624-tv-1/gd9.webp) | [来源页](https://re-zero-anime.jp/news/) | `62149f4a806b` |
-| gd9 | 1280 × 1280 | [打开](https://re-zero-anime.jp/tv/assets/news/261022-tv-1/gd9.webp) | [来源页](https://re-zero-anime.jp/news/) | `776378726a96` |
-| gdo1 | 860 × 860 | [打开](https://re-zero-anime.jp/tv/assets/news/201005-tv-2/gdo1.png) | [来源页](https://re-zero-anime.jp/news/index_8.html) | `af4d5d05aacc` |
-| gdo2 | 860 × 860 | [打开](https://re-zero-anime.jp/tv/assets/news/201005-tv-2/gdo2.png) | [来源页](https://re-zero-anime.jp/news/index_8.html) | `47ad69e303d2` |
+| gd3 | 1280 × 1280 | [Preview](../../assets/media/publicity/tv-assets-news-251212-tv-2-gd3--f0c620744b52.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/251212-tv-2/gd3.webp) · [Page](https://re-zero-anime.jp/news/index_26.html) | `f0c620744b52` |
+| gd3 | 1280 × 1280 | [Preview](../../assets/media/publicity/tv-assets-news-260107-tv-1-gd3--79639f702b4f.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/260107-tv-1/gd3.webp) · [Page](https://re-zero-anime.jp/news/index_26.html) | `79639f702b4f` |
+| gd3 | 1280 × 1280 | [Preview](../../assets/media/publicity/tv-assets-news-260128-tv-1-gd3--8d646ab98939.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/260128-tv-1/gd3.webp?v2) · [Page](https://re-zero-anime.jp/news/index_26.html) | `8d646ab98939` |
+| gd3 | 2000 × 2000 | [Preview](../../assets/media/publicity/tv-assets-news-260304-tv-1-gd3--68161ac78404.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/260304-tv-1/gd3.webp?v1) · [Page](https://re-zero-anime.jp/news/index_27.html) | `68161ac78404` |
+| gd3 | 1280 × 1280 | [Preview](../../assets/media/publicity/tv-assets-news-260624-tv-1-gd3--53df4fb8a751.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/260624-tv-1/gd3.webp) · [Page](https://re-zero-anime.jp/news/) | `53df4fb8a751` |
+| gd3 | 2000 × 2000 | [Preview](../../assets/media/publicity/tv-assets-news-260807-tv-1-gd3--6d06c919bad5.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/260807-tv-1/gd3.webp) · [Page](https://re-zero-anime.jp/news/) | `6d06c919bad5` |
+| gd3 | 1280 × 1280 | [Preview](../../assets/media/publicity/tv-assets-news-260904-tv-1-gd3--fd5e00970a74.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/260904-tv-1/gd3.webp) · [Page](https://re-zero-anime.jp/news/) | `fd5e00970a74` |
+| gd3 | 1280 × 1280 | [Preview](../../assets/media/publicity/tv-assets-news-261022-tv-1-gd3--45b3891bc4ba.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/261022-tv-1/gd3.webp) · [Page](https://re-zero-anime.jp/news/) | `45b3891bc4ba` |
+| gd3 | 1280 × 1280 | [Preview](../../assets/media/publicity/tv-assets-news-261031-tv-1-gd3--6888b48ec2a8.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/261031-tv-1/gd3.webp) · [Page](https://re-zero-anime.jp/news/) | `6888b48ec2a8` |
+| gd3 | 1280 × 1280 | [Preview](../../assets/media/publicity/tv-assets-news-261204-tv-1-gd3--80c1ec3411aa.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/261204-tv-1/gd3.webp) · [Page](https://re-zero-anime.jp/news/) | `80c1ec3411aa` |
+| gd3a | 1280 × 1280 | [Preview](../../assets/media/publicity/tv-assets-news-260722-tv-1-gd3a--7f811b82edfa.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/260722-tv-1/gd3a.webp) · [Page](https://re-zero-anime.jp/news/) | `7f811b82edfa` |
+| gd3b | 1280 × 1280 | [Preview](../../assets/media/publicity/tv-assets-news-260722-tv-1-gd3b--f90c33d0a9fc.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/260722-tv-1/gd3b.webp) · [Page](https://re-zero-anime.jp/news/) | `f90c33d0a9fc` |
+| gd4 | 420 × 420 | [Preview](../../assets/media/publicity/memorysnow-assets-news-109-gd4--3c831ae97d08.jpg) | [Original file](https://re-zero-anime.jp/memorysnow/assets/news/109/gd4.jpg) · [Page](https://re-zero-anime.jp/memorysnow/news/) | `3c831ae97d08` |
+| gd4 | 600 × 700 | [Preview](../../assets/media/publicity/memorysnow-assets-news-115-gd4--fe0107656a0e.png) | [Original file](https://re-zero-anime.jp/memorysnow/assets/news/115/gd4.png) · [Page](https://re-zero-anime.jp/memorysnow/news/) | `fe0107656a0e` |
+| gd4 | 420 × 420 | [Preview](../../assets/media/publicity/memorysnow-assets-news-33-gd4--837ab5d7521c.jpg) | [Original file](https://re-zero-anime.jp/memorysnow/assets/news/33/gd4.jpg) · [Page](https://re-zero-anime.jp/memorysnow/news/) | `837ab5d7521c` |
+| gd4 | 420 × 420 | [Preview](../../assets/media/publicity/memorysnow-assets-news-36-gd4--36324837a42c.jpg) | [Original file](https://re-zero-anime.jp/memorysnow/assets/news/36/gd4.jpg) · [Page](https://re-zero-anime.jp/memorysnow/news/) | `36324837a42c` |
+| gd4 | 420 × 420 | [Preview](../../assets/media/publicity/memorysnow-assets-news-51-gd4--89ebb687cbeb.jpg) | [Original file](https://re-zero-anime.jp/memorysnow/assets/news/51/gd4.jpg) · [Page](https://re-zero-anime.jp/memorysnow/news/) | `89ebb687cbeb` |
+| gd4 | 420 × 203 | [Preview](../../assets/media/publicity/memorysnow-assets-news-97-gd4--be7245249127.png) | [Original file](https://re-zero-anime.jp/memorysnow/assets/news/97/gd4.png) · [Page](https://re-zero-anime.jp/memorysnow/news/) | `be7245249127` |
+| gd4 | 860 × 860 | [Preview](../../assets/media/publicity/tv-assets-news-201005-tv-2-gd4--d2f25709b2fc.png) | [Original file](https://re-zero-anime.jp/tv/assets/news/201005-tv-2/gd4.png) · [Page](https://re-zero-anime.jp/news/index_8.html) | `d2f25709b2fc` |
+| gd4 | 1280 × 905 | [Preview](../../assets/media/publicity/tv-assets-news-210617-tv-1-gd4--d41bdf90ae38.jpg) | [Original file](https://re-zero-anime.jp/tv/assets/news/210617-tv-1/gd4.jpg) · [Page](https://re-zero-anime.jp/news/index_14.html) | `d41bdf90ae38` |
+| gd4 | 1200 × 1037 | [Preview](../../assets/media/publicity/tv-assets-news-240704-tv-1-gd4--57d6f4b26b6a.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/240704-tv-1/gd4.webp) · [Page](https://re-zero-anime.jp/news/index_17.html) | `57d6f4b26b6a` |
+| gd4 | 1200 × 1486 | [Preview](../../assets/media/publicity/tv-assets-news-240719-tv-1-gd4--676f5b04f887.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/240719-tv-1/gd4.webp) · [Page](https://re-zero-anime.jp/news/index_17.html) | `676f5b04f887` |
+| gd4 | 1200 × 1144 | [Preview](../../assets/media/publicity/tv-assets-news-240906-tv-1-gd4--f182b9988ea5.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/240906-tv-1/gd4.webp) · [Page](https://re-zero-anime.jp/news/index_18.html) | `f182b9988ea5` |
+| gd4 | 1280 × 1280 | [Preview](../../assets/media/publicity/tv-assets-news-241120-tv-1-gd4--1728030f0d9e.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/241120-tv-1/gd4.webp) · [Page](https://re-zero-anime.jp/news/index_22.html) | `1728030f0d9e` |
+| gd4 | 2000 × 2000 | [Preview](../../assets/media/publicity/tv-assets-news-250124-tv-1-gd4--2263753ca262.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/250124-tv-1/gd4.webp?v2) · [Page](https://re-zero-anime.jp/news/index_22.html) | `2263753ca262` |
+| gd4 | 1280 × 1280 | [Preview](../../assets/media/publicity/tv-assets-news-250307-tv-1-gd4--82be6d86d771.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/250307-tv-1/gd4.webp) · [Page](https://re-zero-anime.jp/news/index_23.html) | `82be6d86d771` |
+| gd4 | 1280 × 1280 | [Preview](../../assets/media/publicity/tv-assets-news-250612-tv-1-gd4--afc353900538.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/250612-tv-1/gd4.webp) · [Page](https://re-zero-anime.jp/news/index_24.html) | `afc353900538` |
+| gd4 | 1280 × 1280 | [Preview](../../assets/media/publicity/tv-assets-news-250630-tv-3-gd4--cdc84d6953fc.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/250630-tv-3/gd4.webp) · [Page](https://re-zero-anime.jp/news/index_24.html) | `cdc84d6953fc` |
+| gd4 | 2000 × 2000 | [Preview](../../assets/media/publicity/tv-assets-news-250801-tv-1-gd4--a83776d100f7.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/250801-tv-1/gd4.webp) · [Page](https://re-zero-anime.jp/news/index_24.html) | `a83776d100f7` |
+| gd4 | 1200 × 1200 | [Preview](../../assets/media/publicity/tv-assets-news-250904-tv-1-gd4--70315beb02a0.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/250904-tv-1/gd4.webp) · [Page](https://re-zero-anime.jp/news/index_24.html) | `70315beb02a0` |
+| gd4 | 1280 × 1280 | [Preview](../../assets/media/publicity/tv-assets-news-251031-tv-1-gd4--bbe61f7c42e6.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/251031-tv-1/gd4.webp) · [Page](https://re-zero-anime.jp/news/index_25.html) | `bbe61f7c42e6` |
+| gd4 | 1280 × 1280 | [Preview](../../assets/media/publicity/tv-assets-news-251205-tv-1-gd4--51c7766761fd.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/251205-tv-1/gd4.webp) · [Page](https://re-zero-anime.jp/news/index_25.html) | `51c7766761fd` |
+| gd4 | 1280 × 1280 | [Preview](../../assets/media/publicity/tv-assets-news-251212-tv-2-gd4--da6ff8902525.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/251212-tv-2/gd4.webp) · [Page](https://re-zero-anime.jp/news/index_26.html) | `da6ff8902525` |
+| gd4 | 1280 × 1280 | [Preview](../../assets/media/publicity/tv-assets-news-260107-tv-1-gd4--20d5b5192321.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/260107-tv-1/gd4.webp?v2) · [Page](https://re-zero-anime.jp/news/index_26.html) | `20d5b5192321` |
+| gd4 | 1280 × 1280 | [Preview](../../assets/media/publicity/tv-assets-news-260128-tv-1-gd4--25023d30bbfe.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/260128-tv-1/gd4.webp?v2) · [Page](https://re-zero-anime.jp/news/index_26.html) | `25023d30bbfe` |
+| gd4 | 2000 × 2000 | [Preview](../../assets/media/publicity/tv-assets-news-260304-tv-1-gd4--998c40c782a9.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/260304-tv-1/gd4.webp?v1) · [Page](https://re-zero-anime.jp/news/index_27.html) | `998c40c782a9` |
+| gd4 | 1280 × 1280 | [Preview](../../assets/media/publicity/tv-assets-news-260624-tv-1-gd4--5179e7ea9642.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/260624-tv-1/gd4.webp) · [Page](https://re-zero-anime.jp/news/) | `5179e7ea9642` |
+| gd4 | 1280 × 1280 | [Preview](../../assets/media/publicity/tv-assets-news-260722-tv-1-gd4--6e66b1ad8ecb.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/260722-tv-1/gd4.webp) · [Page](https://re-zero-anime.jp/news/) | `6e66b1ad8ecb` |
+| gd4 | 2000 × 2000 | [Preview](../../assets/media/publicity/tv-assets-news-260807-tv-1-gd4--8f6eba9f0d75.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/260807-tv-1/gd4.webp) · [Page](https://re-zero-anime.jp/news/) | `8f6eba9f0d75` |
+| gd4 | 1280 × 1280 | [Preview](../../assets/media/publicity/tv-assets-news-260904-tv-1-gd4--18499ee913cd.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/260904-tv-1/gd4.webp) · [Page](https://re-zero-anime.jp/news/) | `18499ee913cd` |
+| gd4 | 1280 × 1280 | [Preview](../../assets/media/publicity/tv-assets-news-261022-tv-1-gd4--7207e8e60330.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/261022-tv-1/gd4.webp) · [Page](https://re-zero-anime.jp/news/) | `7207e8e60330` |
+| gd4 | 1280 × 1280 | [Preview](../../assets/media/publicity/tv-assets-news-261031-tv-1-gd4--56a66ea4d753.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/261031-tv-1/gd4.webp) · [Page](https://re-zero-anime.jp/news/) | `56a66ea4d753` |
+| gd4 | 1280 × 1280 | [Preview](../../assets/media/publicity/tv-assets-news-261204-tv-1-gd4--5e8835386c2e.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/261204-tv-1/gd4.webp) · [Page](https://re-zero-anime.jp/news/) | `5e8835386c2e` |
+| gd5 | 420 × 420 | [Preview](../../assets/media/publicity/memorysnow-assets-news-109-gd5--349abf03b76c.jpg) | [Original file](https://re-zero-anime.jp/memorysnow/assets/news/109/gd5.jpg) · [Page](https://re-zero-anime.jp/memorysnow/news/) | `349abf03b76c` |
+| gd5 | 600 × 700 | [Preview](../../assets/media/publicity/memorysnow-assets-news-115-gd5--d81fd53df074.png) | [Original file](https://re-zero-anime.jp/memorysnow/assets/news/115/gd5.png) · [Page](https://re-zero-anime.jp/memorysnow/news/) | `d81fd53df074` |
+| gd5 | 420 × 420 | [Preview](../../assets/media/publicity/memorysnow-assets-news-33-gd5--0ed08b08b94a.jpg) | [Original file](https://re-zero-anime.jp/memorysnow/assets/news/33/gd5.jpg) · [Page](https://re-zero-anime.jp/memorysnow/news/) | `0ed08b08b94a` |
+| gd5 | 420 × 420 | [Preview](../../assets/media/publicity/memorysnow-assets-news-36-gd5--d2aabbe00a36.jpg) | [Original file](https://re-zero-anime.jp/memorysnow/assets/news/36/gd5.jpg) · [Page](https://re-zero-anime.jp/memorysnow/news/) | `d2aabbe00a36` |
+| gd5 | 420 × 420 | [Preview](../../assets/media/publicity/memorysnow-assets-news-51-gd5--0e17a2d3153a.jpg) | [Original file](https://re-zero-anime.jp/memorysnow/assets/news/51/gd5.jpg) · [Page](https://re-zero-anime.jp/memorysnow/news/) | `0e17a2d3153a` |
+| gd5 | 204 × 248 | [Preview](../../assets/media/publicity/memorysnow-assets-news-97-gd5--24f143544ed9.png) | [Original file](https://re-zero-anime.jp/memorysnow/assets/news/97/gd5.png) · [Page](https://re-zero-anime.jp/memorysnow/news/) | `24f143544ed9` |
+| gd5 | 860 × 860 | [Preview](../../assets/media/publicity/tv-assets-news-201005-tv-2-gd5--8216894c890b.png) | [Original file](https://re-zero-anime.jp/tv/assets/news/201005-tv-2/gd5.png) · [Page](https://re-zero-anime.jp/news/index_8.html) | `8216894c890b` |
+| gd5 | 658 × 890 | [Preview](../../assets/media/publicity/tv-assets-news-240704-tv-1-gd5--03eb16c94cd4.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/240704-tv-1/gd5.webp) · [Page](https://re-zero-anime.jp/news/index_17.html) | `03eb16c94cd4` |
+| gd5 | 1200 × 997 | [Preview](../../assets/media/publicity/tv-assets-news-240719-tv-1-gd5--bc397437fc57.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/240719-tv-1/gd5.webp) · [Page](https://re-zero-anime.jp/news/index_17.html) | `bc397437fc57` |
+| gd5 | 1280 × 1280 | [Preview](../../assets/media/publicity/tv-assets-news-241120-tv-1-gd5--bbf01c84277f.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/241120-tv-1/gd5.webp) · [Page](https://re-zero-anime.jp/news/index_22.html) | `bbf01c84277f` |
+| gd5 | 2000 × 2000 | [Preview](../../assets/media/publicity/tv-assets-news-250124-tv-1-gd5--dd3f7b4db895.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/250124-tv-1/gd5.webp?v2) · [Page](https://re-zero-anime.jp/news/index_22.html) | `dd3f7b4db895` |
+| gd5 | 1200 × 1355 | [Preview](../../assets/media/publicity/tv-assets-news-250307-tv-1-gd5--38393cca47e2.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/250307-tv-1/gd5.webp) · [Page](https://re-zero-anime.jp/news/index_23.html) | `38393cca47e2` |
+| gd5 | 1280 × 1280 | [Preview](../../assets/media/publicity/tv-assets-news-250612-tv-1-gd5--03c98aee4a60.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/250612-tv-1/gd5.webp) · [Page](https://re-zero-anime.jp/news/index_24.html) | `03c98aee4a60` |
+| gd5 | 2000 × 2000 | [Preview](../../assets/media/publicity/tv-assets-news-250801-tv-1-gd5--a52ca75f66a9.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/250801-tv-1/gd5.webp) · [Page](https://re-zero-anime.jp/news/index_24.html) | `a52ca75f66a9` |
+| gd5 | 1280 × 1280 | [Preview](../../assets/media/publicity/tv-assets-news-251205-tv-1-gd5--80cd581b65d2.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/251205-tv-1/gd5.webp) · [Page](https://re-zero-anime.jp/news/index_25.html) | `80cd581b65d2` |
+| gd5 | 1280 × 1280 | [Preview](../../assets/media/publicity/tv-assets-news-260128-tv-1-gd5--af0a4fa0fb43.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/260128-tv-1/gd5.webp?v2) · [Page](https://re-zero-anime.jp/news/index_26.html) | `af0a4fa0fb43` |
+| gd5 | 2000 × 2000 | [Preview](../../assets/media/publicity/tv-assets-news-260304-tv-1-gd5--349b60ca187f.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/260304-tv-1/gd5.webp?v1) · [Page](https://re-zero-anime.jp/news/index_27.html) | `349b60ca187f` |
+| gd5 | 1280 × 1280 | [Preview](../../assets/media/publicity/tv-assets-news-260624-tv-1-gd5--756405fd76cd.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/260624-tv-1/gd5.webp) · [Page](https://re-zero-anime.jp/news/) | `756405fd76cd` |
+| gd5 | 1280 × 1280 | [Preview](../../assets/media/publicity/tv-assets-news-260904-tv-1-gd5--85340a1baccc.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/260904-tv-1/gd5.webp) · [Page](https://re-zero-anime.jp/news/) | `85340a1baccc` |
+| gd5 | 1280 × 1280 | [Preview](../../assets/media/publicity/tv-assets-news-261022-tv-1-gd5--068426b6683f.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/261022-tv-1/gd5.webp) · [Page](https://re-zero-anime.jp/news/) | `068426b6683f` |
+| gd5 | 1280 × 1280 | [Preview](../../assets/media/publicity/tv-assets-news-261204-tv-1-gd5--725fac7c4b5c.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/261204-tv-1/gd5.webp) · [Page](https://re-zero-anime.jp/news/) | `725fac7c4b5c` |
+| gd6 | 420 × 420 | [Preview](../../assets/media/publicity/memorysnow-assets-news-109-gd6--c8318f293887.jpg) | [Original file](https://re-zero-anime.jp/memorysnow/assets/news/109/gd6.jpg) · [Page](https://re-zero-anime.jp/memorysnow/news/) | `c8318f293887` |
+| gd6 | 420 × 420 | [Preview](../../assets/media/publicity/memorysnow-assets-news-33-gd6--159a0f556e73.jpg) | [Original file](https://re-zero-anime.jp/memorysnow/assets/news/33/gd6.jpg) · [Page](https://re-zero-anime.jp/memorysnow/news/) | `159a0f556e73` |
+| gd6 | 420 × 420 | [Preview](../../assets/media/publicity/memorysnow-assets-news-36-gd6--0446e2b3dedb.jpg) | [Original file](https://re-zero-anime.jp/memorysnow/assets/news/36/gd6.jpg) · [Page](https://re-zero-anime.jp/memorysnow/news/) | `0446e2b3dedb` |
+| gd6 | 420 × 420 | [Preview](../../assets/media/publicity/memorysnow-assets-news-51-gd6--9b72e43f29cf.jpg) | [Original file](https://re-zero-anime.jp/memorysnow/assets/news/51/gd6.jpg) · [Page](https://re-zero-anime.jp/memorysnow/news/) | `9b72e43f29cf` |
+| gd6 | 860 × 860 | [Preview](../../assets/media/publicity/tv-assets-news-201005-tv-2-gd6--65780bdda5b6.png) | [Original file](https://re-zero-anime.jp/tv/assets/news/201005-tv-2/gd6.png) · [Page](https://re-zero-anime.jp/news/index_8.html) | `65780bdda5b6` |
+| gd6 | 1200 × 622 | [Preview](../../assets/media/publicity/tv-assets-news-240704-tv-1-gd6--808dc25f7c2a.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/240704-tv-1/gd6.webp) · [Page](https://re-zero-anime.jp/news/index_17.html) | `808dc25f7c2a` |
+| gd6 | 1280 × 1280 | [Preview](../../assets/media/publicity/tv-assets-news-241120-tv-1-gd6--0740f486378b.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/241120-tv-1/gd6.webp) · [Page](https://re-zero-anime.jp/news/index_22.html) | `0740f486378b` |
+| gd6 | 2000 × 2000 | [Preview](../../assets/media/publicity/tv-assets-news-250124-tv-1-gd6--efeae99d90c3.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/250124-tv-1/gd6.webp) · [Page](https://re-zero-anime.jp/news/index_22.html) | `efeae99d90c3` |
+| gd6 | 1280 × 1280 | [Preview](../../assets/media/publicity/tv-assets-news-260128-tv-1-gd6--ec6ebe4a0a19.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/260128-tv-1/gd6.webp?v2) · [Page](https://re-zero-anime.jp/news/index_26.html) | `ec6ebe4a0a19` |
+| gd6 | 1280 × 1280 | [Preview](../../assets/media/publicity/tv-assets-news-260624-tv-1-gd6--59dc5a40c8d4.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/260624-tv-1/gd6.webp) · [Page](https://re-zero-anime.jp/news/) | `59dc5a40c8d4` |
+| gd6 | 1280 × 1280 | [Preview](../../assets/media/publicity/tv-assets-news-261022-tv-1-gd6--bb4e823755d8.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/261022-tv-1/gd6.webp) · [Page](https://re-zero-anime.jp/news/) | `bb4e823755d8` |
+| gd7 | 420 × 420 | [Preview](../../assets/media/publicity/memorysnow-assets-news-109-gd7--8b5f75a195de.jpg) | [Original file](https://re-zero-anime.jp/memorysnow/assets/news/109/gd7.jpg) · [Page](https://re-zero-anime.jp/memorysnow/news/) | `8b5f75a195de` |
+| gd7 | 420 × 420 | [Preview](../../assets/media/publicity/memorysnow-assets-news-36-gd7--dd5c9eb4d9bb.jpg) | [Original file](https://re-zero-anime.jp/memorysnow/assets/news/36/gd7.jpg) · [Page](https://re-zero-anime.jp/memorysnow/news/) | `dd5c9eb4d9bb` |
+| gd7 | 420 × 420 | [Preview](../../assets/media/publicity/memorysnow-assets-news-51-gd7--1079a15d8ab6.jpg) | [Original file](https://re-zero-anime.jp/memorysnow/assets/news/51/gd7.jpg) · [Page](https://re-zero-anime.jp/memorysnow/news/) | `1079a15d8ab6` |
+| gd7 | 860 × 860 | [Preview](../../assets/media/publicity/tv-assets-news-201005-tv-2-gd7--936a3d5d7eb0.png) | [Original file](https://re-zero-anime.jp/tv/assets/news/201005-tv-2/gd7.png) · [Page](https://re-zero-anime.jp/news/index_8.html) | `936a3d5d7eb0` |
+| gd7 | 1200 × 1032 | [Preview](../../assets/media/publicity/tv-assets-news-240704-tv-1-gd7--f2effff225d6.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/240704-tv-1/gd7.webp) · [Page](https://re-zero-anime.jp/news/index_17.html) | `f2effff225d6` |
+| gd7 | 1280 × 1280 | [Preview](../../assets/media/publicity/tv-assets-news-241120-tv-1-gd7--cc91b3552e60.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/241120-tv-1/gd7.webp) · [Page](https://re-zero-anime.jp/news/index_22.html) | `cc91b3552e60` |
+| gd7 | 2000 × 2000 | [Preview](../../assets/media/publicity/tv-assets-news-250124-tv-1-gd7--304e624148ca.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/250124-tv-1/gd7.webp) · [Page](https://re-zero-anime.jp/news/index_22.html) | `304e624148ca` |
+| gd7 | 1280 × 1280 | [Preview](../../assets/media/publicity/tv-assets-news-260128-tv-1-gd7--37c318cc369b.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/260128-tv-1/gd7.webp?v2) · [Page](https://re-zero-anime.jp/news/index_26.html) | `37c318cc369b` |
+| gd7 | 1280 × 1280 | [Preview](../../assets/media/publicity/tv-assets-news-260624-tv-1-gd7--212dd31d69d0.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/260624-tv-1/gd7.webp) · [Page](https://re-zero-anime.jp/news/) | `212dd31d69d0` |
+| gd7 | 1280 × 1280 | [Preview](../../assets/media/publicity/tv-assets-news-261022-tv-1-gd7--aff471d68dac.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/261022-tv-1/gd7.webp) · [Page](https://re-zero-anime.jp/news/) | `aff471d68dac` |
+| gd8 | 420 × 420 | [Preview](../../assets/media/publicity/memorysnow-assets-news-109-gd8--c3f2d23d6b88.jpg) | [Original file](https://re-zero-anime.jp/memorysnow/assets/news/109/gd8.jpg) · [Page](https://re-zero-anime.jp/memorysnow/news/) | `c3f2d23d6b88` |
+| gd8 | 420 × 420 | [Preview](../../assets/media/publicity/memorysnow-assets-news-51-gd8--71ded75f1fa5.jpg) | [Original file](https://re-zero-anime.jp/memorysnow/assets/news/51/gd8.jpg) · [Page](https://re-zero-anime.jp/memorysnow/news/) | `71ded75f1fa5` |
+| gd8 | 1280 × 1280 | [Preview](../../assets/media/publicity/tv-assets-news-241120-tv-1-gd8--68e8750baa2e.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/241120-tv-1/gd8.webp) · [Page](https://re-zero-anime.jp/news/index_22.html) | `68e8750baa2e` |
+| gd8 | 2001 × 2001 | [Preview](../../assets/media/publicity/tv-assets-news-250124-tv-1-gd8--65746c35f7aa.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/250124-tv-1/gd8.webp?v2) · [Page](https://re-zero-anime.jp/news/index_22.html) | `65746c35f7aa` |
+| gd8 | 1280 × 1280 | [Preview](../../assets/media/publicity/tv-assets-news-260128-tv-1-gd8--7e4bb4260858.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/260128-tv-1/gd8.webp?v2) · [Page](https://re-zero-anime.jp/news/index_26.html) | `7e4bb4260858` |
+| gd8 | 1280 × 1280 | [Preview](../../assets/media/publicity/tv-assets-news-260624-tv-1-gd8--58a0f97ed631.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/260624-tv-1/gd8.webp) · [Page](https://re-zero-anime.jp/news/) | `58a0f97ed631` |
+| gd8 | 1280 × 1280 | [Preview](../../assets/media/publicity/tv-assets-news-261022-tv-1-gd8--f61527f87f4d.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/261022-tv-1/gd8.webp) · [Page](https://re-zero-anime.jp/news/) | `f61527f87f4d` |
+| gd9 | 420 × 420 | [Preview](../../assets/media/publicity/memorysnow-assets-news-51-gd9--e4bf65500297.jpg) | [Original file](https://re-zero-anime.jp/memorysnow/assets/news/51/gd9.jpg) · [Page](https://re-zero-anime.jp/memorysnow/news/) | `e4bf65500297` |
+| gd9 | 1280 × 1280 | [Preview](../../assets/media/publicity/tv-assets-news-241120-tv-1-gd9--cf5cafbe8c1a.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/241120-tv-1/gd9.webp) · [Page](https://re-zero-anime.jp/news/index_22.html) | `cf5cafbe8c1a` |
+| gd9 | 2000 × 2000 | [Preview](../../assets/media/publicity/tv-assets-news-250124-tv-1-gd9--c65aef6933a9.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/250124-tv-1/gd9.webp) · [Page](https://re-zero-anime.jp/news/index_22.html) | `c65aef6933a9` |
+| gd9 | 1280 × 1280 | [Preview](../../assets/media/publicity/tv-assets-news-260128-tv-1-gd9--01594665ec0e.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/260128-tv-1/gd9.webp?v2) · [Page](https://re-zero-anime.jp/news/index_26.html) | `01594665ec0e` |
+| gd9 | 1280 × 1280 | [Preview](../../assets/media/publicity/tv-assets-news-260624-tv-1-gd9--62149f4a806b.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/260624-tv-1/gd9.webp) · [Page](https://re-zero-anime.jp/news/) | `62149f4a806b` |
+| gd9 | 1280 × 1280 | [Preview](../../assets/media/publicity/tv-assets-news-261022-tv-1-gd9--776378726a96.webp) | [Original file](https://re-zero-anime.jp/tv/assets/news/261022-tv-1/gd9.webp) · [Page](https://re-zero-anime.jp/news/) | `776378726a96` |
+| gdo1 | 860 × 860 | [Preview](../../assets/media/publicity/tv-assets-news-201005-tv-2-gdo1--af4d5d05aacc.png) | [Original file](https://re-zero-anime.jp/tv/assets/news/201005-tv-2/gdo1.png) · [Page](https://re-zero-anime.jp/news/index_8.html) | `af4d5d05aacc` |
+| gdo2 | 860 × 860 | [Preview](../../assets/media/publicity/tv-assets-news-201005-tv-2-gdo2--47ad69e303d2.png) | [Original file](https://re-zero-anime.jp/tv/assets/news/201005-tv-2/gdo2.png) · [Page](https://re-zero-anime.jp/news/index_8.html) | `47ad69e303d2` |

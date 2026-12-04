@@ -1,108 +1,108 @@
-# 原作与漫画封面
+# Novel and manga covers
 
-共 225 份。第 2/3 页。 [返回目录](../../README.md)
+225 images · Page 2 of 3 · [Image folder](../../assets/media/book-covers/) · [All categories](../../README.md)
 
 [1](book-covers.md) · 2 · [3](book-covers-3.md)
 
-| 条目 | 尺寸 | 图像 | 出处 | MD5 前缀 |
+| Title | Dimensions | Image | Source | MD5 prefix |
 | --- | ---: | --- | --- | --- |
-| ep3-11 | 400 × 569 | [打开](https://re-zero-anime.jp/assets/books/comic/ep3_11.jpg) | [来源页](https://re-zero-anime.jp/books/comic.html) | `0c3ad6502c20` |
-| ep3-2 | 400 × 569 | [打开](https://re-zero-anime.jp/assets/books/comic/ep3_2.jpg) | [来源页](https://re-zero-anime.jp/books/comic.html) | `bba6e32da5bc` |
-| ep3-3 | 400 × 569 | [打开](https://re-zero-anime.jp/assets/books/comic/ep3_3.jpg) | [来源页](https://re-zero-anime.jp/books/comic.html) | `acc12e9b0e17` |
-| ep3-4 | 400 × 569 | [打开](https://re-zero-anime.jp/assets/books/comic/ep3_4.jpg) | [来源页](https://re-zero-anime.jp/books/comic.html) | `70705f02a904` |
-| ep3-5 | 400 × 569 | [打开](https://re-zero-anime.jp/assets/books/comic/ep3_5.jpg) | [来源页](https://re-zero-anime.jp/books/comic.html) | `203dc9e159d6` |
-| ep3-6 | 400 × 569 | [打开](https://re-zero-anime.jp/assets/books/comic/ep3_6.jpg) | [来源页](https://re-zero-anime.jp/books/comic.html) | `16f3c9677d8f` |
-| ep3-7 | 400 × 569 | [打开](https://re-zero-anime.jp/assets/books/comic/ep3_7.jpg) | [来源页](https://re-zero-anime.jp/books/comic.html) | `8e8efb80a809` |
-| ep3-8 | 400 × 569 | [打开](https://re-zero-anime.jp/assets/books/comic/ep3_8.jpg) | [来源页](https://re-zero-anime.jp/books/comic.html) | `e1ade9f0e252` |
-| ep3-9 | 400 × 569 | [打开](https://re-zero-anime.jp/assets/books/comic/ep3_9.jpg) | [来源页](https://re-zero-anime.jp/books/comic.html) | `3becbcbb424d` |
-| ep4-1 | 400 × 569 | [打开](https://re-zero-anime.jp/assets/books/comic/ep4_1.jpg) | [来源页](https://re-zero-anime.jp/books/comic.html) | `80e0d54379a1` |
-| ep4-2 | 400 × 569 | [打开](https://re-zero-anime.jp/assets/books/comic/ep4_2.jpg) | [来源页](https://re-zero-anime.jp/books/comic.html) | `c5fbad5b79ee` |
-| ep4-3 | 400 × 569 | [打开](https://re-zero-anime.jp/assets/books/comic/ep4_3.jpg) | [来源页](https://re-zero-anime.jp/books/comic.html) | `e37745bba547` |
-| ep4-4 | 400 × 567 | [打开](https://re-zero-anime.jp/assets/books/comic/ep4_4.jpg) | [来源页](https://re-zero-anime.jp/books/comic.html) | `9f50413a3e57` |
-| ep4-5 | 400 × 567 | [打开](https://re-zero-anime.jp/assets/books/comic/ep4_5.jpg) | [来源页](https://re-zero-anime.jp/books/comic.html) | `7475eb28299a` |
-| ep4-6 | 400 × 567 | [打开](https://re-zero-anime.jp/assets/books/comic/ep4_6.jpg) | [来源页](https://re-zero-anime.jp/) | `d958dc791ba4` |
-| ex-1 | 400 × 564 | [打开](https://re-zero-anime.jp/assets/books/novel/ex_1.jpg) | [来源页](https://re-zero-anime.jp/books/) | `660b151bf0bb` |
-| ex-2 | 400 × 564 | [打开](https://re-zero-anime.jp/assets/books/novel/ex_2.jpg) | [来源页](https://re-zero-anime.jp/books/) | `61b5f28e10da` |
-| ex-3 | 400 × 567 | [打开](https://re-zero-anime.jp/assets/books/novel/ex_3.jpg) | [来源页](https://re-zero-anime.jp/books/) | `f8e6fffef249` |
-| ex-4 | 352 × 500 | [打开](https://re-zero-anime.jp/assets/books/novel/ex_4.jpg) | [来源页](https://re-zero-anime.jp/books/) | `075d60d62b14` |
-| ex-5 | 400 × 567 | [打开](https://re-zero-anime.jp/assets/books/novel/ex_5.jpg) | [来源页](https://re-zero-anime.jp/books/) | `c1cc04c7996d` |
-| hkt-1 | 400 × 569 | [打开](https://re-zero-anime.jp/assets/books/comic/hkt_1.jpg) | [来源页](https://re-zero-anime.jp/books/comic.html) | `a1d990fce47f` |
-| knk-1 | 400 × 569 | [打开](https://re-zero-anime.jp/assets/books/comic/knk_1.jpg) | [来源页](https://re-zero-anime.jp/books/comic.html) | `0d4882f596ad` |
-| knk-2 | 400 × 569 | [打开](https://re-zero-anime.jp/assets/books/comic/knk_2.jpg) | [来源页](https://re-zero-anime.jp/books/comic.html) | `81cc5e86ac15` |
-| knk-3 | 400 × 568 | [打开](https://re-zero-anime.jp/assets/books/comic/knk_3.jpg) | [来源页](https://re-zero-anime.jp/books/comic.html) | `02fb82a638fe` |
-| knk-4 | 400 × 567 | [打开](https://re-zero-anime.jp/assets/books/comic/knk_4.jpg) | [来源页](https://re-zero-anime.jp/books/comic.html) | `aeb09643fea4` |
-| mk-1 | 220 × 311 | [打开](https://re-zero-anime.jp/assets/books/mook/mk_1.jpg) | [来源页](https://re-zero-anime.jp/books/mook.html) | `3a42e1921858` |
-| mk-2 | 220 × 310 | [打开](https://re-zero-anime.jp/assets/books/mook/mk_2.jpg) | [来源页](https://re-zero-anime.jp/books/mook.html) | `7d50cffddd28` |
-| mk-3 | 400 × 565 | [打开](https://re-zero-anime.jp/assets/books/mook/mk_3.jpg) | [来源页](https://re-zero-anime.jp/books/mook.html) | `353c284c5511` |
-| org-1 | 400 × 564 | [打开](https://re-zero-anime.jp/assets/books/novel/org_1.jpg) | [来源页](https://re-zero-anime.jp/books/) | `c0d58a3906d0` |
-| org-10 | 400 × 564 | [打开](https://re-zero-anime.jp/assets/books/novel/org_10.jpg) | [来源页](https://re-zero-anime.jp/books/) | `ec9374aa367a` |
-| org-11 | 400 × 564 | [打开](https://re-zero-anime.jp/assets/books/novel/org_11.jpg) | [来源页](https://re-zero-anime.jp/books/) | `d9b20d30f8e7` |
-| org-12 | 400 × 563 | [打开](https://re-zero-anime.jp/assets/books/novel/org_12.jpg) | [来源页](https://re-zero-anime.jp/books/) | `6924031adc23` |
-| org-13 | 400 × 567 | [打开](https://re-zero-anime.jp/assets/books/novel/org_13.jpg) | [来源页](https://re-zero-anime.jp/books/) | `06f88792016f` |
-| org-14 | 400 × 567 | [打开](https://re-zero-anime.jp/assets/books/novel/org_14.jpg) | [来源页](https://re-zero-anime.jp/books/) | `a61c24a0f66c` |
-| org-15 | 400 × 567 | [打开](https://re-zero-anime.jp/assets/books/novel/org_15.jpg) | [来源页](https://re-zero-anime.jp/books/) | `3e4a1a953f25` |
-| org-16 | 400 × 567 | [打开](https://re-zero-anime.jp/assets/books/novel/org_16.jpg) | [来源页](https://re-zero-anime.jp/books/) | `311556b3d0bb` |
-| org-17 | 400 × 567 | [打开](https://re-zero-anime.jp/assets/books/novel/org_17.jpg) | [来源页](https://re-zero-anime.jp/books/) | `9cd8f665f861` |
-| org-18 | 400 × 567 | [打开](https://re-zero-anime.jp/assets/books/novel/org_18.jpg) | [来源页](https://re-zero-anime.jp/books/) | `f4e70826d157` |
-| org-19 | 400 × 567 | [打开](https://re-zero-anime.jp/assets/books/novel/org_19.jpg) | [来源页](https://re-zero-anime.jp/books/) | `b9e0413b7cab` |
-| org-2 | 400 × 564 | [打开](https://re-zero-anime.jp/assets/books/novel/org_2.jpg) | [来源页](https://re-zero-anime.jp/books/) | `dfde8335621d` |
-| org-20 | 400 × 567 | [打开](https://re-zero-anime.jp/assets/books/novel/org_20.jpg) | [来源页](https://re-zero-anime.jp/books/) | `88eb5223b38a` |
-| org-21 | 400 × 567 | [打开](https://re-zero-anime.jp/assets/books/novel/org_21.jpg) | [来源页](https://re-zero-anime.jp/books/) | `b88f8fb2c9c2` |
-| org-22 | 400 × 567 | [打开](https://re-zero-anime.jp/assets/books/novel/org_22.jpg) | [来源页](https://re-zero-anime.jp/books/) | `6558eb27b550` |
-| org-23 | 400 × 567 | [打开](https://re-zero-anime.jp/assets/books/novel/org_23.jpg) | [来源页](https://re-zero-anime.jp/books/) | `a261d09b38b9` |
-| org-24 | 400 × 568 | [打开](https://re-zero-anime.jp/assets/books/novel/org_24.jpg) | [来源页](https://re-zero-anime.jp/books/) | `d2b791556181` |
-| org-25 | 400 × 567 | [打开](https://re-zero-anime.jp/assets/books/novel/org_25.jpg) | [来源页](https://re-zero-anime.jp/books/) | `67f123c66ac1` |
-| org-26 | 400 × 567 | [打开](https://re-zero-anime.jp/assets/books/novel/org_26.jpg) | [来源页](https://re-zero-anime.jp/books/) | `ca3edc52dd7f` |
-| org-27 | 400 × 567 | [打开](https://re-zero-anime.jp/assets/books/novel/org_27.jpg) | [来源页](https://re-zero-anime.jp/books/) | `90f2076a518f` |
-| org-28 | 400 × 567 | [打开](https://re-zero-anime.jp/assets/books/novel/org_28.jpg) | [来源页](https://re-zero-anime.jp/books/) | `91d7483c59f7` |
-| org-29 | 400 × 567 | [打开](https://re-zero-anime.jp/assets/books/novel/org_29.jpg) | [来源页](https://re-zero-anime.jp/) | `94e45f66c706` |
-| org-3 | 400 × 564 | [打开](https://re-zero-anime.jp/assets/books/novel/org_3.jpg) | [来源页](https://re-zero-anime.jp/books/) | `31ef531a02be` |
-| org-30 | 400 × 567 | [打开](https://re-zero-anime.jp/assets/books/novel/org_30.jpg) | [来源页](https://re-zero-anime.jp/) | `6fd7a656c939` |
-| org-31 | 400 × 567 | [打开](https://re-zero-anime.jp/assets/books/novel/org_31.jpg) | [来源页](https://re-zero-anime.jp/) | `f43dbc268dd9` |
-| org-4 | 400 × 564 | [打开](https://re-zero-anime.jp/assets/books/novel/org_4.jpg) | [来源页](https://re-zero-anime.jp/books/) | `0412866cc593` |
-| org-5 | 400 × 564 | [打开](https://re-zero-anime.jp/assets/books/novel/org_5.jpg) | [来源页](https://re-zero-anime.jp/books/) | `6cb7b9d2a2d0` |
-| org-6 | 400 × 564 | [打开](https://re-zero-anime.jp/assets/books/novel/org_6.jpg) | [来源页](https://re-zero-anime.jp/books/) | `4f7281760871` |
-| org-7 | 400 × 564 | [打开](https://re-zero-anime.jp/assets/books/novel/org_7.jpg) | [来源页](https://re-zero-anime.jp/books/) | `4824e38878c9` |
-| org-8 | 400 × 564 | [打开](https://re-zero-anime.jp/assets/books/novel/org_8.jpg) | [来源页](https://re-zero-anime.jp/books/) | `c320ef76f6cc` |
-| org-9 | 400 × 564 | [打开](https://re-zero-anime.jp/assets/books/novel/org_9.jpg) | [来源页](https://re-zero-anime.jp/books/) | `018ed926a7be` |
-| rep | 400 × 564 | [打开](https://re-zero-anime.jp/assets/books/novel/rep.jpg) | [来源页](https://re-zero-anime.jp/books/) | `231f6bfd2e16` |
-| slide-book-img01 | 70 × 97 | [打开](https://re-zero.com/common/img/home/slide_book_img01.jpg) | [来源页](https://re-zero.com/) | `d56c1ac8d660` |
-| slide-book-img02 | 70 × 97 | [打开](https://re-zero.com/common/img/home/slide_book_img02.jpg) | [来源页](https://re-zero.com/) | `15b50807acfe` |
-| slide-book-img03 | 70 × 97 | [打开](https://re-zero.com/common/img/home/slide_book_img03.jpg) | [来源页](https://re-zero.com/) | `224a5caf5c80` |
-| slide-book-img04 | 70 × 97 | [打开](https://re-zero.com/common/img/home/slide_book_img04.jpg) | [来源页](https://re-zero.com/) | `d4b665897eb5` |
-| slide-book-img05 | 70 × 97 | [打开](https://re-zero.com/common/img/home/slide_book_img05.jpg) | [来源页](https://re-zero.com/) | `4cef141af30c` |
-| slide-book-img06 | 70 × 97 | [打开](https://re-zero.com/common/img/home/slide_book_img06.jpg) | [来源页](https://re-zero.com/) | `8c072b12c45f` |
-| slide-book-img07 | 70 × 97 | [打开](https://re-zero.com/common/img/home/slide_book_img07.jpg) | [来源页](https://re-zero.com/) | `0ca7da5c3866` |
-| slide-book-img08 | 70 × 97 | [打开](https://re-zero.com/common/img/home/slide_book_img08.jpg) | [来源页](https://re-zero.com/) | `d94b91a36d22` |
-| slide-book-img09 | 70 × 97 | [打开](https://re-zero.com/common/img/home/slide_book_img09.jpg) | [来源页](https://re-zero.com/) | `c73d19317f40` |
-| slide-book-img10 | 70 × 97 | [打开](https://re-zero.com/common/img/home/slide_book_img10.jpg) | [来源页](https://re-zero.com/) | `8cd40bf15ccc` |
-| slide-book-img11 | 70 × 97 | [打开](https://re-zero.com/common/img/home/slide_book_img11.jpg) | [来源页](https://re-zero.com/) | `4d400603ccfb` |
-| slide-book-img12 | 70 × 97 | [打开](https://re-zero.com/common/img/home/slide_book_img12.jpg) | [来源页](https://re-zero.com/) | `194f2b5dd6d6` |
-| slide-book-img13 | 70 × 97 | [打开](https://re-zero.com/common/img/home/slide_book_img13.jpg) | [来源页](https://re-zero.com/) | `b936fe57f56c` |
-| slide-book-img14 | 70 × 97 | [打开](https://re-zero.com/common/img/home/slide_book_img14.jpg) | [来源页](https://re-zero.com/) | `2c50ba890e5a` |
-| slide-book-img15 | 70 × 97 | [打开](https://re-zero.com/common/img/home/slide_book_img15.jpg) | [来源页](https://re-zero.com/) | `0d3559dc1cea` |
-| slide-book-img16 | 70 × 97 | [打开](https://re-zero.com/common/img/home/slide_book_img16.jpg) | [来源页](https://re-zero.com/) | `19d9c61fbb76` |
-| slide-book-img17 | 70 × 97 | [打开](https://re-zero.com/common/img/home/slide_book_img17.jpg) | [来源页](https://re-zero.com/) | `423e78ade6cc` |
-| slide-book-img18 | 70 × 97 | [打开](https://re-zero.com/common/img/home/slide_book_img18.jpg) | [来源页](https://re-zero.com/) | `c64c2ff70c1c` |
-| slide-book-img19 | 70 × 97 | [打开](https://re-zero.com/common/img/home/slide_book_img19.jpg) | [来源页](https://re-zero.com/) | `9f65cb398ba6` |
-| slide-book-img20 | 70 × 97 | [打开](https://re-zero.com/common/img/home/slide_book_img20.jpg) | [来源页](https://re-zero.com/) | `c1f5941f2627` |
-| slide-book-img21 | 70 × 97 | [打开](https://re-zero.com/common/img/home/slide_book_img21.jpg) | [来源页](https://re-zero.com/) | `9c868b701341` |
-| slide-book-img22 | 70 × 97 | [打开](https://re-zero.com/common/img/home/slide_book_img22.jpg) | [来源页](https://re-zero.com/) | `c23ce9514f63` |
-| slide-book-img23 | 70 × 99 | [打开](https://re-zero.com/common/img/home/slide_book_img23.jpg) | [来源页](https://re-zero.com/) | `a0dde0dffd4b` |
-| slide-book-img24 | 70 × 97 | [打开](https://re-zero.com/common/img/home/slide_book_img24.jpg) | [来源页](https://re-zero.com/) | `11f235db0e99` |
-| slide-book-img25 | 70 × 97 | [打开](https://re-zero.com/common/img/home/slide_book_img25.jpg) | [来源页](https://re-zero.com/) | `07236d21b329` |
-| slide-book-img26 | 70 × 97 | [打开](https://re-zero.com/common/img/home/slide_book_img26.jpg) | [来源页](https://re-zero.com/) | `54d57ab12d10` |
-| slide-book-img27 | 70 × 97 | [打开](https://re-zero.com/common/img/home/slide_book_img27.jpg) | [来源页](https://re-zero.com/) | `a44c69ff3d32` |
-| slide-book-img28 | 70 × 97 | [打开](https://re-zero.com/common/img/home/slide_book_img28.jpg) | [来源页](https://re-zero.com/) | `2ee37c482a85` |
-| slide-book-img29 | 70 × 97 | [打开](https://re-zero.com/common/img/home/slide_book_img29.jpg) | [来源页](https://re-zero.com/) | `834abb515292` |
-| slide-book-img30 | 70 × 97 | [打开](https://re-zero.com/common/img/home/slide_book_img30.jpg) | [来源页](https://re-zero.com/) | `a40628adcc94` |
-| slide-book-img31 | 70 × 97 | [打开](https://re-zero.com/common/img/home/slide_book_img31.jpg) | [来源页](https://re-zero.com/) | `a863b844f5e8` |
-| slide-book-img32 | 70 × 97 | [打开](https://re-zero.com/common/img/home/slide_book_img32.jpg) | [来源页](https://re-zero.com/) | `289d02d72276` |
-| slide-book-img33 | 70 × 97 | [打开](https://re-zero.com/common/img/home/slide_book_img33.jpg) | [来源页](https://re-zero.com/) | `4d31f353473d` |
-| slide-book-img34 | 70 × 97 | [打开](https://re-zero.com/common/img/home/slide_book_img34.jpg) | [来源页](https://re-zero.com/) | `c6ec77e62eb2` |
-| slide-book-img35 | 70 × 97 | [打开](https://re-zero.com/common/img/home/slide_book_img35.jpg) | [来源页](https://re-zero.com/) | `c80e5a2fc6c7` |
-| slide-book-img36 | 70 × 97 | [打开](https://re-zero.com/common/img/home/slide_book_img36.jpg) | [来源页](https://re-zero.com/) | `a8c0e70b24e8` |
-| slide-book-img37 | 70 × 97 | [打开](https://re-zero.com/common/img/home/slide_book_img37.jpg) | [来源页](https://re-zero.com/) | `0dce2c3f6aa6` |
-| slide-book-img38 | 70 × 97 | [打开](https://re-zero.com/common/img/home/slide_book_img38.jpg) | [来源页](https://re-zero.com/) | `5a283b841aa9` |
-| slide-book-img39 | 70 × 97 | [打开](https://re-zero.com/common/img/home/slide_book_img39.jpg) | [来源页](https://re-zero.com/) | `6f9af8028167` |
-| slide-book-img40 | 70 × 97 | [打开](https://re-zero.com/common/img/home/slide_book_img40.jpg) | [来源页](https://re-zero.com/) | `f123e7f1ce39` |
+| ep3-11 | 400 × 569 | [Preview](../../assets/media/book-covers/assets-books-comic-ep3-11--0c3ad6502c20.jpg) | [Original file](https://re-zero-anime.jp/assets/books/comic/ep3_11.jpg) · [Page](https://re-zero-anime.jp/books/comic.html) | `0c3ad6502c20` |
+| ep3-2 | 400 × 569 | [Preview](../../assets/media/book-covers/assets-books-comic-ep3-2--bba6e32da5bc.jpg) | [Original file](https://re-zero-anime.jp/assets/books/comic/ep3_2.jpg) · [Page](https://re-zero-anime.jp/books/comic.html) | `bba6e32da5bc` |
+| ep3-3 | 400 × 569 | [Preview](../../assets/media/book-covers/assets-books-comic-ep3-3--acc12e9b0e17.jpg) | [Original file](https://re-zero-anime.jp/assets/books/comic/ep3_3.jpg) · [Page](https://re-zero-anime.jp/books/comic.html) | `acc12e9b0e17` |
+| ep3-4 | 400 × 569 | [Preview](../../assets/media/book-covers/assets-books-comic-ep3-4--70705f02a904.jpg) | [Original file](https://re-zero-anime.jp/assets/books/comic/ep3_4.jpg) · [Page](https://re-zero-anime.jp/books/comic.html) | `70705f02a904` |
+| ep3-5 | 400 × 569 | [Preview](../../assets/media/book-covers/assets-books-comic-ep3-5--203dc9e159d6.jpg) | [Original file](https://re-zero-anime.jp/assets/books/comic/ep3_5.jpg) · [Page](https://re-zero-anime.jp/books/comic.html) | `203dc9e159d6` |
+| ep3-6 | 400 × 569 | [Preview](../../assets/media/book-covers/assets-books-comic-ep3-6--16f3c9677d8f.jpg) | [Original file](https://re-zero-anime.jp/assets/books/comic/ep3_6.jpg) · [Page](https://re-zero-anime.jp/books/comic.html) | `16f3c9677d8f` |
+| ep3-7 | 400 × 569 | [Preview](../../assets/media/book-covers/assets-books-comic-ep3-7--8e8efb80a809.jpg) | [Original file](https://re-zero-anime.jp/assets/books/comic/ep3_7.jpg) · [Page](https://re-zero-anime.jp/books/comic.html) | `8e8efb80a809` |
+| ep3-8 | 400 × 569 | [Preview](../../assets/media/book-covers/assets-books-comic-ep3-8--e1ade9f0e252.jpg) | [Original file](https://re-zero-anime.jp/assets/books/comic/ep3_8.jpg) · [Page](https://re-zero-anime.jp/books/comic.html) | `e1ade9f0e252` |
+| ep3-9 | 400 × 569 | [Preview](../../assets/media/book-covers/assets-books-comic-ep3-9--3becbcbb424d.jpg) | [Original file](https://re-zero-anime.jp/assets/books/comic/ep3_9.jpg) · [Page](https://re-zero-anime.jp/books/comic.html) | `3becbcbb424d` |
+| ep4-1 | 400 × 569 | [Preview](../../assets/media/book-covers/assets-books-comic-ep4-1--80e0d54379a1.jpg) | [Original file](https://re-zero-anime.jp/assets/books/comic/ep4_1.jpg) · [Page](https://re-zero-anime.jp/books/comic.html) | `80e0d54379a1` |
+| ep4-2 | 400 × 569 | [Preview](../../assets/media/book-covers/assets-books-comic-ep4-2--c5fbad5b79ee.jpg) | [Original file](https://re-zero-anime.jp/assets/books/comic/ep4_2.jpg) · [Page](https://re-zero-anime.jp/books/comic.html) | `c5fbad5b79ee` |
+| ep4-3 | 400 × 569 | [Preview](../../assets/media/book-covers/assets-books-comic-ep4-3--e37745bba547.jpg) | [Original file](https://re-zero-anime.jp/assets/books/comic/ep4_3.jpg) · [Page](https://re-zero-anime.jp/books/comic.html) | `e37745bba547` |
+| ep4-4 | 400 × 567 | [Preview](../../assets/media/book-covers/assets-books-comic-ep4-4--9f50413a3e57.jpg) | [Original file](https://re-zero-anime.jp/assets/books/comic/ep4_4.jpg) · [Page](https://re-zero-anime.jp/books/comic.html) | `9f50413a3e57` |
+| ep4-5 | 400 × 567 | [Preview](../../assets/media/book-covers/assets-books-comic-ep4-5--7475eb28299a.jpg) | [Original file](https://re-zero-anime.jp/assets/books/comic/ep4_5.jpg) · [Page](https://re-zero-anime.jp/books/comic.html) | `7475eb28299a` |
+| ep4-6 | 400 × 567 | [Preview](../../assets/media/book-covers/assets-books-comic-ep4-6--d958dc791ba4.jpg) | [Original file](https://re-zero-anime.jp/assets/books/comic/ep4_6.jpg) · [Page](https://re-zero-anime.jp/) | `d958dc791ba4` |
+| ex-1 | 400 × 564 | [Preview](../../assets/media/book-covers/assets-books-novel-ex-1--660b151bf0bb.jpg) | [Original file](https://re-zero-anime.jp/assets/books/novel/ex_1.jpg) · [Page](https://re-zero-anime.jp/books/) | `660b151bf0bb` |
+| ex-2 | 400 × 564 | [Preview](../../assets/media/book-covers/assets-books-novel-ex-2--61b5f28e10da.jpg) | [Original file](https://re-zero-anime.jp/assets/books/novel/ex_2.jpg) · [Page](https://re-zero-anime.jp/books/) | `61b5f28e10da` |
+| ex-3 | 400 × 567 | [Preview](../../assets/media/book-covers/assets-books-novel-ex-3--f8e6fffef249.jpg) | [Original file](https://re-zero-anime.jp/assets/books/novel/ex_3.jpg) · [Page](https://re-zero-anime.jp/books/) | `f8e6fffef249` |
+| ex-4 | 352 × 500 | [Preview](../../assets/media/book-covers/assets-books-novel-ex-4--075d60d62b14.jpg) | [Original file](https://re-zero-anime.jp/assets/books/novel/ex_4.jpg) · [Page](https://re-zero-anime.jp/books/) | `075d60d62b14` |
+| ex-5 | 400 × 567 | [Preview](../../assets/media/book-covers/assets-books-novel-ex-5--c1cc04c7996d.jpg) | [Original file](https://re-zero-anime.jp/assets/books/novel/ex_5.jpg) · [Page](https://re-zero-anime.jp/books/) | `c1cc04c7996d` |
+| hkt-1 | 400 × 569 | [Preview](../../assets/media/book-covers/assets-books-comic-hkt-1--a1d990fce47f.jpg) | [Original file](https://re-zero-anime.jp/assets/books/comic/hkt_1.jpg) · [Page](https://re-zero-anime.jp/books/comic.html) | `a1d990fce47f` |
+| knk-1 | 400 × 569 | [Preview](../../assets/media/book-covers/assets-books-comic-knk-1--0d4882f596ad.jpg) | [Original file](https://re-zero-anime.jp/assets/books/comic/knk_1.jpg) · [Page](https://re-zero-anime.jp/books/comic.html) | `0d4882f596ad` |
+| knk-2 | 400 × 569 | [Preview](../../assets/media/book-covers/assets-books-comic-knk-2--81cc5e86ac15.jpg) | [Original file](https://re-zero-anime.jp/assets/books/comic/knk_2.jpg) · [Page](https://re-zero-anime.jp/books/comic.html) | `81cc5e86ac15` |
+| knk-3 | 400 × 568 | [Preview](../../assets/media/book-covers/assets-books-comic-knk-3--02fb82a638fe.jpg) | [Original file](https://re-zero-anime.jp/assets/books/comic/knk_3.jpg) · [Page](https://re-zero-anime.jp/books/comic.html) | `02fb82a638fe` |
+| knk-4 | 400 × 567 | [Preview](../../assets/media/book-covers/assets-books-comic-knk-4--aeb09643fea4.jpg) | [Original file](https://re-zero-anime.jp/assets/books/comic/knk_4.jpg) · [Page](https://re-zero-anime.jp/books/comic.html) | `aeb09643fea4` |
+| mk-1 | 220 × 311 | [Preview](../../assets/media/book-covers/assets-books-mook-mk-1--3a42e1921858.jpg) | [Original file](https://re-zero-anime.jp/assets/books/mook/mk_1.jpg) · [Page](https://re-zero-anime.jp/books/mook.html) | `3a42e1921858` |
+| mk-2 | 220 × 310 | [Preview](../../assets/media/book-covers/assets-books-mook-mk-2--7d50cffddd28.jpg) | [Original file](https://re-zero-anime.jp/assets/books/mook/mk_2.jpg) · [Page](https://re-zero-anime.jp/books/mook.html) | `7d50cffddd28` |
+| mk-3 | 400 × 565 | [Preview](../../assets/media/book-covers/assets-books-mook-mk-3--353c284c5511.jpg) | [Original file](https://re-zero-anime.jp/assets/books/mook/mk_3.jpg) · [Page](https://re-zero-anime.jp/books/mook.html) | `353c284c5511` |
+| org-1 | 400 × 564 | [Preview](../../assets/media/book-covers/assets-books-novel-org-1--c0d58a3906d0.jpg) | [Original file](https://re-zero-anime.jp/assets/books/novel/org_1.jpg) · [Page](https://re-zero-anime.jp/books/) | `c0d58a3906d0` |
+| org-10 | 400 × 564 | [Preview](../../assets/media/book-covers/assets-books-novel-org-10--ec9374aa367a.jpg) | [Original file](https://re-zero-anime.jp/assets/books/novel/org_10.jpg) · [Page](https://re-zero-anime.jp/books/) | `ec9374aa367a` |
+| org-11 | 400 × 564 | [Preview](../../assets/media/book-covers/assets-books-novel-org-11--d9b20d30f8e7.jpg) | [Original file](https://re-zero-anime.jp/assets/books/novel/org_11.jpg) · [Page](https://re-zero-anime.jp/books/) | `d9b20d30f8e7` |
+| org-12 | 400 × 563 | [Preview](../../assets/media/book-covers/assets-books-novel-org-12--6924031adc23.jpg) | [Original file](https://re-zero-anime.jp/assets/books/novel/org_12.jpg) · [Page](https://re-zero-anime.jp/books/) | `6924031adc23` |
+| org-13 | 400 × 567 | [Preview](../../assets/media/book-covers/assets-books-novel-org-13--06f88792016f.jpg) | [Original file](https://re-zero-anime.jp/assets/books/novel/org_13.jpg) · [Page](https://re-zero-anime.jp/books/) | `06f88792016f` |
+| org-14 | 400 × 567 | [Preview](../../assets/media/book-covers/assets-books-novel-org-14--a61c24a0f66c.jpg) | [Original file](https://re-zero-anime.jp/assets/books/novel/org_14.jpg) · [Page](https://re-zero-anime.jp/books/) | `a61c24a0f66c` |
+| org-15 | 400 × 567 | [Preview](../../assets/media/book-covers/assets-books-novel-org-15--3e4a1a953f25.jpg) | [Original file](https://re-zero-anime.jp/assets/books/novel/org_15.jpg) · [Page](https://re-zero-anime.jp/books/) | `3e4a1a953f25` |
+| org-16 | 400 × 567 | [Preview](../../assets/media/book-covers/assets-books-novel-org-16--311556b3d0bb.jpg) | [Original file](https://re-zero-anime.jp/assets/books/novel/org_16.jpg) · [Page](https://re-zero-anime.jp/books/) | `311556b3d0bb` |
+| org-17 | 400 × 567 | [Preview](../../assets/media/book-covers/assets-books-novel-org-17--9cd8f665f861.jpg) | [Original file](https://re-zero-anime.jp/assets/books/novel/org_17.jpg) · [Page](https://re-zero-anime.jp/books/) | `9cd8f665f861` |
+| org-18 | 400 × 567 | [Preview](../../assets/media/book-covers/assets-books-novel-org-18--f4e70826d157.jpg) | [Original file](https://re-zero-anime.jp/assets/books/novel/org_18.jpg) · [Page](https://re-zero-anime.jp/books/) | `f4e70826d157` |
+| org-19 | 400 × 567 | [Preview](../../assets/media/book-covers/assets-books-novel-org-19--b9e0413b7cab.jpg) | [Original file](https://re-zero-anime.jp/assets/books/novel/org_19.jpg) · [Page](https://re-zero-anime.jp/books/) | `b9e0413b7cab` |
+| org-2 | 400 × 564 | [Preview](../../assets/media/book-covers/assets-books-novel-org-2--dfde8335621d.jpg) | [Original file](https://re-zero-anime.jp/assets/books/novel/org_2.jpg) · [Page](https://re-zero-anime.jp/books/) | `dfde8335621d` |
+| org-20 | 400 × 567 | [Preview](../../assets/media/book-covers/assets-books-novel-org-20--88eb5223b38a.jpg) | [Original file](https://re-zero-anime.jp/assets/books/novel/org_20.jpg) · [Page](https://re-zero-anime.jp/books/) | `88eb5223b38a` |
+| org-21 | 400 × 567 | [Preview](../../assets/media/book-covers/assets-books-novel-org-21--b88f8fb2c9c2.jpg) | [Original file](https://re-zero-anime.jp/assets/books/novel/org_21.jpg) · [Page](https://re-zero-anime.jp/books/) | `b88f8fb2c9c2` |
+| org-22 | 400 × 567 | [Preview](../../assets/media/book-covers/assets-books-novel-org-22--6558eb27b550.jpg) | [Original file](https://re-zero-anime.jp/assets/books/novel/org_22.jpg) · [Page](https://re-zero-anime.jp/books/) | `6558eb27b550` |
+| org-23 | 400 × 567 | [Preview](../../assets/media/book-covers/assets-books-novel-org-23--a261d09b38b9.jpg) | [Original file](https://re-zero-anime.jp/assets/books/novel/org_23.jpg) · [Page](https://re-zero-anime.jp/books/) | `a261d09b38b9` |
+| org-24 | 400 × 568 | [Preview](../../assets/media/book-covers/assets-books-novel-org-24--d2b791556181.jpg) | [Original file](https://re-zero-anime.jp/assets/books/novel/org_24.jpg) · [Page](https://re-zero-anime.jp/books/) | `d2b791556181` |
+| org-25 | 400 × 567 | [Preview](../../assets/media/book-covers/assets-books-novel-org-25--67f123c66ac1.jpg) | [Original file](https://re-zero-anime.jp/assets/books/novel/org_25.jpg) · [Page](https://re-zero-anime.jp/books/) | `67f123c66ac1` |
+| org-26 | 400 × 567 | [Preview](../../assets/media/book-covers/assets-books-novel-org-26--ca3edc52dd7f.jpg) | [Original file](https://re-zero-anime.jp/assets/books/novel/org_26.jpg) · [Page](https://re-zero-anime.jp/books/) | `ca3edc52dd7f` |
+| org-27 | 400 × 567 | [Preview](../../assets/media/book-covers/assets-books-novel-org-27--90f2076a518f.jpg) | [Original file](https://re-zero-anime.jp/assets/books/novel/org_27.jpg) · [Page](https://re-zero-anime.jp/books/) | `90f2076a518f` |
+| org-28 | 400 × 567 | [Preview](../../assets/media/book-covers/assets-books-novel-org-28--91d7483c59f7.jpg) | [Original file](https://re-zero-anime.jp/assets/books/novel/org_28.jpg) · [Page](https://re-zero-anime.jp/books/) | `91d7483c59f7` |
+| org-29 | 400 × 567 | [Preview](../../assets/media/book-covers/assets-books-novel-org-29--94e45f66c706.jpg) | [Original file](https://re-zero-anime.jp/assets/books/novel/org_29.jpg) · [Page](https://re-zero-anime.jp/) | `94e45f66c706` |
+| org-3 | 400 × 564 | [Preview](../../assets/media/book-covers/assets-books-novel-org-3--31ef531a02be.jpg) | [Original file](https://re-zero-anime.jp/assets/books/novel/org_3.jpg) · [Page](https://re-zero-anime.jp/books/) | `31ef531a02be` |
+| org-30 | 400 × 567 | [Preview](../../assets/media/book-covers/assets-books-novel-org-30--6fd7a656c939.jpg) | [Original file](https://re-zero-anime.jp/assets/books/novel/org_30.jpg) · [Page](https://re-zero-anime.jp/) | `6fd7a656c939` |
+| org-31 | 400 × 567 | [Preview](../../assets/media/book-covers/assets-books-novel-org-31--f43dbc268dd9.jpg) | [Original file](https://re-zero-anime.jp/assets/books/novel/org_31.jpg) · [Page](https://re-zero-anime.jp/) | `f43dbc268dd9` |
+| org-4 | 400 × 564 | [Preview](../../assets/media/book-covers/assets-books-novel-org-4--0412866cc593.jpg) | [Original file](https://re-zero-anime.jp/assets/books/novel/org_4.jpg) · [Page](https://re-zero-anime.jp/books/) | `0412866cc593` |
+| org-5 | 400 × 564 | [Preview](../../assets/media/book-covers/assets-books-novel-org-5--6cb7b9d2a2d0.jpg) | [Original file](https://re-zero-anime.jp/assets/books/novel/org_5.jpg) · [Page](https://re-zero-anime.jp/books/) | `6cb7b9d2a2d0` |
+| org-6 | 400 × 564 | [Preview](../../assets/media/book-covers/assets-books-novel-org-6--4f7281760871.jpg) | [Original file](https://re-zero-anime.jp/assets/books/novel/org_6.jpg) · [Page](https://re-zero-anime.jp/books/) | `4f7281760871` |
+| org-7 | 400 × 564 | [Preview](../../assets/media/book-covers/assets-books-novel-org-7--4824e38878c9.jpg) | [Original file](https://re-zero-anime.jp/assets/books/novel/org_7.jpg) · [Page](https://re-zero-anime.jp/books/) | `4824e38878c9` |
+| org-8 | 400 × 564 | [Preview](../../assets/media/book-covers/assets-books-novel-org-8--c320ef76f6cc.jpg) | [Original file](https://re-zero-anime.jp/assets/books/novel/org_8.jpg) · [Page](https://re-zero-anime.jp/books/) | `c320ef76f6cc` |
+| org-9 | 400 × 564 | [Preview](../../assets/media/book-covers/assets-books-novel-org-9--018ed926a7be.jpg) | [Original file](https://re-zero-anime.jp/assets/books/novel/org_9.jpg) · [Page](https://re-zero-anime.jp/books/) | `018ed926a7be` |
+| rep | 400 × 564 | [Preview](../../assets/media/book-covers/assets-books-novel-rep--231f6bfd2e16.jpg) | [Original file](https://re-zero-anime.jp/assets/books/novel/rep.jpg) · [Page](https://re-zero-anime.jp/books/) | `231f6bfd2e16` |
+| slide-book-img01 | 70 × 97 | [Preview](../../assets/media/book-covers/common-img-home-slide-book-img01--d56c1ac8d660.jpg) | [Original file](https://re-zero.com/common/img/home/slide_book_img01.jpg) · [Page](https://re-zero.com/) | `d56c1ac8d660` |
+| slide-book-img02 | 70 × 97 | [Preview](../../assets/media/book-covers/common-img-home-slide-book-img02--15b50807acfe.jpg) | [Original file](https://re-zero.com/common/img/home/slide_book_img02.jpg) · [Page](https://re-zero.com/) | `15b50807acfe` |
+| slide-book-img03 | 70 × 97 | [Preview](../../assets/media/book-covers/common-img-home-slide-book-img03--224a5caf5c80.jpg) | [Original file](https://re-zero.com/common/img/home/slide_book_img03.jpg) · [Page](https://re-zero.com/) | `224a5caf5c80` |
+| slide-book-img04 | 70 × 97 | [Preview](../../assets/media/book-covers/common-img-home-slide-book-img04--d4b665897eb5.jpg) | [Original file](https://re-zero.com/common/img/home/slide_book_img04.jpg) · [Page](https://re-zero.com/) | `d4b665897eb5` |
+| slide-book-img05 | 70 × 97 | [Preview](../../assets/media/book-covers/common-img-home-slide-book-img05--4cef141af30c.jpg) | [Original file](https://re-zero.com/common/img/home/slide_book_img05.jpg) · [Page](https://re-zero.com/) | `4cef141af30c` |
+| slide-book-img06 | 70 × 97 | [Preview](../../assets/media/book-covers/common-img-home-slide-book-img06--8c072b12c45f.jpg) | [Original file](https://re-zero.com/common/img/home/slide_book_img06.jpg) · [Page](https://re-zero.com/) | `8c072b12c45f` |
+| slide-book-img07 | 70 × 97 | [Preview](../../assets/media/book-covers/common-img-home-slide-book-img07--0ca7da5c3866.jpg) | [Original file](https://re-zero.com/common/img/home/slide_book_img07.jpg) · [Page](https://re-zero.com/) | `0ca7da5c3866` |
+| slide-book-img08 | 70 × 97 | [Preview](../../assets/media/book-covers/common-img-home-slide-book-img08--d94b91a36d22.jpg) | [Original file](https://re-zero.com/common/img/home/slide_book_img08.jpg) · [Page](https://re-zero.com/) | `d94b91a36d22` |
+| slide-book-img09 | 70 × 97 | [Preview](../../assets/media/book-covers/common-img-home-slide-book-img09--c73d19317f40.jpg) | [Original file](https://re-zero.com/common/img/home/slide_book_img09.jpg) · [Page](https://re-zero.com/) | `c73d19317f40` |
+| slide-book-img10 | 70 × 97 | [Preview](../../assets/media/book-covers/common-img-home-slide-book-img10--8cd40bf15ccc.jpg) | [Original file](https://re-zero.com/common/img/home/slide_book_img10.jpg) · [Page](https://re-zero.com/) | `8cd40bf15ccc` |
+| slide-book-img11 | 70 × 97 | [Preview](../../assets/media/book-covers/common-img-home-slide-book-img11--4d400603ccfb.jpg) | [Original file](https://re-zero.com/common/img/home/slide_book_img11.jpg) · [Page](https://re-zero.com/) | `4d400603ccfb` |
+| slide-book-img12 | 70 × 97 | [Preview](../../assets/media/book-covers/common-img-home-slide-book-img12--194f2b5dd6d6.jpg) | [Original file](https://re-zero.com/common/img/home/slide_book_img12.jpg) · [Page](https://re-zero.com/) | `194f2b5dd6d6` |
+| slide-book-img13 | 70 × 97 | [Preview](../../assets/media/book-covers/common-img-home-slide-book-img13--b936fe57f56c.jpg) | [Original file](https://re-zero.com/common/img/home/slide_book_img13.jpg) · [Page](https://re-zero.com/) | `b936fe57f56c` |
+| slide-book-img14 | 70 × 97 | [Preview](../../assets/media/book-covers/common-img-home-slide-book-img14--2c50ba890e5a.jpg) | [Original file](https://re-zero.com/common/img/home/slide_book_img14.jpg) · [Page](https://re-zero.com/) | `2c50ba890e5a` |
+| slide-book-img15 | 70 × 97 | [Preview](../../assets/media/book-covers/common-img-home-slide-book-img15--0d3559dc1cea.jpg) | [Original file](https://re-zero.com/common/img/home/slide_book_img15.jpg) · [Page](https://re-zero.com/) | `0d3559dc1cea` |
+| slide-book-img16 | 70 × 97 | [Preview](../../assets/media/book-covers/common-img-home-slide-book-img16--19d9c61fbb76.jpg) | [Original file](https://re-zero.com/common/img/home/slide_book_img16.jpg) · [Page](https://re-zero.com/) | `19d9c61fbb76` |
+| slide-book-img17 | 70 × 97 | [Preview](../../assets/media/book-covers/common-img-home-slide-book-img17--423e78ade6cc.jpg) | [Original file](https://re-zero.com/common/img/home/slide_book_img17.jpg) · [Page](https://re-zero.com/) | `423e78ade6cc` |
+| slide-book-img18 | 70 × 97 | [Preview](../../assets/media/book-covers/common-img-home-slide-book-img18--c64c2ff70c1c.jpg) | [Original file](https://re-zero.com/common/img/home/slide_book_img18.jpg) · [Page](https://re-zero.com/) | `c64c2ff70c1c` |
+| slide-book-img19 | 70 × 97 | [Preview](../../assets/media/book-covers/common-img-home-slide-book-img19--9f65cb398ba6.jpg) | [Original file](https://re-zero.com/common/img/home/slide_book_img19.jpg) · [Page](https://re-zero.com/) | `9f65cb398ba6` |
+| slide-book-img20 | 70 × 97 | [Preview](../../assets/media/book-covers/common-img-home-slide-book-img20--c1f5941f2627.jpg) | [Original file](https://re-zero.com/common/img/home/slide_book_img20.jpg) · [Page](https://re-zero.com/) | `c1f5941f2627` |
+| slide-book-img21 | 70 × 97 | [Preview](../../assets/media/book-covers/common-img-home-slide-book-img21--9c868b701341.jpg) | [Original file](https://re-zero.com/common/img/home/slide_book_img21.jpg) · [Page](https://re-zero.com/) | `9c868b701341` |
+| slide-book-img22 | 70 × 97 | [Preview](../../assets/media/book-covers/common-img-home-slide-book-img22--c23ce9514f63.jpg) | [Original file](https://re-zero.com/common/img/home/slide_book_img22.jpg) · [Page](https://re-zero.com/) | `c23ce9514f63` |
+| slide-book-img23 | 70 × 99 | [Preview](../../assets/media/book-covers/common-img-home-slide-book-img23--a0dde0dffd4b.jpg) | [Original file](https://re-zero.com/common/img/home/slide_book_img23.jpg) · [Page](https://re-zero.com/) | `a0dde0dffd4b` |
+| slide-book-img24 | 70 × 97 | [Preview](../../assets/media/book-covers/common-img-home-slide-book-img24--11f235db0e99.jpg) | [Original file](https://re-zero.com/common/img/home/slide_book_img24.jpg) · [Page](https://re-zero.com/) | `11f235db0e99` |
+| slide-book-img25 | 70 × 97 | [Preview](../../assets/media/book-covers/common-img-home-slide-book-img25--07236d21b329.jpg) | [Original file](https://re-zero.com/common/img/home/slide_book_img25.jpg) · [Page](https://re-zero.com/) | `07236d21b329` |
+| slide-book-img26 | 70 × 97 | [Preview](../../assets/media/book-covers/common-img-home-slide-book-img26--54d57ab12d10.jpg) | [Original file](https://re-zero.com/common/img/home/slide_book_img26.jpg) · [Page](https://re-zero.com/) | `54d57ab12d10` |
+| slide-book-img27 | 70 × 97 | [Preview](../../assets/media/book-covers/common-img-home-slide-book-img27--a44c69ff3d32.jpg) | [Original file](https://re-zero.com/common/img/home/slide_book_img27.jpg) · [Page](https://re-zero.com/) | `a44c69ff3d32` |
+| slide-book-img28 | 70 × 97 | [Preview](../../assets/media/book-covers/common-img-home-slide-book-img28--2ee37c482a85.jpg) | [Original file](https://re-zero.com/common/img/home/slide_book_img28.jpg) · [Page](https://re-zero.com/) | `2ee37c482a85` |
+| slide-book-img29 | 70 × 97 | [Preview](../../assets/media/book-covers/common-img-home-slide-book-img29--834abb515292.jpg) | [Original file](https://re-zero.com/common/img/home/slide_book_img29.jpg) · [Page](https://re-zero.com/) | `834abb515292` |
+| slide-book-img30 | 70 × 97 | [Preview](../../assets/media/book-covers/common-img-home-slide-book-img30--a40628adcc94.jpg) | [Original file](https://re-zero.com/common/img/home/slide_book_img30.jpg) · [Page](https://re-zero.com/) | `a40628adcc94` |
+| slide-book-img31 | 70 × 97 | [Preview](../../assets/media/book-covers/common-img-home-slide-book-img31--a863b844f5e8.jpg) | [Original file](https://re-zero.com/common/img/home/slide_book_img31.jpg) · [Page](https://re-zero.com/) | `a863b844f5e8` |
+| slide-book-img32 | 70 × 97 | [Preview](../../assets/media/book-covers/common-img-home-slide-book-img32--289d02d72276.jpg) | [Original file](https://re-zero.com/common/img/home/slide_book_img32.jpg) · [Page](https://re-zero.com/) | `289d02d72276` |
+| slide-book-img33 | 70 × 97 | [Preview](../../assets/media/book-covers/common-img-home-slide-book-img33--4d31f353473d.jpg) | [Original file](https://re-zero.com/common/img/home/slide_book_img33.jpg) · [Page](https://re-zero.com/) | `4d31f353473d` |
+| slide-book-img34 | 70 × 97 | [Preview](../../assets/media/book-covers/common-img-home-slide-book-img34--c6ec77e62eb2.jpg) | [Original file](https://re-zero.com/common/img/home/slide_book_img34.jpg) · [Page](https://re-zero.com/) | `c6ec77e62eb2` |
+| slide-book-img35 | 70 × 97 | [Preview](../../assets/media/book-covers/common-img-home-slide-book-img35--c80e5a2fc6c7.jpg) | [Original file](https://re-zero.com/common/img/home/slide_book_img35.jpg) · [Page](https://re-zero.com/) | `c80e5a2fc6c7` |
+| slide-book-img36 | 70 × 97 | [Preview](../../assets/media/book-covers/common-img-home-slide-book-img36--a8c0e70b24e8.jpg) | [Original file](https://re-zero.com/common/img/home/slide_book_img36.jpg) · [Page](https://re-zero.com/) | `a8c0e70b24e8` |
+| slide-book-img37 | 70 × 97 | [Preview](../../assets/media/book-covers/common-img-home-slide-book-img37--0dce2c3f6aa6.jpg) | [Original file](https://re-zero.com/common/img/home/slide_book_img37.jpg) · [Page](https://re-zero.com/) | `0dce2c3f6aa6` |
+| slide-book-img38 | 70 × 97 | [Preview](../../assets/media/book-covers/common-img-home-slide-book-img38--5a283b841aa9.jpg) | [Original file](https://re-zero.com/common/img/home/slide_book_img38.jpg) · [Page](https://re-zero.com/) | `5a283b841aa9` |
+| slide-book-img39 | 70 × 97 | [Preview](../../assets/media/book-covers/common-img-home-slide-book-img39--6f9af8028167.jpg) | [Original file](https://re-zero.com/common/img/home/slide_book_img39.jpg) · [Page](https://re-zero.com/) | `6f9af8028167` |
+| slide-book-img40 | 70 × 97 | [Preview](../../assets/media/book-covers/common-img-home-slide-book-img40--f123e7f1ce39.jpg) | [Original file](https://re-zero.com/common/img/home/slide_book_img40.jpg) · [Page](https://re-zero.com/) | `f123e7f1ce39` |

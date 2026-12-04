@@ -1,108 +1,108 @@
-# 动画先行截图
+# Episode stills
 
-共 715 份。第 7/8 页。 [返回目录](../../README.md)
+715 images · Page 7 of 8 · [Image folder](../../assets/media/episode-stills/) · [All categories](../../README.md)
 
 [1](episode-stills.md) · [2](episode-stills-2.md) · [3](episode-stills-3.md) · [4](episode-stills-4.md) · [5](episode-stills-5.md) · [6](episode-stills-6.md) · 7 · [8](episode-stills-8.md)
 
-| 条目 | 尺寸 | 图像 | 出处 | MD5 前缀 |
+| Title | Dimensions | Image | Source | MD5 prefix |
 | --- | ---: | --- | --- | --- |
-| 77/5 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/77/5.webp) | [来源页](https://re-zero-anime.jp/tv/story/) | `e0c3cea48596` |
-| 77/6 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/77/6.webp) | [来源页](https://re-zero-anime.jp/tv/story/) | `39f2486b5bac` |
-| 77/7 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/77/7.webp) | [来源页](https://re-zero-anime.jp/tv/story/) | `12f4b248f618` |
-| 77/8 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/77/8.webp) | [来源页](https://re-zero-anime.jp/tv/story/) | `0af4e0d611db` |
-| 77/9 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/77/9.webp) | [来源页](https://re-zero-anime.jp/tv/story/) | `5f8d567fdcfb` |
-| 77/aft | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/77/aft.webp) | [来源页](https://re-zero-anime.jp/tv/special/) | `9f4ab5bb2d05` |
-| 77/trailer | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/77/trailer.webp) | [来源页](https://re-zero-anime.jp/tv/story/) | `5b1d17da75ca` |
-| 78/1 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/78/1.webp) | [来源页](https://re-zero-anime.jp/news/) | `c4cb8322e863` |
-| 78/10 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/78/10.webp) | [来源页](https://re-zero-anime.jp/tv/story/) | `412730984967` |
-| 78/2 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/78/2.webp) | [来源页](https://re-zero-anime.jp/tv/story/) | `46ee7b68c315` |
-| 78/3 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/78/3.webp) | [来源页](https://re-zero-anime.jp/tv/story/) | `7387219100fd` |
-| 78/4 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/78/4.webp) | [来源页](https://re-zero-anime.jp/tv/story/) | `2bfa724c4af2` |
-| 78/5 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/78/5.webp) | [来源页](https://re-zero-anime.jp/tv/story/) | `ff7903edbc45` |
-| 78/6 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/78/6.webp) | [来源页](https://re-zero-anime.jp/tv/story/) | `b7c2723676d7` |
-| 78/7 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/78/7.webp) | [来源页](https://re-zero-anime.jp/tv/story/) | `f9c5403537d6` |
-| 78/8 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/78/8.webp) | [来源页](https://re-zero-anime.jp/tv/story/) | `b67f9bd9a334` |
-| 78/9 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/78/9.webp) | [来源页](https://re-zero-anime.jp/tv/story/) | `1ce6ee9d77f8` |
-| 78/aft | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/78/aft.webp) | [来源页](https://re-zero-anime.jp/tv/special/) | `f6b2ad3e97f1` |
-| 78/trailer | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/78/trailer.webp) | [来源页](https://re-zero-anime.jp/tv/story/) | `b89a2eed8173` |
-| 79/1 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/79/1.webp) | [来源页](https://re-zero-anime.jp/news/) | `742f1d6cc0cf` |
-| 79/10 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/79/10.webp) | [来源页](https://re-zero-anime.jp/tv/story/) | `14af926c4e87` |
-| 79/2 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/79/2.webp) | [来源页](https://re-zero-anime.jp/tv/story/) | `da1a8611c0e4` |
-| 79/3 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/79/3.webp) | [来源页](https://re-zero-anime.jp/tv/story/) | `f6e110451c88` |
-| 79/4 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/79/4.webp) | [来源页](https://re-zero-anime.jp/tv/story/) | `37332ca6a1da` |
-| 79/5 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/79/5.webp) | [来源页](https://re-zero-anime.jp/tv/story/) | `373222c36995` |
-| 79/6 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/79/6.webp) | [来源页](https://re-zero-anime.jp/tv/story/) | `044281c76adb` |
-| 79/7 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/79/7.webp) | [来源页](https://re-zero-anime.jp/tv/story/) | `382067a65d70` |
-| 79/8 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/79/8.webp) | [来源页](https://re-zero-anime.jp/tv/story/) | `49846a9a2446` |
-| 79/9 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/79/9.webp) | [来源页](https://re-zero-anime.jp/tv/story/) | `44a52f03e231` |
-| 79/aft | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/79/aft.webp) | [来源页](https://re-zero-anime.jp/tv/special/) | `f3f7cfb75722` |
-| 79/trailer | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/79/trailer.webp) | [来源页](https://re-zero-anime.jp/tv/story/) | `cf7841188058` |
-| 8/1 | 1280 × 720 | [打开](https://re-zero-anime.jp/tv/assets/episode/8/1.jpg) | [来源页](https://re-zero-anime.jp/tv/story/tv1r.html) | `7f37c9159d1b` |
-| 8/2 | 1280 × 720 | [打开](https://re-zero-anime.jp/tv/assets/episode/8/2.jpg) | [来源页](https://re-zero-anime.jp/tv/story/tv1r.html) | `3e7af42a9f4c` |
-| 8/3 | 1280 × 720 | [打开](https://re-zero-anime.jp/tv/assets/episode/8/3.jpg) | [来源页](https://re-zero-anime.jp/tv/story/tv1r.html) | `4990ddce3046` |
-| 8/4 | 1280 × 720 | [打开](https://re-zero-anime.jp/tv/assets/episode/8/4.jpg) | [来源页](https://re-zero-anime.jp/tv/story/tv1r.html) | `bf27c2947c79` |
-| 8/5 | 1280 × 720 | [打开](https://re-zero-anime.jp/tv/assets/episode/8/5.jpg) | [来源页](https://re-zero-anime.jp/tv/story/tv1r.html) | `32b5d7cb5337` |
-| 8/6 | 1280 × 720 | [打开](https://re-zero-anime.jp/tv/assets/episode/8/6.jpg) | [来源页](https://re-zero-anime.jp/tv/story/tv1r.html) | `aa6a5f17fe07` |
-| 80/1 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/80/1.webp) | [来源页](https://re-zero-anime.jp/news/) | `f18701cb46d9` |
-| 80/10 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/80/10.webp) | [来源页](https://re-zero-anime.jp/tv/story/) | `0fd774609503` |
-| 80/2 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/80/2.webp) | [来源页](https://re-zero-anime.jp/tv/story/) | `f26fee756759` |
-| 80/3 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/80/3.webp) | [来源页](https://re-zero-anime.jp/tv/story/) | `9a8bd69fc3e4` |
-| 80/4 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/80/4.webp) | [来源页](https://re-zero-anime.jp/tv/story/) | `b313962344cb` |
-| 80/5 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/80/5.webp) | [来源页](https://re-zero-anime.jp/tv/story/) | `3e0ec0347d59` |
-| 80/6 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/80/6.webp) | [来源页](https://re-zero-anime.jp/tv/story/) | `2d146f5c82c5` |
-| 80/7 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/80/7.webp) | [来源页](https://re-zero-anime.jp/tv/story/) | `3951b5249024` |
-| 80/8 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/80/8.webp) | [来源页](https://re-zero-anime.jp/tv/story/) | `c5065869216c` |
-| 80/9 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/80/9.webp) | [来源页](https://re-zero-anime.jp/tv/story/) | `30af25fb38b6` |
-| 80/aft | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/80/aft.webp) | [来源页](https://re-zero-anime.jp/tv/special/) | `d18b81578192` |
-| 80/trailer | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/80/trailer.webp) | [来源页](https://re-zero-anime.jp/tv/story/) | `aef2e8f72a29` |
-| 81/1 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/81/1.webp) | [来源页](https://re-zero-anime.jp/tv/news/) | `28a76b6282f4` |
-| 81/10 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/81/10.webp) | [来源页](https://re-zero-anime.jp/tv/story/) | `7938e8b47f28` |
-| 81/2 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/81/2.webp) | [来源页](https://re-zero-anime.jp/tv/story/) | `df3867c4beee` |
-| 81/3 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/81/3.webp) | [来源页](https://re-zero-anime.jp/tv/story/) | `c40a981436ae` |
-| 81/4 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/81/4.webp) | [来源页](https://re-zero-anime.jp/tv/story/) | `64c596bfea31` |
-| 81/5 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/81/5.webp) | [来源页](https://re-zero-anime.jp/tv/story/) | `feb53fc4aea5` |
-| 81/6 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/81/6.webp) | [来源页](https://re-zero-anime.jp/tv/story/) | `4707cf2e82da` |
-| 81/7 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/81/7.webp) | [来源页](https://re-zero-anime.jp/tv/story/) | `1c4fd0aa69ce` |
-| 81/8 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/81/8.webp) | [来源页](https://re-zero-anime.jp/tv/story/) | `6a50d6b782b3` |
-| 81/9 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/81/9.webp) | [来源页](https://re-zero-anime.jp/tv/story/) | `8fc79ebc8f1d` |
-| 81/aft | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/81/aft.webp) | [来源页](https://re-zero-anime.jp/tv/special/) | `11fc01e606f3` |
-| 81/trailer | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/81/trailer.webp) | [来源页](https://re-zero-anime.jp/tv/story/) | `b18a14f5ac39` |
-| 82/1 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/82/1.webp?v2) | [来源页](https://re-zero-anime.jp/news/) | `621878d7bd2c` |
-| 82/10 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/82/10.webp?v2) | [来源页](https://re-zero-anime.jp/tv/story/) | `82d40b6b7d92` |
-| 82/2 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/82/2.webp?v2) | [来源页](https://re-zero-anime.jp/tv/story/) | `30090f8a66d8` |
-| 82/3 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/82/3.webp?v2) | [来源页](https://re-zero-anime.jp/tv/story/) | `3c011b383298` |
-| 82/4 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/82/4.webp?v2) | [来源页](https://re-zero-anime.jp/tv/story/) | `e5b0561abff4` |
-| 82/5 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/82/5.webp?v2) | [来源页](https://re-zero-anime.jp/tv/story/) | `aae1ea698b78` |
-| 82/6 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/82/6.webp?v2) | [来源页](https://re-zero-anime.jp/tv/story/) | `b83ff5c7983b` |
-| 82/7 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/82/7.webp?v2) | [来源页](https://re-zero-anime.jp/tv/story/) | `54e1db205655` |
-| 82/8 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/82/8.webp?v2) | [来源页](https://re-zero-anime.jp/tv/story/) | `810588799bf0` |
-| 82/9 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/82/9.webp?v2) | [来源页](https://re-zero-anime.jp/tv/story/) | `964cfcd9d499` |
-| 82/aft | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/82/aft.webp) | [来源页](https://re-zero-anime.jp/tv/special/) | `96c0ee76a9bb` |
-| 82/trailer | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/82/trailer.webp) | [来源页](https://re-zero-anime.jp/tv/story/) | `3cd82b17e354` |
-| 83/1 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/83/1.webp?v2) | [来源页](https://re-zero-anime.jp/news/) | `387726f1e702` |
-| 83/10 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/83/10.webp?v2) | [来源页](https://re-zero-anime.jp/tv/story/) | `73ca77ae55af` |
-| 83/2 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/83/2.webp?v2) | [来源页](https://re-zero-anime.jp/tv/story/) | `cabd9193c09b` |
-| 83/3 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/83/3.webp?v2) | [来源页](https://re-zero-anime.jp/tv/story/) | `4d4e3a7532f8` |
-| 83/4 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/83/4.webp?v2) | [来源页](https://re-zero-anime.jp/tv/story/) | `be55d4e7862d` |
-| 83/5 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/83/5.webp?v2) | [来源页](https://re-zero-anime.jp/tv/story/) | `c6ae19072939` |
-| 83/6 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/83/6.webp?v2) | [来源页](https://re-zero-anime.jp/tv/story/) | `8018c098edf6` |
-| 83/7 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/83/7.webp?v2) | [来源页](https://re-zero-anime.jp/tv/story/) | `4ef7721f2569` |
-| 83/8 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/83/8.webp?v2) | [来源页](https://re-zero-anime.jp/tv/story/) | `1d6c5fd1b777` |
-| 83/9 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/83/9.webp?v2) | [来源页](https://re-zero-anime.jp/tv/story/) | `e893f25fdfab` |
-| 83/aft | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/83/aft.webp) | [来源页](https://re-zero-anime.jp/tv/special/) | `8f5ecd98cf90` |
-| 83/trailer | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/83/trailer.webp) | [来源页](https://re-zero-anime.jp/tv/story/) | `5a76f02d65fd` |
-| 84/1 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/84/1.webp?v2) | [来源页](https://re-zero-anime.jp/news/) | `235fee076f96` |
-| 84/10 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/84/10.webp?v2) | [来源页](https://re-zero-anime.jp/tv/story/) | `0f5717bd15e7` |
-| 84/2 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/84/2.webp?v2) | [来源页](https://re-zero-anime.jp/tv/story/) | `05215e87e9e4` |
-| 84/3 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/84/3.webp?v2) | [来源页](https://re-zero-anime.jp/tv/story/) | `1ad608fe65da` |
-| 84/4 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/84/4.webp?v2) | [来源页](https://re-zero-anime.jp/tv/story/) | `3782bec13eb0` |
-| 84/5 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/84/5.webp?v2) | [来源页](https://re-zero-anime.jp/tv/story/) | `7225897796d8` |
-| 84/6 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/84/6.webp?v2) | [来源页](https://re-zero-anime.jp/tv/story/) | `ea0e49e8570d` |
-| 84/7 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/84/7.webp?v2) | [来源页](https://re-zero-anime.jp/tv/story/) | `784d1cb8195a` |
-| 84/8 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/84/8.webp?v2) | [来源页](https://re-zero-anime.jp/tv/story/) | `53e1aa21d053` |
-| 84/9 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/84/9.webp?v2) | [来源页](https://re-zero-anime.jp/tv/story/) | `a4d0a9ced018` |
-| 84/aft | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/84/aft.webp) | [来源页](https://re-zero-anime.jp/tv/special/) | `93b273457e6e` |
-| 84/trailer | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/84/trailer.webp) | [来源页](https://re-zero-anime.jp/tv/story/) | `29f31911a623` |
-| 85/1 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/85/1.webp?v2) | [来源页](https://re-zero-anime.jp/news/) | `b50d9f6ecb11` |
-| 85/10 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/85/10.webp?v2) | [来源页](https://re-zero-anime.jp/tv/story/) | `2afbc38986b1` |
-| 85/2 | 1920 × 1080 | [打开](https://re-zero-anime.jp/tv/assets/episode/85/2.webp?v2) | [来源页](https://re-zero-anime.jp/tv/story/) | `c8e267602392` |
+| 77/5 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-77-5--e0c3cea48596.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/77/5.webp) · [Page](https://re-zero-anime.jp/tv/story/) | `e0c3cea48596` |
+| 77/6 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-77-6--39f2486b5bac.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/77/6.webp) · [Page](https://re-zero-anime.jp/tv/story/) | `39f2486b5bac` |
+| 77/7 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-77-7--12f4b248f618.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/77/7.webp) · [Page](https://re-zero-anime.jp/tv/story/) | `12f4b248f618` |
+| 77/8 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-77-8--0af4e0d611db.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/77/8.webp) · [Page](https://re-zero-anime.jp/tv/story/) | `0af4e0d611db` |
+| 77/9 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-77-9--5f8d567fdcfb.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/77/9.webp) · [Page](https://re-zero-anime.jp/tv/story/) | `5f8d567fdcfb` |
+| 77/aft | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-77-aft--9f4ab5bb2d05.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/77/aft.webp) · [Page](https://re-zero-anime.jp/tv/special/) | `9f4ab5bb2d05` |
+| 77/trailer | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-77-trailer--5b1d17da75ca.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/77/trailer.webp) · [Page](https://re-zero-anime.jp/tv/story/) | `5b1d17da75ca` |
+| 78/1 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-78-1--c4cb8322e863.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/78/1.webp) · [Page](https://re-zero-anime.jp/news/) | `c4cb8322e863` |
+| 78/10 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-78-10--412730984967.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/78/10.webp) · [Page](https://re-zero-anime.jp/tv/story/) | `412730984967` |
+| 78/2 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-78-2--46ee7b68c315.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/78/2.webp) · [Page](https://re-zero-anime.jp/tv/story/) | `46ee7b68c315` |
+| 78/3 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-78-3--7387219100fd.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/78/3.webp) · [Page](https://re-zero-anime.jp/tv/story/) | `7387219100fd` |
+| 78/4 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-78-4--2bfa724c4af2.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/78/4.webp) · [Page](https://re-zero-anime.jp/tv/story/) | `2bfa724c4af2` |
+| 78/5 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-78-5--ff7903edbc45.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/78/5.webp) · [Page](https://re-zero-anime.jp/tv/story/) | `ff7903edbc45` |
+| 78/6 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-78-6--b7c2723676d7.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/78/6.webp) · [Page](https://re-zero-anime.jp/tv/story/) | `b7c2723676d7` |
+| 78/7 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-78-7--f9c5403537d6.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/78/7.webp) · [Page](https://re-zero-anime.jp/tv/story/) | `f9c5403537d6` |
+| 78/8 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-78-8--b67f9bd9a334.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/78/8.webp) · [Page](https://re-zero-anime.jp/tv/story/) | `b67f9bd9a334` |
+| 78/9 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-78-9--1ce6ee9d77f8.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/78/9.webp) · [Page](https://re-zero-anime.jp/tv/story/) | `1ce6ee9d77f8` |
+| 78/aft | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-78-aft--f6b2ad3e97f1.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/78/aft.webp) · [Page](https://re-zero-anime.jp/tv/special/) | `f6b2ad3e97f1` |
+| 78/trailer | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-78-trailer--b89a2eed8173.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/78/trailer.webp) · [Page](https://re-zero-anime.jp/tv/story/) | `b89a2eed8173` |
+| 79/1 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-79-1--742f1d6cc0cf.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/79/1.webp) · [Page](https://re-zero-anime.jp/news/) | `742f1d6cc0cf` |
+| 79/10 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-79-10--14af926c4e87.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/79/10.webp) · [Page](https://re-zero-anime.jp/tv/story/) | `14af926c4e87` |
+| 79/2 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-79-2--da1a8611c0e4.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/79/2.webp) · [Page](https://re-zero-anime.jp/tv/story/) | `da1a8611c0e4` |
+| 79/3 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-79-3--f6e110451c88.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/79/3.webp) · [Page](https://re-zero-anime.jp/tv/story/) | `f6e110451c88` |
+| 79/4 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-79-4--37332ca6a1da.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/79/4.webp) · [Page](https://re-zero-anime.jp/tv/story/) | `37332ca6a1da` |
+| 79/5 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-79-5--373222c36995.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/79/5.webp) · [Page](https://re-zero-anime.jp/tv/story/) | `373222c36995` |
+| 79/6 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-79-6--044281c76adb.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/79/6.webp) · [Page](https://re-zero-anime.jp/tv/story/) | `044281c76adb` |
+| 79/7 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-79-7--382067a65d70.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/79/7.webp) · [Page](https://re-zero-anime.jp/tv/story/) | `382067a65d70` |
+| 79/8 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-79-8--49846a9a2446.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/79/8.webp) · [Page](https://re-zero-anime.jp/tv/story/) | `49846a9a2446` |
+| 79/9 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-79-9--44a52f03e231.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/79/9.webp) · [Page](https://re-zero-anime.jp/tv/story/) | `44a52f03e231` |
+| 79/aft | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-79-aft--f3f7cfb75722.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/79/aft.webp) · [Page](https://re-zero-anime.jp/tv/special/) | `f3f7cfb75722` |
+| 79/trailer | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-79-trailer--cf7841188058.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/79/trailer.webp) · [Page](https://re-zero-anime.jp/tv/story/) | `cf7841188058` |
+| 8/1 | 1280 × 720 | [Preview](../../assets/media/episode-stills/tv-assets-episode-8-1--7f37c9159d1b.jpg) | [Original file](https://re-zero-anime.jp/tv/assets/episode/8/1.jpg) · [Page](https://re-zero-anime.jp/tv/story/tv1r.html) | `7f37c9159d1b` |
+| 8/2 | 1280 × 720 | [Preview](../../assets/media/episode-stills/tv-assets-episode-8-2--3e7af42a9f4c.jpg) | [Original file](https://re-zero-anime.jp/tv/assets/episode/8/2.jpg) · [Page](https://re-zero-anime.jp/tv/story/tv1r.html) | `3e7af42a9f4c` |
+| 8/3 | 1280 × 720 | [Preview](../../assets/media/episode-stills/tv-assets-episode-8-3--4990ddce3046.jpg) | [Original file](https://re-zero-anime.jp/tv/assets/episode/8/3.jpg) · [Page](https://re-zero-anime.jp/tv/story/tv1r.html) | `4990ddce3046` |
+| 8/4 | 1280 × 720 | [Preview](../../assets/media/episode-stills/tv-assets-episode-8-4--bf27c2947c79.jpg) | [Original file](https://re-zero-anime.jp/tv/assets/episode/8/4.jpg) · [Page](https://re-zero-anime.jp/tv/story/tv1r.html) | `bf27c2947c79` |
+| 8/5 | 1280 × 720 | [Preview](../../assets/media/episode-stills/tv-assets-episode-8-5--32b5d7cb5337.jpg) | [Original file](https://re-zero-anime.jp/tv/assets/episode/8/5.jpg) · [Page](https://re-zero-anime.jp/tv/story/tv1r.html) | `32b5d7cb5337` |
+| 8/6 | 1280 × 720 | [Preview](../../assets/media/episode-stills/tv-assets-episode-8-6--aa6a5f17fe07.jpg) | [Original file](https://re-zero-anime.jp/tv/assets/episode/8/6.jpg) · [Page](https://re-zero-anime.jp/tv/story/tv1r.html) | `aa6a5f17fe07` |
+| 80/1 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-80-1--f18701cb46d9.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/80/1.webp) · [Page](https://re-zero-anime.jp/news/) | `f18701cb46d9` |
+| 80/10 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-80-10--0fd774609503.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/80/10.webp) · [Page](https://re-zero-anime.jp/tv/story/) | `0fd774609503` |
+| 80/2 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-80-2--f26fee756759.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/80/2.webp) · [Page](https://re-zero-anime.jp/tv/story/) | `f26fee756759` |
+| 80/3 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-80-3--9a8bd69fc3e4.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/80/3.webp) · [Page](https://re-zero-anime.jp/tv/story/) | `9a8bd69fc3e4` |
+| 80/4 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-80-4--b313962344cb.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/80/4.webp) · [Page](https://re-zero-anime.jp/tv/story/) | `b313962344cb` |
+| 80/5 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-80-5--3e0ec0347d59.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/80/5.webp) · [Page](https://re-zero-anime.jp/tv/story/) | `3e0ec0347d59` |
+| 80/6 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-80-6--2d146f5c82c5.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/80/6.webp) · [Page](https://re-zero-anime.jp/tv/story/) | `2d146f5c82c5` |
+| 80/7 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-80-7--3951b5249024.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/80/7.webp) · [Page](https://re-zero-anime.jp/tv/story/) | `3951b5249024` |
+| 80/8 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-80-8--c5065869216c.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/80/8.webp) · [Page](https://re-zero-anime.jp/tv/story/) | `c5065869216c` |
+| 80/9 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-80-9--30af25fb38b6.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/80/9.webp) · [Page](https://re-zero-anime.jp/tv/story/) | `30af25fb38b6` |
+| 80/aft | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-80-aft--d18b81578192.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/80/aft.webp) · [Page](https://re-zero-anime.jp/tv/special/) | `d18b81578192` |
+| 80/trailer | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-80-trailer--aef2e8f72a29.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/80/trailer.webp) · [Page](https://re-zero-anime.jp/tv/story/) | `aef2e8f72a29` |
+| 81/1 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-81-1--28a76b6282f4.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/81/1.webp) · [Page](https://re-zero-anime.jp/tv/news/) | `28a76b6282f4` |
+| 81/10 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-81-10--7938e8b47f28.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/81/10.webp) · [Page](https://re-zero-anime.jp/tv/story/) | `7938e8b47f28` |
+| 81/2 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-81-2--df3867c4beee.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/81/2.webp) · [Page](https://re-zero-anime.jp/tv/story/) | `df3867c4beee` |
+| 81/3 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-81-3--c40a981436ae.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/81/3.webp) · [Page](https://re-zero-anime.jp/tv/story/) | `c40a981436ae` |
+| 81/4 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-81-4--64c596bfea31.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/81/4.webp) · [Page](https://re-zero-anime.jp/tv/story/) | `64c596bfea31` |
+| 81/5 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-81-5--feb53fc4aea5.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/81/5.webp) · [Page](https://re-zero-anime.jp/tv/story/) | `feb53fc4aea5` |
+| 81/6 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-81-6--4707cf2e82da.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/81/6.webp) · [Page](https://re-zero-anime.jp/tv/story/) | `4707cf2e82da` |
+| 81/7 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-81-7--1c4fd0aa69ce.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/81/7.webp) · [Page](https://re-zero-anime.jp/tv/story/) | `1c4fd0aa69ce` |
+| 81/8 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-81-8--6a50d6b782b3.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/81/8.webp) · [Page](https://re-zero-anime.jp/tv/story/) | `6a50d6b782b3` |
+| 81/9 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-81-9--8fc79ebc8f1d.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/81/9.webp) · [Page](https://re-zero-anime.jp/tv/story/) | `8fc79ebc8f1d` |
+| 81/aft | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-81-aft--11fc01e606f3.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/81/aft.webp) · [Page](https://re-zero-anime.jp/tv/special/) | `11fc01e606f3` |
+| 81/trailer | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-81-trailer--b18a14f5ac39.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/81/trailer.webp) · [Page](https://re-zero-anime.jp/tv/story/) | `b18a14f5ac39` |
+| 82/1 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-82-1--621878d7bd2c.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/82/1.webp?v2) · [Page](https://re-zero-anime.jp/news/) | `621878d7bd2c` |
+| 82/10 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-82-10--82d40b6b7d92.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/82/10.webp?v2) · [Page](https://re-zero-anime.jp/tv/story/) | `82d40b6b7d92` |
+| 82/2 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-82-2--30090f8a66d8.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/82/2.webp?v2) · [Page](https://re-zero-anime.jp/tv/story/) | `30090f8a66d8` |
+| 82/3 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-82-3--3c011b383298.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/82/3.webp?v2) · [Page](https://re-zero-anime.jp/tv/story/) | `3c011b383298` |
+| 82/4 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-82-4--e5b0561abff4.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/82/4.webp?v2) · [Page](https://re-zero-anime.jp/tv/story/) | `e5b0561abff4` |
+| 82/5 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-82-5--aae1ea698b78.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/82/5.webp?v2) · [Page](https://re-zero-anime.jp/tv/story/) | `aae1ea698b78` |
+| 82/6 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-82-6--b83ff5c7983b.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/82/6.webp?v2) · [Page](https://re-zero-anime.jp/tv/story/) | `b83ff5c7983b` |
+| 82/7 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-82-7--54e1db205655.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/82/7.webp?v2) · [Page](https://re-zero-anime.jp/tv/story/) | `54e1db205655` |
+| 82/8 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-82-8--810588799bf0.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/82/8.webp?v2) · [Page](https://re-zero-anime.jp/tv/story/) | `810588799bf0` |
+| 82/9 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-82-9--964cfcd9d499.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/82/9.webp?v2) · [Page](https://re-zero-anime.jp/tv/story/) | `964cfcd9d499` |
+| 82/aft | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-82-aft--96c0ee76a9bb.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/82/aft.webp) · [Page](https://re-zero-anime.jp/tv/special/) | `96c0ee76a9bb` |
+| 82/trailer | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-82-trailer--3cd82b17e354.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/82/trailer.webp) · [Page](https://re-zero-anime.jp/tv/story/) | `3cd82b17e354` |
+| 83/1 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-83-1--387726f1e702.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/83/1.webp?v2) · [Page](https://re-zero-anime.jp/news/) | `387726f1e702` |
+| 83/10 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-83-10--73ca77ae55af.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/83/10.webp?v2) · [Page](https://re-zero-anime.jp/tv/story/) | `73ca77ae55af` |
+| 83/2 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-83-2--cabd9193c09b.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/83/2.webp?v2) · [Page](https://re-zero-anime.jp/tv/story/) | `cabd9193c09b` |
+| 83/3 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-83-3--4d4e3a7532f8.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/83/3.webp?v2) · [Page](https://re-zero-anime.jp/tv/story/) | `4d4e3a7532f8` |
+| 83/4 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-83-4--be55d4e7862d.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/83/4.webp?v2) · [Page](https://re-zero-anime.jp/tv/story/) | `be55d4e7862d` |
+| 83/5 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-83-5--c6ae19072939.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/83/5.webp?v2) · [Page](https://re-zero-anime.jp/tv/story/) | `c6ae19072939` |
+| 83/6 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-83-6--8018c098edf6.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/83/6.webp?v2) · [Page](https://re-zero-anime.jp/tv/story/) | `8018c098edf6` |
+| 83/7 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-83-7--4ef7721f2569.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/83/7.webp?v2) · [Page](https://re-zero-anime.jp/tv/story/) | `4ef7721f2569` |
+| 83/8 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-83-8--1d6c5fd1b777.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/83/8.webp?v2) · [Page](https://re-zero-anime.jp/tv/story/) | `1d6c5fd1b777` |
+| 83/9 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-83-9--e893f25fdfab.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/83/9.webp?v2) · [Page](https://re-zero-anime.jp/tv/story/) | `e893f25fdfab` |
+| 83/aft | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-83-aft--8f5ecd98cf90.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/83/aft.webp) · [Page](https://re-zero-anime.jp/tv/special/) | `8f5ecd98cf90` |
+| 83/trailer | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-83-trailer--5a76f02d65fd.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/83/trailer.webp) · [Page](https://re-zero-anime.jp/tv/story/) | `5a76f02d65fd` |
+| 84/1 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-84-1--235fee076f96.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/84/1.webp?v2) · [Page](https://re-zero-anime.jp/news/) | `235fee076f96` |
+| 84/10 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-84-10--0f5717bd15e7.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/84/10.webp?v2) · [Page](https://re-zero-anime.jp/tv/story/) | `0f5717bd15e7` |
+| 84/2 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-84-2--05215e87e9e4.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/84/2.webp?v2) · [Page](https://re-zero-anime.jp/tv/story/) | `05215e87e9e4` |
+| 84/3 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-84-3--1ad608fe65da.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/84/3.webp?v2) · [Page](https://re-zero-anime.jp/tv/story/) | `1ad608fe65da` |
+| 84/4 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-84-4--3782bec13eb0.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/84/4.webp?v2) · [Page](https://re-zero-anime.jp/tv/story/) | `3782bec13eb0` |
+| 84/5 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-84-5--7225897796d8.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/84/5.webp?v2) · [Page](https://re-zero-anime.jp/tv/story/) | `7225897796d8` |
+| 84/6 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-84-6--ea0e49e8570d.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/84/6.webp?v2) · [Page](https://re-zero-anime.jp/tv/story/) | `ea0e49e8570d` |
+| 84/7 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-84-7--784d1cb8195a.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/84/7.webp?v2) · [Page](https://re-zero-anime.jp/tv/story/) | `784d1cb8195a` |
+| 84/8 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-84-8--53e1aa21d053.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/84/8.webp?v2) · [Page](https://re-zero-anime.jp/tv/story/) | `53e1aa21d053` |
+| 84/9 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-84-9--a4d0a9ced018.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/84/9.webp?v2) · [Page](https://re-zero-anime.jp/tv/story/) | `a4d0a9ced018` |
+| 84/aft | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-84-aft--93b273457e6e.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/84/aft.webp) · [Page](https://re-zero-anime.jp/tv/special/) | `93b273457e6e` |
+| 84/trailer | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-84-trailer--29f31911a623.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/84/trailer.webp) · [Page](https://re-zero-anime.jp/tv/story/) | `29f31911a623` |
+| 85/1 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-85-1--b50d9f6ecb11.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/85/1.webp?v2) · [Page](https://re-zero-anime.jp/news/) | `b50d9f6ecb11` |
+| 85/10 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-85-10--2afbc38986b1.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/85/10.webp?v2) · [Page](https://re-zero-anime.jp/tv/story/) | `2afbc38986b1` |
+| 85/2 | 1920 × 1080 | [Preview](../../assets/media/episode-stills/tv-assets-episode-85-2--c8e267602392.webp) | [Original file](https://re-zero-anime.jp/tv/assets/episode/85/2.webp?v2) · [Page](https://re-zero-anime.jp/tv/story/) | `c8e267602392` |

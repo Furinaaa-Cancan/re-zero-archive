@@ -4,6 +4,7 @@ import csv
 import html
 import json
 from collections import Counter, defaultdict
+from pathlib import Path
 from urllib.parse import quote
 
 from PIL import Image
@@ -34,6 +35,31 @@ def clean(s):
 
 def md_url(url):
     return quote(url, safe=":/?#&=%._~-")
+
+
+def write_folder_guide(category, rows):
+    directory = ROOT / "assets/media" / category
+    directory.mkdir(parents=True, exist_ok=True)
+    lines = [
+        f"# {NAMES[category]}",
+        "",
+        f"{len(rows):,} original images. Open a filename above to preview it, then choose **Download raw file** to save it.",
+        "",
+        f"[Titles, dimensions, and sources](../../../catalog/categories/{category}.md) · [All categories](../../../README.md)",
+        "",
+    ]
+    samples = min(3, len(rows))
+    for part in range(samples):
+        selection = rows[
+            part * len(rows) // samples : (part + 1) * len(rows) // samples
+        ]
+        row = min(selection, key=lambda r: abs(int(r["bytes"]) - 65536))
+        name = md_url(Path(row["path"]).name)
+        title = html.escape(row["title"], quote=True)
+        lines.append(
+            f'<a href="./{name}"><img src="./{name}" alt="{title}" width="160"></a>'
+        )
+    (directory / "README.md").write_text("\n".join(lines) + "\n")
 
 
 def palettes(rows):
@@ -114,12 +140,15 @@ def build():
         origins = list(csv.DictReader(f))
     categories = CAT / "categories"
     categories.mkdir(exist_ok=True)
-    index = ["| 分类 | 独立文件 |", "| --- | ---: |"]
+    index = ["| Folder | Files | Title index |", "| --- | ---: | --- |"]
     for k in ORDER:
         data = by[k]
         if not data:
             continue
-        index.append(f"| [{NAMES[k]}](catalog/categories/{k}.md) | {len(data):,} |")
+        index.append(
+            f"| [{NAMES[k]}](assets/media/{k}/) | {len(data):,} | [View titles](catalog/categories/{k}.md) |"
+        )
+        write_folder_guide(k, data)
         for offset in range(0, len(data), 100):
             start = offset // 100 + 1
             pages_count = (len(data) + 99) // 100
@@ -134,21 +163,23 @@ def build():
             lines = [
                 f"# {NAMES[k]}",
                 "",
-                f"共 {len(data):,} 份。第 {start}/{pages_count} 页。 [返回目录](../../README.md)",
+                f"{len(data):,} images · Page {start} of {pages_count} · [Image folder](../../assets/media/{k}/) · [All categories](../../README.md)",
                 "",
                 nav,
                 "",
-                "| 条目 | 尺寸 | 图像 | 出处 | MD5 前缀 |",
+                "| Title | Dimensions | Image | Source | MD5 prefix |",
                 "| --- | ---: | --- | --- | --- |",
             ]
             for row in data[offset : offset + 100]:
                 lines.append(
-                    f"| {clean(row['title'])} | {row['width']} × {row['height']} | [打开]({md_url(row['url'])}) | [来源页]({md_url(row['source_page'])}) | `{row['md5'][:12]}` |"
+                    f"| {clean(row['title'])} | {row['width']} × {row['height']} | [Preview](../../{md_url(row['path'])}) | [Original file]({md_url(row['url'])}) · [Page]({md_url(row['source_page'])}) | `{row['md5'][:12]}` |"
                 )
             (categories / filename(start)).write_text("\n".join(lines) + "\n")
-    index.append(f"| [配色 · 从立绘取样](assets/palettes/README.md) | {len(pal)} 组 |")
     index.append(
-        "| [字体 · Noto Serif JP](assets/fonts/noto-serif-jp/README.md) | 1 套 |"
+        f"| [Character palettes](assets/palettes/) | {len(pal)} palettes | [Swatches](assets/palettes/README.md) |"
+    )
+    index.append(
+        "| [Noto Serif JP](assets/fonts/noto-serif-jp/) | 1 font family | [Font and license](assets/fonts/noto-serif-jp/README.md) |"
     )
     totals = sum(int(r["bytes"]) for r in rows)
     summary = {

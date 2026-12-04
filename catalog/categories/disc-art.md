@@ -1,108 +1,108 @@
-# 影碟与特典
+# Blu-ray, DVD, and bonus artwork
 
-共 165 份。第 1/2 页。 [返回目录](../../README.md)
+165 images · Page 1 of 2 · [Image folder](../../assets/media/disc-art/) · [All categories](../../README.md)
 
 1 · [2](disc-art-2.md)
 
-| 条目 | 尺寸 | 图像 | 出处 | MD5 前缀 |
+| Title | Dimensions | Image | Source | MD5 prefix |
 | --- | ---: | --- | --- | --- |
-| 1 | 800 × 998 | [打开](https://re-zero-anime.jp/assets/bddvd/tv1/1.png) | [来源页](https://re-zero-anime.jp/bddvd/) | `74aaf2bc088f` |
-| 1 | 800 × 991 | [打开](https://re-zero-anime.jp/assets/bddvd/tv2/1.png) | [来源页](https://re-zero-anime.jp/bddvd/) | `2be825989441` |
-| 1 | 720 × 720 | [打开](https://re-zero-anime.jp/hyoketsu/assets/bddvd/bnf/1.png) | [来源页](https://re-zero-anime.jp/hyoketsu/bddvd/) | `2f2bb5d6c621` |
-| 1 | 720 × 720 | [打开](https://re-zero-anime.jp/memorysnow/assets/bddvd/bnf/1.png) | [来源页](https://re-zero-anime.jp/memorysnow/bddvd/) | `c87f7b31210a` |
-| 1 | 640 × 640 | [打开](https://re-zero-anime.jp/tv/assets/bluray/bnf/1.png) | [来源页](https://re-zero-anime.jp/tv/bluray/tv1r.html) | `d289e1c211fe` |
-| 1 | 640 × 640 | [打开](https://re-zero-anime.jp/tv/assets/bluray/tv2-bnf/1.png) | [来源页](https://re-zero-anime.jp/tv/bluray/tv2.html) | `428bd126de22` |
-| 1 | 1000 × 900 | [打开](https://re-zero-anime.jp/tv/assets/bluray/tv2-box-bnf/1.webp) | [来源页](https://re-zero-anime.jp/tv/bluray/tv2.html) | `70e131bc4249` |
-| 1 | 707 × 1000 | [打开](https://re-zero-anime.jp/tv/assets/bluray/tv3-bnf/1.webp) | [来源页](https://re-zero-anime.jp/tv/bluray/tv3.html) | `3c937f850789` |
-| 1 | 707 × 1000 | [打开](https://re-zero-anime.jp/tv/assets/bluray/tv4-bnf/1.webp) | [来源页](https://re-zero-anime.jp/tv/bluray/) | `9e5902f05830` |
-| 10 | 720 × 405 | [打开](https://re-zero-anime.jp/hyoketsu/assets/bddvd/bnf/10.png) | [来源页](https://re-zero-anime.jp/hyoketsu/bddvd/) | `6c8dec059f8a` |
-| 10 | 720 × 697 | [打开](https://re-zero-anime.jp/memorysnow/assets/bddvd/bnf/10.png) | [来源页](https://re-zero-anime.jp/memorysnow/bddvd/) | `2ab423d527e5` |
-| 10 | 640 × 640 | [打开](https://re-zero-anime.jp/tv/assets/bluray/tv2-bnf/10.png) | [来源页](https://re-zero-anime.jp/tv/bluray/tv2.html) | `cb91983492f6` |
-| 11 | 720 × 720 | [打开](https://re-zero-anime.jp/hyoketsu/assets/bddvd/bnf/11.png) | [来源页](https://re-zero-anime.jp/hyoketsu/bddvd/) | `349c42e92d97` |
-| 11 | 720 × 720 | [打开](https://re-zero-anime.jp/memorysnow/assets/bddvd/bnf/11.png) | [来源页](https://re-zero-anime.jp/memorysnow/bddvd/) | `b04bc4946b75` |
-| 11 | 640 × 640 | [打开](https://re-zero-anime.jp/tv/assets/bluray/tv2-bnf/11.png) | [来源页](https://re-zero-anime.jp/tv/bluray/tv2.html) | `30bad03de54c` |
-| 12 | 652 × 652 | [打开](https://re-zero-anime.jp/hyoketsu/assets/bddvd/bnf/12.png) | [来源页](https://re-zero-anime.jp/hyoketsu/bddvd/) | `de0856d0c9f8` |
-| 12 | 720 × 482 | [打开](https://re-zero-anime.jp/memorysnow/assets/bddvd/bnf/12.png) | [来源页](https://re-zero-anime.jp/memorysnow/bddvd/) | `404655967928` |
-| 12 | 640 × 640 | [打开](https://re-zero-anime.jp/tv/assets/bluray/tv2-bnf/12.png) | [来源页](https://re-zero-anime.jp/tv/bluray/tv2.html) | `19fc7e9dbbad` |
-| 13 | 720 × 405 | [打开](https://re-zero-anime.jp/hyoketsu/assets/bddvd/bnf/13.png) | [来源页](https://re-zero-anime.jp/hyoketsu/bddvd/) | `5e1cd4c7bf5d` |
-| 13 | 720 × 442 | [打开](https://re-zero-anime.jp/memorysnow/assets/bddvd/bnf/13.png) | [来源页](https://re-zero-anime.jp/memorysnow/bddvd/) | `3f2872926487` |
-| 13 | 640 × 640 | [打开](https://re-zero-anime.jp/tv/assets/bluray/tv2-bnf/13.png) | [来源页](https://re-zero-anime.jp/tv/bluray/tv2.html) | `0985da975c84` |
-| 14 | 720 × 522 | [打开](https://re-zero-anime.jp/memorysnow/assets/bddvd/bnf/14.png) | [来源页](https://re-zero-anime.jp/memorysnow/bddvd/) | `c24b31806bf5` |
-| 15 | 720 × 580 | [打开](https://re-zero-anime.jp/memorysnow/assets/bddvd/bnf/15.png) | [来源页](https://re-zero-anime.jp/memorysnow/bddvd/) | `3b3d789c5771` |
-| 1box | 1014 × 518 | [打开](https://re-zero-anime.jp/assets/bddvd/tv1/1box.png) | [来源页](https://re-zero-anime.jp/bddvd/) | `0f776dee9141` |
-| 2 | 801 × 997 | [打开](https://re-zero-anime.jp/assets/bddvd/tv1/2.png) | [来源页](https://re-zero-anime.jp/bddvd/) | `f26c283bc692` |
-| 2 | 800 × 991 | [打开](https://re-zero-anime.jp/assets/bddvd/tv2/2.png) | [来源页](https://re-zero-anime.jp/bddvd/) | `f833044ee5ef` |
-| 2 | 720 × 720 | [打开](https://re-zero-anime.jp/hyoketsu/assets/bddvd/bnf/2.png) | [来源页](https://re-zero-anime.jp/hyoketsu/bddvd/) | `383bcc26dabe` |
-| 2 | 640 × 640 | [打开](https://re-zero-anime.jp/tv/assets/bluray/bnf/2.png) | [来源页](https://re-zero-anime.jp/tv/bluray/tv1r.html) | `31260bb19987` |
-| 2 | 640 × 640 | [打开](https://re-zero-anime.jp/tv/assets/bluray/tv2-bnf/2.png) | [来源页](https://re-zero-anime.jp/tv/bluray/tv2.html) | `e9ac90313f46` |
-| 2 | 1000 × 681 | [打开](https://re-zero-anime.jp/tv/assets/bluray/tv2-box-bnf/2.webp) | [来源页](https://re-zero-anime.jp/tv/bluray/tv2.html) | `9fb06fb1288a` |
-| 2 | 707 × 1000 | [打开](https://re-zero-anime.jp/tv/assets/bluray/tv3-bnf/2.webp) | [来源页](https://re-zero-anime.jp/tv/bluray/tv3.html) | `d22dc4a20c1d` |
-| 2 | 707 × 1000 | [打开](https://re-zero-anime.jp/tv/assets/bluray/tv4-bnf/2.webp) | [来源页](https://re-zero-anime.jp/tv/bluray/) | `6c19e65b396e` |
-| 2a | 720 × 720 | [打开](https://re-zero-anime.jp/memorysnow/assets/bddvd/bnf/2a.png) | [来源页](https://re-zero-anime.jp/memorysnow/bddvd/) | `cc63a065d731` |
-| 3 | 801 × 997 | [打开](https://re-zero-anime.jp/assets/bddvd/tv1/3.png) | [来源页](https://re-zero-anime.jp/bddvd/) | `000c2e3238fc` |
-| 3 | 800 × 991 | [打开](https://re-zero-anime.jp/assets/bddvd/tv2/3.png) | [来源页](https://re-zero-anime.jp/bddvd/) | `f6756cfab69e` |
-| 3 | 720 × 720 | [打开](https://re-zero-anime.jp/hyoketsu/assets/bddvd/bnf/3.png) | [来源页](https://re-zero-anime.jp/hyoketsu/bddvd/) | `d7393da9e9e5` |
-| 3 | 640 × 640 | [打开](https://re-zero-anime.jp/tv/assets/bluray/bnf/3.png) | [来源页](https://re-zero-anime.jp/tv/bluray/tv1r.html) | `ca080bf60106` |
-| 3 | 640 × 640 | [打开](https://re-zero-anime.jp/tv/assets/bluray/tv2-bnf/3.png) | [来源页](https://re-zero-anime.jp/tv/bluray/tv2.html) | `2bd19d1fdd1d` |
-| 3 | 1000 × 639 | [打开](https://re-zero-anime.jp/tv/assets/bluray/tv2-box-bnf/3.webp) | [来源页](https://re-zero-anime.jp/tv/bluray/tv2.html) | `ecf9b9fec88a` |
-| 3 | 707 × 1000 | [打开](https://re-zero-anime.jp/tv/assets/bluray/tv3-bnf/3.webp) | [来源页](https://re-zero-anime.jp/tv/bluray/tv3.html) | `5ae47cecc0d4` |
-| 3 | 1000 × 707 | [打开](https://re-zero-anime.jp/tv/assets/bluray/tv4-bnf/3.webp) | [来源页](https://re-zero-anime.jp/tv/bluray/) | `fbc30d646be1` |
-| 3a | 720 × 517 | [打开](https://re-zero-anime.jp/memorysnow/assets/bddvd/bnf/3a.png) | [来源页](https://re-zero-anime.jp/memorysnow/bddvd/) | `0231d1fc1f80` |
-| 4 | 801 × 997 | [打开](https://re-zero-anime.jp/assets/bddvd/tv1/4.png) | [来源页](https://re-zero-anime.jp/bddvd/) | `f70981f85f8b` |
-| 4 | 800 × 991 | [打开](https://re-zero-anime.jp/assets/bddvd/tv2/4.png) | [来源页](https://re-zero-anime.jp/) | `79b4cc5f550a` |
-| 4 | 720 × 508 | [打开](https://re-zero-anime.jp/hyoketsu/assets/bddvd/bnf/4.png) | [来源页](https://re-zero-anime.jp/hyoketsu/bddvd/) | `e4aeb11b405e` |
-| 4 | 640 × 640 | [打开](https://re-zero-anime.jp/tv/assets/bluray/bnf/4.png) | [来源页](https://re-zero-anime.jp/tv/bluray/tv1r.html) | `ab5a48a7c02d` |
-| 4 | 640 × 640 | [打开](https://re-zero-anime.jp/tv/assets/bluray/tv2-bnf/4.png) | [来源页](https://re-zero-anime.jp/tv/bluray/tv2.html) | `1c9641bc729a` |
-| 4 | 1000 × 636 | [打开](https://re-zero-anime.jp/tv/assets/bluray/tv2-box-bnf/4.webp) | [来源页](https://re-zero-anime.jp/tv/bluray/tv2.html) | `896c992e6172` |
-| 4 | 707 × 1000 | [打开](https://re-zero-anime.jp/tv/assets/bluray/tv3-bnf/4.webp) | [来源页](https://re-zero-anime.jp/tv/bluray/tv3.html) | `c1840b36357c` |
-| 4 | 846 × 1000 | [打开](https://re-zero-anime.jp/tv/assets/bluray/tv4-bnf/4.webp) | [来源页](https://re-zero-anime.jp/tv/bluray/) | `ccb65f0f15b2` |
-| 4a | 720 × 720 | [打开](https://re-zero-anime.jp/memorysnow/assets/bddvd/bnf/4a.png) | [来源页](https://re-zero-anime.jp/memorysnow/bddvd/) | `60a52fc230d3` |
-| 5 | 801 × 997 | [打开](https://re-zero-anime.jp/assets/bddvd/tv1/5.png) | [来源页](https://re-zero-anime.jp/bddvd/) | `88f7834b4720` |
-| 5 | 800 × 996 | [打开](https://re-zero-anime.jp/assets/bddvd/tv2/5.png) | [来源页](https://re-zero-anime.jp/) | `81e1c410f65e` |
-| 5 | 720 × 720 | [打开](https://re-zero-anime.jp/hyoketsu/assets/bddvd/bnf/5.png) | [来源页](https://re-zero-anime.jp/hyoketsu/bddvd/) | `ef755c7cc920` |
-| 5 | 720 × 720 | [打开](https://re-zero-anime.jp/memorysnow/assets/bddvd/bnf/5.png) | [来源页](https://re-zero-anime.jp/memorysnow/bddvd/) | `e3a20c522f34` |
-| 5 | 640 × 640 | [打开](https://re-zero-anime.jp/tv/assets/bluray/bnf/5.png) | [来源页](https://re-zero-anime.jp/tv/bluray/tv1r.html) | `8d766cca958a` |
-| 5 | 640 × 640 | [打开](https://re-zero-anime.jp/tv/assets/bluray/tv2-bnf/5.png) | [来源页](https://re-zero-anime.jp/tv/bluray/tv2.html) | `5f694ce1d4bc` |
-| 5 | 1000 × 706 | [打开](https://re-zero-anime.jp/tv/assets/bluray/tv2-box-bnf/5.webp) | [来源页](https://re-zero-anime.jp/tv/bluray/tv2.html) | `ad0917b447b4` |
-| 5 | 707 × 1000 | [打开](https://re-zero-anime.jp/tv/assets/bluray/tv3-bnf/5.webp) | [来源页](https://re-zero-anime.jp/tv/bluray/tv3.html) | `d01927aeb4f6` |
-| 5 | 1000 × 707 | [打开](https://re-zero-anime.jp/tv/assets/bluray/tv4-bnf/5.webp) | [来源页](https://re-zero-anime.jp/tv/bluray/) | `260a1dc2c805` |
-| 5box | 1014 × 490 | [打开](https://re-zero-anime.jp/assets/bddvd/tv1/5box.png) | [来源页](https://re-zero-anime.jp/bddvd/) | `a7ba2b9bb1c1` |
-| 6 | 799 × 997 | [打开](https://re-zero-anime.jp/assets/bddvd/tv1/6.png) | [来源页](https://re-zero-anime.jp/bddvd/) | `305a19ae857f` |
-| 6 | 800 × 997 | [打开](https://re-zero-anime.jp/assets/bddvd/tv2/6.png) | [来源页](https://re-zero-anime.jp/) | `e01174a587dd` |
-| 6 | 720 × 511 | [打开](https://re-zero-anime.jp/hyoketsu/assets/bddvd/bnf/6.png) | [来源页](https://re-zero-anime.jp/hyoketsu/bddvd/) | `4d6aca08d047` |
-| 6 | 720 × 720 | [打开](https://re-zero-anime.jp/memorysnow/assets/bddvd/bnf/6.png) | [来源页](https://re-zero-anime.jp/memorysnow/bddvd/) | `302453644c5d` |
-| 6 | 640 × 640 | [打开](https://re-zero-anime.jp/tv/assets/bluray/tv2-bnf/6.png) | [来源页](https://re-zero-anime.jp/tv/bluray/tv2.html) | `bdbba3b59280` |
-| 6 | 1000 × 637 | [打开](https://re-zero-anime.jp/tv/assets/bluray/tv2-box-bnf/6.webp) | [来源页](https://re-zero-anime.jp/tv/bluray/tv2.html) | `0b38e9d72c0e` |
-| 6 | 706 × 1000 | [打开](https://re-zero-anime.jp/tv/assets/bluray/tv3-bnf/6.webp) | [来源页](https://re-zero-anime.jp/tv/bluray/tv3.html) | `55d0ef7774d7` |
-| 6 | 704 × 1000 | [打开](https://re-zero-anime.jp/tv/assets/bluray/tv4-bnf/6.webp) | [来源页](https://re-zero-anime.jp/tv/bluray/) | `f45231f9ed42` |
-| 7 | 799 × 997 | [打开](https://re-zero-anime.jp/assets/bddvd/tv1/7.png) | [来源页](https://re-zero-anime.jp/bddvd/) | `09619e4b4d1a` |
-| 7 | 800 × 997 | [打开](https://re-zero-anime.jp/assets/bddvd/tv2/7.png) | [来源页](https://re-zero-anime.jp/) | `577778cd73ed` |
-| 7 | 720 × 464 | [打开](https://re-zero-anime.jp/hyoketsu/assets/bddvd/bnf/7.png) | [来源页](https://re-zero-anime.jp/hyoketsu/bddvd/) | `cc7baf9ead55` |
-| 7 | 720 × 720 | [打开](https://re-zero-anime.jp/memorysnow/assets/bddvd/bnf/7.png) | [来源页](https://re-zero-anime.jp/memorysnow/bddvd/) | `ff1e2fd6d9c2` |
-| 7 | 640 × 640 | [打开](https://re-zero-anime.jp/tv/assets/bluray/tv2-bnf/7.png) | [来源页](https://re-zero-anime.jp/tv/bluray/tv2.html) | `56ffc2e770b8` |
-| 7 | 706 × 1000 | [打开](https://re-zero-anime.jp/tv/assets/bluray/tv3-bnf/7.webp) | [来源页](https://re-zero-anime.jp/tv/bluray/tv3.html) | `9eaef2b1a92b` |
-| 7 | 1000 × 762 | [打开](https://re-zero-anime.jp/tv/assets/bluray/tv4-bnf/7.webp) | [来源页](https://re-zero-anime.jp/tv/bluray/) | `310b9df7d2c9` |
-| 8 | 799 × 997 | [打开](https://re-zero-anime.jp/assets/bddvd/tv1/8.png) | [来源页](https://re-zero-anime.jp/bddvd/) | `5c0e13a6f4f0` |
-| 8 | 800 × 997 | [打开](https://re-zero-anime.jp/assets/bddvd/tv2/8.png) | [来源页](https://re-zero-anime.jp/) | `04a98b56eed6` |
-| 8 | 720 × 426 | [打开](https://re-zero-anime.jp/hyoketsu/assets/bddvd/bnf/8.png) | [来源页](https://re-zero-anime.jp/hyoketsu/bddvd/) | `64603a5918c6` |
-| 8 | 720 × 519 | [打开](https://re-zero-anime.jp/memorysnow/assets/bddvd/bnf/8.png) | [来源页](https://re-zero-anime.jp/memorysnow/bddvd/) | `001bc182efb5` |
-| 8 | 640 × 640 | [打开](https://re-zero-anime.jp/tv/assets/bluray/tv2-bnf/8.png) | [来源页](https://re-zero-anime.jp/tv/bluray/tv2.html) | `b4588038530a` |
-| 9 | 799 × 997 | [打开](https://re-zero-anime.jp/assets/bddvd/tv1/9.png) | [来源页](https://re-zero-anime.jp/bddvd/) | `74e63636f866` |
-| 9 | 720 × 405 | [打开](https://re-zero-anime.jp/hyoketsu/assets/bddvd/bnf/9.png) | [来源页](https://re-zero-anime.jp/hyoketsu/bddvd/) | `ee3be38ac9e4` |
-| 9 | 720 × 720 | [打开](https://re-zero-anime.jp/memorysnow/assets/bddvd/bnf/9.png) | [来源页](https://re-zero-anime.jp/memorysnow/bddvd/) | `b351efc4238f` |
-| 9b | 640 × 640 | [打开](https://re-zero-anime.jp/tv/assets/bluray/tv2-bnf/9b.png) | [来源页](https://re-zero-anime.jp/tv/bluray/tv2.html) | `aa377b775043` |
-| bd | 800 × 927 | [打开](https://re-zero-anime.jp/assets/bddvd/hk/bd.png) | [来源页](https://re-zero-anime.jp/bddvd/) | `7ede4b6c2839` |
-| bd | 800 × 927 | [打开](https://re-zero-anime.jp/assets/bddvd/ms/bd.png) | [来源页](https://re-zero-anime.jp/bddvd/) | `d19e1e5727be` |
-| box | 800 × 997 | [打开](https://re-zero-anime.jp/assets/bddvd/tv1r/box.png) | [来源页](https://re-zero-anime.jp/bddvd/) | `fea55c6e99f6` |
-| cmp1 | 420 × 560 | [打开](https://re-zero-anime.jp/memorysnow/assets/bddvd/cmp1.jpg) | [来源页](https://re-zero-anime.jp/memorysnow/bddvd/) | `caa58a53a950` |
-| cmp2 | 720 × 522 | [打开](https://re-zero-anime.jp/memorysnow/assets/bddvd/cmp2.jpg) | [来源页](https://re-zero-anime.jp/memorysnow/bddvd/) | `edd73738b847` |
-| cp1 | 758 × 661 | [打开](https://re-zero-anime.jp/hyoketsu/assets/bddvd/cp1.jpg) | [来源页](https://re-zero-anime.jp/hyoketsu/bddvd/) | `176faac50bfd` |
-| cp1 | 640 × 904 | [打开](https://re-zero-anime.jp/tv/assets/bluray/cp1.jpg) | [来源页](https://re-zero-anime.jp/tv/bluray/tv1r.html) | `2a74937e8423` |
-| cp2 | 814 × 1000 | [打开](https://re-zero-anime.jp/hyoketsu/assets/bddvd/cp2.jpg) | [来源页](https://re-zero-anime.jp/hyoketsu/bddvd/) | `76312a93e18c` |
-| dvd | 800 × 1129 | [打开](https://re-zero-anime.jp/assets/bddvd/hk/dvd.png) | [来源页](https://re-zero-anime.jp/bddvd/) | `05b06e40cbe8` |
-| dvd | 800 × 1132 | [打开](https://re-zero-anime.jp/assets/bddvd/ms/dvd.png) | [来源页](https://re-zero-anime.jp/bddvd/) | `dccb7a0769ad` |
-| jkt | 1404 × 1635 | [打开](https://re-zero-anime.jp/tv/assets/bluray/jkt.png) | [来源页](https://re-zero-anime.jp/tv/bluray/tv1r.html) | `4b7e447cb9fd` |
-| jkt-bd | 758 × 440 | [打开](https://re-zero-anime.jp/hyoketsu/assets/bddvd/jkt-bd.png) | [来源页](https://re-zero-anime.jp/hyoketsu/bddvd/) | `4c6797bb49c3` |
-| jkt-bd | 720 × 380 | [打开](https://re-zero-anime.jp/memorysnow/assets/bddvd/jkt-bd.png) | [来源页](https://re-zero-anime.jp/memorysnow/bddvd/) | `83b1819a409a` |
-| jkt-dvd | 758 × 440 | [打开](https://re-zero-anime.jp/hyoketsu/assets/bddvd/jkt-dvd.png) | [来源页](https://re-zero-anime.jp/hyoketsu/bddvd/) | `04a3312209a4` |
-| jkt-dvd | 720 × 380 | [打开](https://re-zero-anime.jp/memorysnow/assets/bddvd/jkt-dvd.png) | [来源页](https://re-zero-anime.jp/memorysnow/bddvd/) | `f0150bc0e0da` |
+| 1 | 800 × 998 | [Preview](../../assets/media/disc-art/assets-bddvd-tv1-1--74aaf2bc088f.png) | [Original file](https://re-zero-anime.jp/assets/bddvd/tv1/1.png) · [Page](https://re-zero-anime.jp/bddvd/) | `74aaf2bc088f` |
+| 1 | 800 × 991 | [Preview](../../assets/media/disc-art/assets-bddvd-tv2-1--2be825989441.png) | [Original file](https://re-zero-anime.jp/assets/bddvd/tv2/1.png) · [Page](https://re-zero-anime.jp/bddvd/) | `2be825989441` |
+| 1 | 720 × 720 | [Preview](../../assets/media/disc-art/hyoketsu-assets-bddvd-bnf-1--2f2bb5d6c621.png) | [Original file](https://re-zero-anime.jp/hyoketsu/assets/bddvd/bnf/1.png) · [Page](https://re-zero-anime.jp/hyoketsu/bddvd/) | `2f2bb5d6c621` |
+| 1 | 720 × 720 | [Preview](../../assets/media/disc-art/memorysnow-assets-bddvd-bnf-1--c87f7b31210a.png) | [Original file](https://re-zero-anime.jp/memorysnow/assets/bddvd/bnf/1.png) · [Page](https://re-zero-anime.jp/memorysnow/bddvd/) | `c87f7b31210a` |
+| 1 | 640 × 640 | [Preview](../../assets/media/disc-art/tv-assets-bluray-bnf-1--d289e1c211fe.png) | [Original file](https://re-zero-anime.jp/tv/assets/bluray/bnf/1.png) · [Page](https://re-zero-anime.jp/tv/bluray/tv1r.html) | `d289e1c211fe` |
+| 1 | 640 × 640 | [Preview](../../assets/media/disc-art/tv-assets-bluray-tv2-bnf-1--428bd126de22.png) | [Original file](https://re-zero-anime.jp/tv/assets/bluray/tv2-bnf/1.png) · [Page](https://re-zero-anime.jp/tv/bluray/tv2.html) | `428bd126de22` |
+| 1 | 1000 × 900 | [Preview](../../assets/media/disc-art/tv-assets-bluray-tv2-box-bnf-1--70e131bc4249.webp) | [Original file](https://re-zero-anime.jp/tv/assets/bluray/tv2-box-bnf/1.webp) · [Page](https://re-zero-anime.jp/tv/bluray/tv2.html) | `70e131bc4249` |
+| 1 | 707 × 1000 | [Preview](../../assets/media/disc-art/tv-assets-bluray-tv3-bnf-1--3c937f850789.webp) | [Original file](https://re-zero-anime.jp/tv/assets/bluray/tv3-bnf/1.webp) · [Page](https://re-zero-anime.jp/tv/bluray/tv3.html) | `3c937f850789` |
+| 1 | 707 × 1000 | [Preview](../../assets/media/disc-art/tv-assets-bluray-tv4-bnf-1--9e5902f05830.webp) | [Original file](https://re-zero-anime.jp/tv/assets/bluray/tv4-bnf/1.webp) · [Page](https://re-zero-anime.jp/tv/bluray/) | `9e5902f05830` |
+| 10 | 720 × 405 | [Preview](../../assets/media/disc-art/hyoketsu-assets-bddvd-bnf-10--6c8dec059f8a.png) | [Original file](https://re-zero-anime.jp/hyoketsu/assets/bddvd/bnf/10.png) · [Page](https://re-zero-anime.jp/hyoketsu/bddvd/) | `6c8dec059f8a` |
+| 10 | 720 × 697 | [Preview](../../assets/media/disc-art/memorysnow-assets-bddvd-bnf-10--2ab423d527e5.png) | [Original file](https://re-zero-anime.jp/memorysnow/assets/bddvd/bnf/10.png) · [Page](https://re-zero-anime.jp/memorysnow/bddvd/) | `2ab423d527e5` |
+| 10 | 640 × 640 | [Preview](../../assets/media/disc-art/tv-assets-bluray-tv2-bnf-10--cb91983492f6.png) | [Original file](https://re-zero-anime.jp/tv/assets/bluray/tv2-bnf/10.png) · [Page](https://re-zero-anime.jp/tv/bluray/tv2.html) | `cb91983492f6` |
+| 11 | 720 × 720 | [Preview](../../assets/media/disc-art/hyoketsu-assets-bddvd-bnf-11--349c42e92d97.png) | [Original file](https://re-zero-anime.jp/hyoketsu/assets/bddvd/bnf/11.png) · [Page](https://re-zero-anime.jp/hyoketsu/bddvd/) | `349c42e92d97` |
+| 11 | 720 × 720 | [Preview](../../assets/media/disc-art/memorysnow-assets-bddvd-bnf-11--b04bc4946b75.png) | [Original file](https://re-zero-anime.jp/memorysnow/assets/bddvd/bnf/11.png) · [Page](https://re-zero-anime.jp/memorysnow/bddvd/) | `b04bc4946b75` |
+| 11 | 640 × 640 | [Preview](../../assets/media/disc-art/tv-assets-bluray-tv2-bnf-11--30bad03de54c.png) | [Original file](https://re-zero-anime.jp/tv/assets/bluray/tv2-bnf/11.png) · [Page](https://re-zero-anime.jp/tv/bluray/tv2.html) | `30bad03de54c` |
+| 12 | 652 × 652 | [Preview](../../assets/media/disc-art/hyoketsu-assets-bddvd-bnf-12--de0856d0c9f8.png) | [Original file](https://re-zero-anime.jp/hyoketsu/assets/bddvd/bnf/12.png) · [Page](https://re-zero-anime.jp/hyoketsu/bddvd/) | `de0856d0c9f8` |
+| 12 | 720 × 482 | [Preview](../../assets/media/disc-art/memorysnow-assets-bddvd-bnf-12--404655967928.png) | [Original file](https://re-zero-anime.jp/memorysnow/assets/bddvd/bnf/12.png) · [Page](https://re-zero-anime.jp/memorysnow/bddvd/) | `404655967928` |
+| 12 | 640 × 640 | [Preview](../../assets/media/disc-art/tv-assets-bluray-tv2-bnf-12--19fc7e9dbbad.png) | [Original file](https://re-zero-anime.jp/tv/assets/bluray/tv2-bnf/12.png) · [Page](https://re-zero-anime.jp/tv/bluray/tv2.html) | `19fc7e9dbbad` |
+| 13 | 720 × 405 | [Preview](../../assets/media/disc-art/hyoketsu-assets-bddvd-bnf-13--5e1cd4c7bf5d.png) | [Original file](https://re-zero-anime.jp/hyoketsu/assets/bddvd/bnf/13.png) · [Page](https://re-zero-anime.jp/hyoketsu/bddvd/) | `5e1cd4c7bf5d` |
+| 13 | 720 × 442 | [Preview](../../assets/media/disc-art/memorysnow-assets-bddvd-bnf-13--3f2872926487.png) | [Original file](https://re-zero-anime.jp/memorysnow/assets/bddvd/bnf/13.png) · [Page](https://re-zero-anime.jp/memorysnow/bddvd/) | `3f2872926487` |
+| 13 | 640 × 640 | [Preview](../../assets/media/disc-art/tv-assets-bluray-tv2-bnf-13--0985da975c84.png) | [Original file](https://re-zero-anime.jp/tv/assets/bluray/tv2-bnf/13.png) · [Page](https://re-zero-anime.jp/tv/bluray/tv2.html) | `0985da975c84` |
+| 14 | 720 × 522 | [Preview](../../assets/media/disc-art/memorysnow-assets-bddvd-bnf-14--c24b31806bf5.png) | [Original file](https://re-zero-anime.jp/memorysnow/assets/bddvd/bnf/14.png) · [Page](https://re-zero-anime.jp/memorysnow/bddvd/) | `c24b31806bf5` |
+| 15 | 720 × 580 | [Preview](../../assets/media/disc-art/memorysnow-assets-bddvd-bnf-15--3b3d789c5771.png) | [Original file](https://re-zero-anime.jp/memorysnow/assets/bddvd/bnf/15.png) · [Page](https://re-zero-anime.jp/memorysnow/bddvd/) | `3b3d789c5771` |
+| 1box | 1014 × 518 | [Preview](../../assets/media/disc-art/assets-bddvd-tv1-1box--0f776dee9141.png) | [Original file](https://re-zero-anime.jp/assets/bddvd/tv1/1box.png) · [Page](https://re-zero-anime.jp/bddvd/) | `0f776dee9141` |
+| 2 | 801 × 997 | [Preview](../../assets/media/disc-art/assets-bddvd-tv1-2--f26c283bc692.png) | [Original file](https://re-zero-anime.jp/assets/bddvd/tv1/2.png) · [Page](https://re-zero-anime.jp/bddvd/) | `f26c283bc692` |
+| 2 | 800 × 991 | [Preview](../../assets/media/disc-art/assets-bddvd-tv2-2--f833044ee5ef.png) | [Original file](https://re-zero-anime.jp/assets/bddvd/tv2/2.png) · [Page](https://re-zero-anime.jp/bddvd/) | `f833044ee5ef` |
+| 2 | 720 × 720 | [Preview](../../assets/media/disc-art/hyoketsu-assets-bddvd-bnf-2--383bcc26dabe.png) | [Original file](https://re-zero-anime.jp/hyoketsu/assets/bddvd/bnf/2.png) · [Page](https://re-zero-anime.jp/hyoketsu/bddvd/) | `383bcc26dabe` |
+| 2 | 640 × 640 | [Preview](../../assets/media/disc-art/tv-assets-bluray-bnf-2--31260bb19987.png) | [Original file](https://re-zero-anime.jp/tv/assets/bluray/bnf/2.png) · [Page](https://re-zero-anime.jp/tv/bluray/tv1r.html) | `31260bb19987` |
+| 2 | 640 × 640 | [Preview](../../assets/media/disc-art/tv-assets-bluray-tv2-bnf-2--e9ac90313f46.png) | [Original file](https://re-zero-anime.jp/tv/assets/bluray/tv2-bnf/2.png) · [Page](https://re-zero-anime.jp/tv/bluray/tv2.html) | `e9ac90313f46` |
+| 2 | 1000 × 681 | [Preview](../../assets/media/disc-art/tv-assets-bluray-tv2-box-bnf-2--9fb06fb1288a.webp) | [Original file](https://re-zero-anime.jp/tv/assets/bluray/tv2-box-bnf/2.webp) · [Page](https://re-zero-anime.jp/tv/bluray/tv2.html) | `9fb06fb1288a` |
+| 2 | 707 × 1000 | [Preview](../../assets/media/disc-art/tv-assets-bluray-tv3-bnf-2--d22dc4a20c1d.webp) | [Original file](https://re-zero-anime.jp/tv/assets/bluray/tv3-bnf/2.webp) · [Page](https://re-zero-anime.jp/tv/bluray/tv3.html) | `d22dc4a20c1d` |
+| 2 | 707 × 1000 | [Preview](../../assets/media/disc-art/tv-assets-bluray-tv4-bnf-2--6c19e65b396e.webp) | [Original file](https://re-zero-anime.jp/tv/assets/bluray/tv4-bnf/2.webp) · [Page](https://re-zero-anime.jp/tv/bluray/) | `6c19e65b396e` |
+| 2a | 720 × 720 | [Preview](../../assets/media/disc-art/memorysnow-assets-bddvd-bnf-2a--cc63a065d731.png) | [Original file](https://re-zero-anime.jp/memorysnow/assets/bddvd/bnf/2a.png) · [Page](https://re-zero-anime.jp/memorysnow/bddvd/) | `cc63a065d731` |
+| 3 | 801 × 997 | [Preview](../../assets/media/disc-art/assets-bddvd-tv1-3--000c2e3238fc.png) | [Original file](https://re-zero-anime.jp/assets/bddvd/tv1/3.png) · [Page](https://re-zero-anime.jp/bddvd/) | `000c2e3238fc` |
+| 3 | 800 × 991 | [Preview](../../assets/media/disc-art/assets-bddvd-tv2-3--f6756cfab69e.png) | [Original file](https://re-zero-anime.jp/assets/bddvd/tv2/3.png) · [Page](https://re-zero-anime.jp/bddvd/) | `f6756cfab69e` |
+| 3 | 720 × 720 | [Preview](../../assets/media/disc-art/hyoketsu-assets-bddvd-bnf-3--d7393da9e9e5.png) | [Original file](https://re-zero-anime.jp/hyoketsu/assets/bddvd/bnf/3.png) · [Page](https://re-zero-anime.jp/hyoketsu/bddvd/) | `d7393da9e9e5` |
+| 3 | 640 × 640 | [Preview](../../assets/media/disc-art/tv-assets-bluray-bnf-3--ca080bf60106.png) | [Original file](https://re-zero-anime.jp/tv/assets/bluray/bnf/3.png) · [Page](https://re-zero-anime.jp/tv/bluray/tv1r.html) | `ca080bf60106` |
+| 3 | 640 × 640 | [Preview](../../assets/media/disc-art/tv-assets-bluray-tv2-bnf-3--2bd19d1fdd1d.png) | [Original file](https://re-zero-anime.jp/tv/assets/bluray/tv2-bnf/3.png) · [Page](https://re-zero-anime.jp/tv/bluray/tv2.html) | `2bd19d1fdd1d` |
+| 3 | 1000 × 639 | [Preview](../../assets/media/disc-art/tv-assets-bluray-tv2-box-bnf-3--ecf9b9fec88a.webp) | [Original file](https://re-zero-anime.jp/tv/assets/bluray/tv2-box-bnf/3.webp) · [Page](https://re-zero-anime.jp/tv/bluray/tv2.html) | `ecf9b9fec88a` |
+| 3 | 707 × 1000 | [Preview](../../assets/media/disc-art/tv-assets-bluray-tv3-bnf-3--5ae47cecc0d4.webp) | [Original file](https://re-zero-anime.jp/tv/assets/bluray/tv3-bnf/3.webp) · [Page](https://re-zero-anime.jp/tv/bluray/tv3.html) | `5ae47cecc0d4` |
+| 3 | 1000 × 707 | [Preview](../../assets/media/disc-art/tv-assets-bluray-tv4-bnf-3--fbc30d646be1.webp) | [Original file](https://re-zero-anime.jp/tv/assets/bluray/tv4-bnf/3.webp) · [Page](https://re-zero-anime.jp/tv/bluray/) | `fbc30d646be1` |
+| 3a | 720 × 517 | [Preview](../../assets/media/disc-art/memorysnow-assets-bddvd-bnf-3a--0231d1fc1f80.png) | [Original file](https://re-zero-anime.jp/memorysnow/assets/bddvd/bnf/3a.png) · [Page](https://re-zero-anime.jp/memorysnow/bddvd/) | `0231d1fc1f80` |
+| 4 | 801 × 997 | [Preview](../../assets/media/disc-art/assets-bddvd-tv1-4--f70981f85f8b.png) | [Original file](https://re-zero-anime.jp/assets/bddvd/tv1/4.png) · [Page](https://re-zero-anime.jp/bddvd/) | `f70981f85f8b` |
+| 4 | 800 × 991 | [Preview](../../assets/media/disc-art/assets-bddvd-tv2-4--79b4cc5f550a.png) | [Original file](https://re-zero-anime.jp/assets/bddvd/tv2/4.png) · [Page](https://re-zero-anime.jp/) | `79b4cc5f550a` |
+| 4 | 720 × 508 | [Preview](../../assets/media/disc-art/hyoketsu-assets-bddvd-bnf-4--e4aeb11b405e.png) | [Original file](https://re-zero-anime.jp/hyoketsu/assets/bddvd/bnf/4.png) · [Page](https://re-zero-anime.jp/hyoketsu/bddvd/) | `e4aeb11b405e` |
+| 4 | 640 × 640 | [Preview](../../assets/media/disc-art/tv-assets-bluray-bnf-4--ab5a48a7c02d.png) | [Original file](https://re-zero-anime.jp/tv/assets/bluray/bnf/4.png) · [Page](https://re-zero-anime.jp/tv/bluray/tv1r.html) | `ab5a48a7c02d` |
+| 4 | 640 × 640 | [Preview](../../assets/media/disc-art/tv-assets-bluray-tv2-bnf-4--1c9641bc729a.png) | [Original file](https://re-zero-anime.jp/tv/assets/bluray/tv2-bnf/4.png) · [Page](https://re-zero-anime.jp/tv/bluray/tv2.html) | `1c9641bc729a` |
+| 4 | 1000 × 636 | [Preview](../../assets/media/disc-art/tv-assets-bluray-tv2-box-bnf-4--896c992e6172.webp) | [Original file](https://re-zero-anime.jp/tv/assets/bluray/tv2-box-bnf/4.webp) · [Page](https://re-zero-anime.jp/tv/bluray/tv2.html) | `896c992e6172` |
+| 4 | 707 × 1000 | [Preview](../../assets/media/disc-art/tv-assets-bluray-tv3-bnf-4--c1840b36357c.webp) | [Original file](https://re-zero-anime.jp/tv/assets/bluray/tv3-bnf/4.webp) · [Page](https://re-zero-anime.jp/tv/bluray/tv3.html) | `c1840b36357c` |
+| 4 | 846 × 1000 | [Preview](../../assets/media/disc-art/tv-assets-bluray-tv4-bnf-4--ccb65f0f15b2.webp) | [Original file](https://re-zero-anime.jp/tv/assets/bluray/tv4-bnf/4.webp) · [Page](https://re-zero-anime.jp/tv/bluray/) | `ccb65f0f15b2` |
+| 4a | 720 × 720 | [Preview](../../assets/media/disc-art/memorysnow-assets-bddvd-bnf-4a--60a52fc230d3.png) | [Original file](https://re-zero-anime.jp/memorysnow/assets/bddvd/bnf/4a.png) · [Page](https://re-zero-anime.jp/memorysnow/bddvd/) | `60a52fc230d3` |
+| 5 | 801 × 997 | [Preview](../../assets/media/disc-art/assets-bddvd-tv1-5--88f7834b4720.png) | [Original file](https://re-zero-anime.jp/assets/bddvd/tv1/5.png) · [Page](https://re-zero-anime.jp/bddvd/) | `88f7834b4720` |
+| 5 | 800 × 996 | [Preview](../../assets/media/disc-art/assets-bddvd-tv2-5--81e1c410f65e.png) | [Original file](https://re-zero-anime.jp/assets/bddvd/tv2/5.png) · [Page](https://re-zero-anime.jp/) | `81e1c410f65e` |
+| 5 | 720 × 720 | [Preview](../../assets/media/disc-art/hyoketsu-assets-bddvd-bnf-5--ef755c7cc920.png) | [Original file](https://re-zero-anime.jp/hyoketsu/assets/bddvd/bnf/5.png) · [Page](https://re-zero-anime.jp/hyoketsu/bddvd/) | `ef755c7cc920` |
+| 5 | 720 × 720 | [Preview](../../assets/media/disc-art/memorysnow-assets-bddvd-bnf-5--e3a20c522f34.png) | [Original file](https://re-zero-anime.jp/memorysnow/assets/bddvd/bnf/5.png) · [Page](https://re-zero-anime.jp/memorysnow/bddvd/) | `e3a20c522f34` |
+| 5 | 640 × 640 | [Preview](../../assets/media/disc-art/tv-assets-bluray-bnf-5--8d766cca958a.png) | [Original file](https://re-zero-anime.jp/tv/assets/bluray/bnf/5.png) · [Page](https://re-zero-anime.jp/tv/bluray/tv1r.html) | `8d766cca958a` |
+| 5 | 640 × 640 | [Preview](../../assets/media/disc-art/tv-assets-bluray-tv2-bnf-5--5f694ce1d4bc.png) | [Original file](https://re-zero-anime.jp/tv/assets/bluray/tv2-bnf/5.png) · [Page](https://re-zero-anime.jp/tv/bluray/tv2.html) | `5f694ce1d4bc` |
+| 5 | 1000 × 706 | [Preview](../../assets/media/disc-art/tv-assets-bluray-tv2-box-bnf-5--ad0917b447b4.webp) | [Original file](https://re-zero-anime.jp/tv/assets/bluray/tv2-box-bnf/5.webp) · [Page](https://re-zero-anime.jp/tv/bluray/tv2.html) | `ad0917b447b4` |
+| 5 | 707 × 1000 | [Preview](../../assets/media/disc-art/tv-assets-bluray-tv3-bnf-5--d01927aeb4f6.webp) | [Original file](https://re-zero-anime.jp/tv/assets/bluray/tv3-bnf/5.webp) · [Page](https://re-zero-anime.jp/tv/bluray/tv3.html) | `d01927aeb4f6` |
+| 5 | 1000 × 707 | [Preview](../../assets/media/disc-art/tv-assets-bluray-tv4-bnf-5--260a1dc2c805.webp) | [Original file](https://re-zero-anime.jp/tv/assets/bluray/tv4-bnf/5.webp) · [Page](https://re-zero-anime.jp/tv/bluray/) | `260a1dc2c805` |
+| 5box | 1014 × 490 | [Preview](../../assets/media/disc-art/assets-bddvd-tv1-5box--a7ba2b9bb1c1.png) | [Original file](https://re-zero-anime.jp/assets/bddvd/tv1/5box.png) · [Page](https://re-zero-anime.jp/bddvd/) | `a7ba2b9bb1c1` |
+| 6 | 799 × 997 | [Preview](../../assets/media/disc-art/assets-bddvd-tv1-6--305a19ae857f.png) | [Original file](https://re-zero-anime.jp/assets/bddvd/tv1/6.png) · [Page](https://re-zero-anime.jp/bddvd/) | `305a19ae857f` |
+| 6 | 800 × 997 | [Preview](../../assets/media/disc-art/assets-bddvd-tv2-6--e01174a587dd.png) | [Original file](https://re-zero-anime.jp/assets/bddvd/tv2/6.png) · [Page](https://re-zero-anime.jp/) | `e01174a587dd` |
+| 6 | 720 × 511 | [Preview](../../assets/media/disc-art/hyoketsu-assets-bddvd-bnf-6--4d6aca08d047.png) | [Original file](https://re-zero-anime.jp/hyoketsu/assets/bddvd/bnf/6.png) · [Page](https://re-zero-anime.jp/hyoketsu/bddvd/) | `4d6aca08d047` |
+| 6 | 720 × 720 | [Preview](../../assets/media/disc-art/memorysnow-assets-bddvd-bnf-6--302453644c5d.png) | [Original file](https://re-zero-anime.jp/memorysnow/assets/bddvd/bnf/6.png) · [Page](https://re-zero-anime.jp/memorysnow/bddvd/) | `302453644c5d` |
+| 6 | 640 × 640 | [Preview](../../assets/media/disc-art/tv-assets-bluray-tv2-bnf-6--bdbba3b59280.png) | [Original file](https://re-zero-anime.jp/tv/assets/bluray/tv2-bnf/6.png) · [Page](https://re-zero-anime.jp/tv/bluray/tv2.html) | `bdbba3b59280` |
+| 6 | 1000 × 637 | [Preview](../../assets/media/disc-art/tv-assets-bluray-tv2-box-bnf-6--0b38e9d72c0e.webp) | [Original file](https://re-zero-anime.jp/tv/assets/bluray/tv2-box-bnf/6.webp) · [Page](https://re-zero-anime.jp/tv/bluray/tv2.html) | `0b38e9d72c0e` |
+| 6 | 706 × 1000 | [Preview](../../assets/media/disc-art/tv-assets-bluray-tv3-bnf-6--55d0ef7774d7.webp) | [Original file](https://re-zero-anime.jp/tv/assets/bluray/tv3-bnf/6.webp) · [Page](https://re-zero-anime.jp/tv/bluray/tv3.html) | `55d0ef7774d7` |
+| 6 | 704 × 1000 | [Preview](../../assets/media/disc-art/tv-assets-bluray-tv4-bnf-6--f45231f9ed42.webp) | [Original file](https://re-zero-anime.jp/tv/assets/bluray/tv4-bnf/6.webp) · [Page](https://re-zero-anime.jp/tv/bluray/) | `f45231f9ed42` |
+| 7 | 799 × 997 | [Preview](../../assets/media/disc-art/assets-bddvd-tv1-7--09619e4b4d1a.png) | [Original file](https://re-zero-anime.jp/assets/bddvd/tv1/7.png) · [Page](https://re-zero-anime.jp/bddvd/) | `09619e4b4d1a` |
+| 7 | 800 × 997 | [Preview](../../assets/media/disc-art/assets-bddvd-tv2-7--577778cd73ed.png) | [Original file](https://re-zero-anime.jp/assets/bddvd/tv2/7.png) · [Page](https://re-zero-anime.jp/) | `577778cd73ed` |
+| 7 | 720 × 464 | [Preview](../../assets/media/disc-art/hyoketsu-assets-bddvd-bnf-7--cc7baf9ead55.png) | [Original file](https://re-zero-anime.jp/hyoketsu/assets/bddvd/bnf/7.png) · [Page](https://re-zero-anime.jp/hyoketsu/bddvd/) | `cc7baf9ead55` |
+| 7 | 720 × 720 | [Preview](../../assets/media/disc-art/memorysnow-assets-bddvd-bnf-7--ff1e2fd6d9c2.png) | [Original file](https://re-zero-anime.jp/memorysnow/assets/bddvd/bnf/7.png) · [Page](https://re-zero-anime.jp/memorysnow/bddvd/) | `ff1e2fd6d9c2` |
+| 7 | 640 × 640 | [Preview](../../assets/media/disc-art/tv-assets-bluray-tv2-bnf-7--56ffc2e770b8.png) | [Original file](https://re-zero-anime.jp/tv/assets/bluray/tv2-bnf/7.png) · [Page](https://re-zero-anime.jp/tv/bluray/tv2.html) | `56ffc2e770b8` |
+| 7 | 706 × 1000 | [Preview](../../assets/media/disc-art/tv-assets-bluray-tv3-bnf-7--9eaef2b1a92b.webp) | [Original file](https://re-zero-anime.jp/tv/assets/bluray/tv3-bnf/7.webp) · [Page](https://re-zero-anime.jp/tv/bluray/tv3.html) | `9eaef2b1a92b` |
+| 7 | 1000 × 762 | [Preview](../../assets/media/disc-art/tv-assets-bluray-tv4-bnf-7--310b9df7d2c9.webp) | [Original file](https://re-zero-anime.jp/tv/assets/bluray/tv4-bnf/7.webp) · [Page](https://re-zero-anime.jp/tv/bluray/) | `310b9df7d2c9` |
+| 8 | 799 × 997 | [Preview](../../assets/media/disc-art/assets-bddvd-tv1-8--5c0e13a6f4f0.png) | [Original file](https://re-zero-anime.jp/assets/bddvd/tv1/8.png) · [Page](https://re-zero-anime.jp/bddvd/) | `5c0e13a6f4f0` |
+| 8 | 800 × 997 | [Preview](../../assets/media/disc-art/assets-bddvd-tv2-8--04a98b56eed6.png) | [Original file](https://re-zero-anime.jp/assets/bddvd/tv2/8.png) · [Page](https://re-zero-anime.jp/) | `04a98b56eed6` |
+| 8 | 720 × 426 | [Preview](../../assets/media/disc-art/hyoketsu-assets-bddvd-bnf-8--64603a5918c6.png) | [Original file](https://re-zero-anime.jp/hyoketsu/assets/bddvd/bnf/8.png) · [Page](https://re-zero-anime.jp/hyoketsu/bddvd/) | `64603a5918c6` |
+| 8 | 720 × 519 | [Preview](../../assets/media/disc-art/memorysnow-assets-bddvd-bnf-8--001bc182efb5.png) | [Original file](https://re-zero-anime.jp/memorysnow/assets/bddvd/bnf/8.png) · [Page](https://re-zero-anime.jp/memorysnow/bddvd/) | `001bc182efb5` |
+| 8 | 640 × 640 | [Preview](../../assets/media/disc-art/tv-assets-bluray-tv2-bnf-8--b4588038530a.png) | [Original file](https://re-zero-anime.jp/tv/assets/bluray/tv2-bnf/8.png) · [Page](https://re-zero-anime.jp/tv/bluray/tv2.html) | `b4588038530a` |
+| 9 | 799 × 997 | [Preview](../../assets/media/disc-art/assets-bddvd-tv1-9--74e63636f866.png) | [Original file](https://re-zero-anime.jp/assets/bddvd/tv1/9.png) · [Page](https://re-zero-anime.jp/bddvd/) | `74e63636f866` |
+| 9 | 720 × 405 | [Preview](../../assets/media/disc-art/hyoketsu-assets-bddvd-bnf-9--ee3be38ac9e4.png) | [Original file](https://re-zero-anime.jp/hyoketsu/assets/bddvd/bnf/9.png) · [Page](https://re-zero-anime.jp/hyoketsu/bddvd/) | `ee3be38ac9e4` |
+| 9 | 720 × 720 | [Preview](../../assets/media/disc-art/memorysnow-assets-bddvd-bnf-9--b351efc4238f.png) | [Original file](https://re-zero-anime.jp/memorysnow/assets/bddvd/bnf/9.png) · [Page](https://re-zero-anime.jp/memorysnow/bddvd/) | `b351efc4238f` |
+| 9b | 640 × 640 | [Preview](../../assets/media/disc-art/tv-assets-bluray-tv2-bnf-9b--aa377b775043.png) | [Original file](https://re-zero-anime.jp/tv/assets/bluray/tv2-bnf/9b.png) · [Page](https://re-zero-anime.jp/tv/bluray/tv2.html) | `aa377b775043` |
+| bd | 800 × 927 | [Preview](../../assets/media/disc-art/assets-bddvd-hk-bd--7ede4b6c2839.png) | [Original file](https://re-zero-anime.jp/assets/bddvd/hk/bd.png) · [Page](https://re-zero-anime.jp/bddvd/) | `7ede4b6c2839` |
+| bd | 800 × 927 | [Preview](../../assets/media/disc-art/assets-bddvd-ms-bd--d19e1e5727be.png) | [Original file](https://re-zero-anime.jp/assets/bddvd/ms/bd.png) · [Page](https://re-zero-anime.jp/bddvd/) | `d19e1e5727be` |
+| box | 800 × 997 | [Preview](../../assets/media/disc-art/assets-bddvd-tv1r-box--fea55c6e99f6.png) | [Original file](https://re-zero-anime.jp/assets/bddvd/tv1r/box.png) · [Page](https://re-zero-anime.jp/bddvd/) | `fea55c6e99f6` |
+| cmp1 | 420 × 560 | [Preview](../../assets/media/disc-art/memorysnow-assets-bddvd-cmp1--caa58a53a950.jpg) | [Original file](https://re-zero-anime.jp/memorysnow/assets/bddvd/cmp1.jpg) · [Page](https://re-zero-anime.jp/memorysnow/bddvd/) | `caa58a53a950` |
+| cmp2 | 720 × 522 | [Preview](../../assets/media/disc-art/memorysnow-assets-bddvd-cmp2--edd73738b847.jpg) | [Original file](https://re-zero-anime.jp/memorysnow/assets/bddvd/cmp2.jpg) · [Page](https://re-zero-anime.jp/memorysnow/bddvd/) | `edd73738b847` |
+| cp1 | 758 × 661 | [Preview](../../assets/media/disc-art/hyoketsu-assets-bddvd-cp1--176faac50bfd.jpg) | [Original file](https://re-zero-anime.jp/hyoketsu/assets/bddvd/cp1.jpg) · [Page](https://re-zero-anime.jp/hyoketsu/bddvd/) | `176faac50bfd` |
+| cp1 | 640 × 904 | [Preview](../../assets/media/disc-art/tv-assets-bluray-cp1--2a74937e8423.jpg) | [Original file](https://re-zero-anime.jp/tv/assets/bluray/cp1.jpg) · [Page](https://re-zero-anime.jp/tv/bluray/tv1r.html) | `2a74937e8423` |
+| cp2 | 814 × 1000 | [Preview](../../assets/media/disc-art/hyoketsu-assets-bddvd-cp2--76312a93e18c.jpg) | [Original file](https://re-zero-anime.jp/hyoketsu/assets/bddvd/cp2.jpg) · [Page](https://re-zero-anime.jp/hyoketsu/bddvd/) | `76312a93e18c` |
+| dvd | 800 × 1129 | [Preview](../../assets/media/disc-art/assets-bddvd-hk-dvd--05b06e40cbe8.png) | [Original file](https://re-zero-anime.jp/assets/bddvd/hk/dvd.png) · [Page](https://re-zero-anime.jp/bddvd/) | `05b06e40cbe8` |
+| dvd | 800 × 1132 | [Preview](../../assets/media/disc-art/assets-bddvd-ms-dvd--dccb7a0769ad.png) | [Original file](https://re-zero-anime.jp/assets/bddvd/ms/dvd.png) · [Page](https://re-zero-anime.jp/bddvd/) | `dccb7a0769ad` |
+| jkt | 1404 × 1635 | [Preview](../../assets/media/disc-art/tv-assets-bluray-jkt--4b7e447cb9fd.png) | [Original file](https://re-zero-anime.jp/tv/assets/bluray/jkt.png) · [Page](https://re-zero-anime.jp/tv/bluray/tv1r.html) | `4b7e447cb9fd` |
+| jkt-bd | 758 × 440 | [Preview](../../assets/media/disc-art/hyoketsu-assets-bddvd-jkt-bd--4c6797bb49c3.png) | [Original file](https://re-zero-anime.jp/hyoketsu/assets/bddvd/jkt-bd.png) · [Page](https://re-zero-anime.jp/hyoketsu/bddvd/) | `4c6797bb49c3` |
+| jkt-bd | 720 × 380 | [Preview](../../assets/media/disc-art/memorysnow-assets-bddvd-jkt-bd--83b1819a409a.png) | [Original file](https://re-zero-anime.jp/memorysnow/assets/bddvd/jkt-bd.png) · [Page](https://re-zero-anime.jp/memorysnow/bddvd/) | `83b1819a409a` |
+| jkt-dvd | 758 × 440 | [Preview](../../assets/media/disc-art/hyoketsu-assets-bddvd-jkt-dvd--04a3312209a4.png) | [Original file](https://re-zero-anime.jp/hyoketsu/assets/bddvd/jkt-dvd.png) · [Page](https://re-zero-anime.jp/hyoketsu/bddvd/) | `04a3312209a4` |
+| jkt-dvd | 720 × 380 | [Preview](../../assets/media/disc-art/memorysnow-assets-bddvd-jkt-dvd--f0150bc0e0da.png) | [Original file](https://re-zero-anime.jp/memorysnow/assets/bddvd/jkt-dvd.png) · [Page](https://re-zero-anime.jp/memorysnow/bddvd/) | `f0150bc0e0da` |

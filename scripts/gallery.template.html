@@ -1,8 +1,8 @@
-<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Re:Zero · 本地素材浏览</title><style>
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Re:Zero · Offline gallery</title><style>
 *{box-sizing:border-box}body{font:16px/1.5 system-ui,sans-serif;color:#2b2635;background:#f7f5f9;margin:0}header,main{max-width:1250px;margin:auto;padding:18px 24px}h1{font-size:clamp(28px,5vw,46px);margin:10px 0 16px}label{display:inline-grid;gap:3px;font-size:14px;margin:0 12px 8px 0}select,input,button{padding:8px 12px;font:inherit;border:1px solid #bdb7c7;border-radius:5px;background:white}#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:14px}article{background:white;padding:10px;border:1px solid #ddd8e6;border-radius:6px;overflow:hidden}img{width:100%;height:165px;object-fit:contain;background:#f1eef3}h2{font-size:15px;overflow-wrap:anywhere;margin:6px 0}a{color:#5b3680}small{color:#5b5564}nav{display:flex;gap:12px;align-items:center;margin:14px 0}button:disabled{opacity:.45}</style>
-<header><h1>Re:Zero 素材浏览</h1><label>分类<select id="category"><option value="">全部</option>@@OPTIONS@@</select></label><label>搜索角色、标题或文件名<input id="query" type="search" placeholder="Emilia、レム、episode-42"></label><p>预览读取本地文件。未下载的条目可点「原图」或「来源」。</p></header>
-<main><nav><button id="prev">上一页</button><span id="status" aria-live="polite"></span><button id="next">下一页</button></nav><section id="grid"></section></main>
+<header><h1>Re:Zero image archive</h1><label>Category<select id="category"><option value="">All categories</option>@@OPTIONS@@</select></label><label>Search character, title, or filename<input id="query" type="search" placeholder="Emilia, レム, episode-42"></label><p>Choose an image to open the original file in your local copy.</p></header>
+<main><nav><button id="prev">Previous</button><span id="status" aria-live="polite"></span><button id="next">Next</button></nav><section id="grid"></section></main>
 <script>
 const records=@@DATA@@;
 const qs=s=>document.querySelector(s);let page=0;
@@ -10,16 +10,17 @@ function refresh(){
  const c=qs('#category').value, q=qs('#query').value.trim().toLowerCase();
  const hits=records.filter(r=>(!c||r[0]===c)&&(!q||(r[1]+' '+r[2]).toLowerCase().includes(q)));
  const count=Math.ceil(hits.length/48);page=Math.min(page,Math.max(0,count-1));
- qs('#status').textContent=hits.length+' 份 · '+(count?page+1:0)+' / '+count;
+ qs('#status').textContent=hits.length+' images · '+(count?page+1:0)+' / '+count;
  qs('#prev').disabled=!page;qs('#next').disabled=page+1>=count;
  const grid=qs('#grid');grid.replaceChildren();
  for(const [type,title,path,url,source,dimensions] of hits.slice(page*48,(page+1)*48)){
   const card=document.createElement('article'), img=document.createElement('img');
   img.loading='lazy';img.alt=title;img.src=path;
+  const preview=document.createElement('a');preview.href=path;preview.append(img);
   const heading=document.createElement('h2');heading.textContent=title;
   const info=document.createElement('small');info.textContent=dimensions+' · ';
-  for(const [label,href] of [['原图',url],['来源',source]]){const a=document.createElement('a');a.textContent=label;a.href=href;info.append(a,' ')}
-  card.append(img,heading,info);grid.append(card)
+  for(const [label,href] of [['Original URL',url],['Source page',source]]){const a=document.createElement('a');a.textContent=label;a.href=href;info.append(a,' ')}
+  card.append(preview,heading,info);grid.append(card)
  }
 }
 for(const id of ['#category','#query'])qs(id).oninput=()=>{page=0;refresh()};
