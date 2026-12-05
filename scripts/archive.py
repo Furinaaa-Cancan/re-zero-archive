@@ -7,6 +7,7 @@ import io
 import json
 import re
 import threading
+from itertools import chain
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -71,6 +72,7 @@ NAMES = {
     "key-visuals": "Key visuals",
     "logos": "Logos",
     "episode-stills": "Episode stills",
+    "game-stills": "Video game screenshots",
     "video-thumbnails": "Official video thumbnails",
     "book-covers": "Novel and manga covers",
     "music-art": "Music artwork",
@@ -422,14 +424,18 @@ def discover():
         print("discovery", len(seen), "pages,", len(assets), "asset URLs", flush=True)
     from card_sources import discover_cards
 
-    for page, items, error in discover_cards(http().get, permitted):
+    from game_sources import discover_games
+
+    for page, items, error in chain(
+        discover_cards(http().get, permitted), discover_games(http().get, permitted)
+    ):
         if error:
             errors.append({"page": page, "error": error})
             continue
         report.append({"page": page, "image_urls": len(items)})
         for row in items:
             assets[row["url"]] = row
-            origins[row["url"]].add(page)
+            origins[row["url"]].update((page, row["source_page"]))
     for u, row in assets.items():
         row["pages"] = sorted(origins[u])
     write_json(
@@ -461,6 +467,10 @@ def download(row):
     ):
         key = slug(row["title"].split(" / ")[0]) + "-" + key
     folder = Path("assets/media") / row["category"]
+    if row["category"] == "cards" and urlsplit(url).hostname == "ws-tcg.com":
+        key = slug(Path(urlsplit(url).path).stem)
+        folder /= "weiss-schwarz"
+        folder /= slug(Path(urlsplit(url).path).parent.name)
     if row["category"] == "publicity":
         host = urlsplit(row["source_page"]).hostname
         if host == NOVEL:

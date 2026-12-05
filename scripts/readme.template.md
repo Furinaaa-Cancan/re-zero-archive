@@ -1,28 +1,32 @@
 # Re:Zero Fan Archive
 
-A visual reference library for *Re:ZERO − Starting Life in Another World* (Re:ゼロから始める異世界生活). Browse character illustrations, anime stills, key visuals, book covers, game cards, and merchandise images by category.
+**English** · [日本語](README.ja.md)
 
-[Browse all image folders](assets/media/) · [File manifest](catalog/assets.csv) · [Source records](catalog/provenance.csv)
+A visual reference library for fans of *Re:ZERO − Starting Life in Another World*. Browse character illustrations, key visuals, anime stills, video game screenshots, trading cards, book covers, and merchandise. Each image has a source link and a checksum.
 
-The December 4, 2026 snapshot contains **@@IMAGES@@ unique images (@@MIB@@ MiB)** from @@PAGES@@ source pages and @@URLS@@ verified image URLs. Each file retains the bytes and format served by its source.
+[Open the image folders](assets/media/) · [File manifest](catalog/assets.csv) · [Source records](catalog/provenance.csv)
+
+The December 4, 2026 snapshot contains **@@IMAGES@@ distinct images (@@MIB@@ MiB)**. The catalog records @@PAGES@@ inspected pages and @@URLS@@ verified image URLs. Files are preserved in the format and resolution published at each URL.
 
 ## Browse and download
 
-Choose a folder below and click a filename to preview the image on GitHub. Use **Download raw file** on the file page to save the original. The title indexes include dimensions, character names where known, and links to the source pages.
+Open a category, select a filename to preview it, then choose **Download raw file** to save the original. The title indexes list dimensions and source pages. The Weiß Schwarz card filenames also carry their set and card numbers.
 
 @@INDEX@@
 
-To download the full collection, choose **Code → Download ZIP** on the repository homepage, or clone the repository. Open [gallery.html](gallery.html) from the extracted folder to browse offline. The gallery searches filenames and titles, including names such as Emilia, レム, and 蕾姆.
+For the whole archive, choose **Code → Download ZIP** on GitHub, or clone the repository. Extract the files and open [gallery.html](gallery.html) in a browser to search offline by title, character, or filename. Try `Emilia`, `レム`, or a card number such as `RZ/S46-T19`.
 
 ## Sources and coverage
 
-The stills folder includes TV episode previews and story stills from *The Frozen Bond*. Game cards are memory crystals identified in SEGA's public *Lost in Memories* announcements. Acrylic stand images show the merchandise as advertised. Character palettes were sampled from illustrations for reference.
+- **Anime and novels.** Episode previews, film stills, book covers, and promotional artwork come from the [TV anime site](https://re-zero-anime.jp/tv/), the official sites for [Memory Snow](https://re-zero-anime.jp/memorysnow/) and [The Frozen Bond](https://re-zero-anime.jp/hyoketsu/), and the [novel site](https://re-zero.com/) and its [news archive](https://re-zero.com/news/).
+- **Games and cards.** Character art, screenshots, and retailer bonuses come from [Death or Kiss](https://game.mages.co.jp/re-zero/). [The Prophecy of the Throne](https://www.spike-chunsoft.co.jp/pages/re-zero/) is linked for reference because its media host disallows automated downloads. The cards folder includes SEGA's *Lost in Memories* memory crystals and the [Japanese Weiß Schwarz card catalog](https://ws-tcg.com/cardlist/search/?title_number=RZ). SEGA also published a [Ram and Rem birthday gallery](https://prtimes.jp/main/html/rd/p/000004302.000005397.html).
+- **Events and merchandise.** Sources include the [Pacific League collaboration](https://re-zero-anime.jp/pl/) and the [anime's 10th anniversary site](https://10th.re-zero-anime.jp/). Acrylic stand images show the retail products. Character palettes are sampled from the archived illustrations.
 
-The collection covers files found on the [TV anime site](https://re-zero-anime.jp/tv/), the film sites for [Memory Snow](https://re-zero-anime.jp/memorysnow/) and [The Frozen Bond](https://re-zero-anime.jp/hyoketsu/), the [novel site](https://re-zero.com/) and its [news archive](https://re-zero.com/news/), the [Pacific League collaboration](https://re-zero-anime.jp/pl/), the [10th anniversary site's public pages](https://10th.re-zero-anime.jp/), and the linked SEGA announcements, including its [Ram and Rem birthday gallery](https://prtimes.jp/main/html/rd/p/000004302.000005397.html). It does not cover every frame of the anime, unpublished artwork, print production files, or every game card. The anniversary site’s members-only features are outside this snapshot. See the [page inventory](catalog/sources.json), [unavailable image URLs](catalog/download-errors.json), and [category counts](catalog/summary.json).
+Coverage follows the publicly accessible sources listed in the [page inventory](catalog/sources.json). Members-only features, unpublished production art, complete episode footage, and complete digital game collections are outside this snapshot. See the [unavailable image URLs](catalog/download-errors.json) and [category totals](catalog/summary.json).
 
-## Verify or restore files
+## Verify or restore images
 
-Browsing and downloading from GitHub requires no setup. To verify the files or restore missing images from their original sources, install Python 3.10 or later and run these commands from the repository root.
+Browsing requires no installation. To verify a local copy, install Python 3.10 or later and run these commands from the repository root.
 
 ```sh
 python3 -m venv .venv
@@ -31,9 +35,11 @@ python -m pip install -r requirements.txt
 python scripts/archive.py verify --category character-art
 ```
 
-Omit `--category character-art` to verify the entire collection. Use `python scripts/archive.py fetch --category character-art` to restore files for one category. The manifest records dimensions, byte counts, paths, source URLs, MD5, and SHA-256. Identical files share one entry. Distinct crops, sizes, and encodings retain separate entries.
+Omit `--category character-art` to check every image. To restore missing files in that category from their sources, run `python scripts/archive.py fetch --category character-art`.
 
-## Update the archive
+The file manifest records dimensions, byte counts, paths, source URLs, MD5, and SHA-256. Identical files share one entry. Distinct crops, resolutions, and encodings have separate entries.
+
+## Rebuild the archive
 
 ```sh
 python scripts/archive.py discover
@@ -42,8 +48,8 @@ python scripts/archive.py verify
 python scripts/build_catalog.py
 ```
 
-The collector follows public links in the configured sections and validates file formats. Filenames preserve a source identifier, a character name when available, and the first 12 characters of the MD5 digest. Verification uses full digests.
+The collector reads the configured public sources, checks image formats, and writes the catalog. Filenames include a source identifier and a 12-character MD5 prefix. Verification uses full hashes. The last command regenerates both READMEs, the category indexes, and the offline gallery.
 
 ## Credits and use
 
-This unofficial archive is intended for noncommercial fan reference. Characters, logos, illustrations, stills, and merchandise images belong to their respective rights holders. Preserve the source credits and check the rights holder's terms before reusing a file. The bundled font is distributed under the SIL Open Font License. For a credit correction or removal, open a repository issue with the file link or MD5.
+This unofficial archive is intended for noncommercial fan reference. The characters, logos, illustrations, stills, and product images belong to their respective rights holders. Keep the source credits and check the applicable terms before reusing a file. The bundled font is distributed under the SIL Open Font License. To request a correction or removal, open an issue with the file link or MD5.

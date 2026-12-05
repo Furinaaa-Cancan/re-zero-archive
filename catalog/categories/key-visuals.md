@@ -1,12 +1,14 @@
 # Key visuals
 
-41 images · Page 1 of 1 · [Image folder](../../assets/media/key-visuals/) · [All categories](../../README.md)
+43 images · Page 1 of 1 · [Image folder](../../assets/media/key-visuals/) · [All categories](../../README.md)
 
 1
 
 | Title | Dimensions | Image | Source | MD5 prefix |
 | --- | ---: | --- | --- | --- |
 | 10th anniversary · main visual | 2400 × 1696 | [Preview](../../assets/media/key-visuals/images-100-373-f99dc6237875292af9bf7bfa3826e--8ffd85e09a98.jpg) | [Original file](https://10th.re-zero-anime.jp/images/100/373/f99dc6237875292af9bf7bfa3826e.jpg) · [Page](https://10th.re-zero-anime.jp/) | `8ffd85e09a98` |
+| Death or Kiss · main visual | 1920 × 900 | [Preview](../../assets/media/key-visuals/re-zero-top-img-top-image2--13b53400c995.jpg) | [Original file](https://game.mages.co.jp/re-zero/top/img/top_image2.jpg) · [Page](https://game.mages.co.jp/re-zero/) | `13b53400c995` |
+| Death or Kiss · main visual | 1920 × 900 | [Preview](../../assets/media/key-visuals/re-zero-top-img-top-image2s--b360ed0bcc73.jpg) | [Original file](https://game.mages.co.jp/re-zero/top/img/top_image2s.jpg) · [Page](https://game.mages.co.jp/re-zero/) | `b360ed0bcc73` |
 | Memory Snow · main-1 | 1800 × 1107 | [Preview](../../assets/media/key-visuals/memorysnow-images-main-1--32792072ba4e.jpg) | [Original file](https://re-zero-anime.jp/memorysnow/images/main_1.jpg) · [Page](https://re-zero-anime.jp/memorysnow/) | `32792072ba4e` |
 | Memory Snow · main-2 | 1800 × 1107 | [Preview](../../assets/media/key-visuals/memorysnow-images-main-2--4a5bba109258.png) | [Original file](https://re-zero-anime.jp/memorysnow/images/main_2.png) · [Page](https://re-zero-anime.jp/memorysnow/) | `4a5bba109258` |
 | Memory Snow · main-3 | 1800 × 1107 | [Preview](../../assets/media/key-visuals/memorysnow-images-main-3--ad7a0d59034e.png) | [Original file](https://re-zero-anime.jp/memorysnow/images/main_3.png) · [Page](https://re-zero-anime.jp/memorysnow/) | `ad7a0d59034e` |

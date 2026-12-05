@@ -16,6 +16,7 @@ ORDER = (
     "key-visuals",
     "logos",
     "episode-stills",
+    "game-stills",
     "cards",
     "video-thumbnails",
     "acrylic-stands",
@@ -27,6 +28,26 @@ ORDER = (
     "character-icons",
     "publicity",
 )
+
+
+JAPANESE_NAMES = {
+    "character-art": "キャラクター立ち絵・イラスト",
+    "character-portraits": "キャラクターの肖像",
+    "character-icons": "キャラクターアイコン",
+    "key-visuals": "キービジュアル",
+    "logos": "作品ロゴ",
+    "episode-stills": "アニメの場面写真",
+    "game-stills": "ゲームのスクリーンショット",
+    "video-thumbnails": "公式動画のサムネイル",
+    "book-covers": "小説・コミックスの書影",
+    "music-art": "音楽ジャケット・関連画像",
+    "disc-art": "Blu-ray・DVD・特典イラスト",
+    "acrylic-stands": "アクリルスタンド",
+    "merchandise": "グッズ・チケット・入場者特典",
+    "special-art": "描き下ろし・イベントイラスト",
+    "publicity": "告知・広報画像",
+    "cards": "ゲーム・トレーディングカード",
+}
 
 
 def clean(s):
@@ -41,11 +62,13 @@ def write_folder_guide(category, rows):
     directory = ROOT / "assets/media" / category
     directory.mkdir(parents=True, exist_ok=True)
     lines = [
-        f"# {NAMES[category]}",
+        f"# {NAMES[category]} · {JAPANESE_NAMES[category]}",
         "",
         f"{len(rows):,} original images. Open a filename above to preview it, then choose **Download raw file** to save it.",
         "",
-        f"[Titles, dimensions, and sources](../../../catalog/categories/{category}.md) · [All categories](../../../README.md)",
+        f"{len(rows):,} 点を収録しています。ファイル名を選んで画像を確認し、**Download raw file** から保存できます。",
+        "",
+        f"[Title index / タイトル一覧](../../../catalog/categories/{category}.md) · [English guide](../../../README.md) · [日本語ガイド](../../../README.ja.md)",
         "",
     ]
     samples = min(3, len(rows))
@@ -107,16 +130,18 @@ def palettes(rows):
     d.mkdir(parents=True, exist_ok=True)
     write_json(d / "characters.json", results)
     guide = [
-        "# 角色立绘取色",
+        "# Character palettes · キャラクター配色見本",
         "",
-        "以下色值来自角色立绘中接近不透明的像素，按出现频率排列。光影、服装面积和缩略尺寸都会影响结果。这是一组同人制作参考色。",
+        "Colors are sampled from nearly opaque pixels and ranked by frequency. The lighting, costume, and sampling size affect the resulting palette.",
         "",
-        "| 角色 | 常见色（HEX） | 取样图 |",
+        "立ち絵の不透明に近い部分から抽出した色を、出現頻度順に並べています。配色は光の当たり方、衣装の面積、サンプリング時の画像サイズによって変わります。",
+        "",
+        "| Character / キャラクター | HEX | Source / 出典 |",
         "| --- | --- | --- |",
     ]
     for r in results:
         guide.append(
-            f"| {clean(r['name'])} | {' '.join(r['colors'])} | [原图]({md_url(r['source_url'])}) |"
+            f"| {clean(r['name'])} | {' '.join(r['colors'])} | [Image]({md_url(r['source_url'])}) |"
         )
     (d / "README.md").write_text("\n".join(guide) + "\n")
     return results
@@ -124,20 +149,6 @@ def palettes(rows):
 
 def build():
     rows = read_rows()
-    search_aliases = {
-        "エミリア": "爱蜜莉雅 / 艾米莉娅",
-        "ラム": "拉姆",
-        "レム": "蕾姆",
-        "ベアトリス": "碧翠丝",
-        "ナツキ・スバル": "菜月昴",
-        "パック": "帕克",
-        "エキドナ": "艾姬多娜",
-        "フェルト": "菲鲁特",
-    }
-    for row in rows:
-        jp = row["title"].split(" / ")[-1]
-        if row["category"].startswith("character-") and jp in search_aliases:
-            row["title"] += " / " + search_aliases[jp]
     by = defaultdict(list)
     for r in rows:
         by[r["category"]].append(r)
@@ -148,14 +159,10 @@ def build():
         origins = list(csv.DictReader(f))
     categories = CAT / "categories"
     categories.mkdir(exist_ok=True)
-    index = ["| Folder | Files | Title index |", "| --- | ---: | --- |"]
     for k in ORDER:
         data = by[k]
         if not data:
             continue
-        index.append(
-            f"| [{NAMES[k]}](assets/media/{k}/) | {len(data):,} | [View titles](catalog/categories/{k}.md) |"
-        )
         write_folder_guide(k, data)
         for offset in range(0, len(data), 100):
             start = offset // 100 + 1
@@ -183,12 +190,6 @@ def build():
                     f"| {clean(row['title'])} | {row['width']} × {row['height']} | [Preview](../../{md_url(row['path'])}) | [Original file]({md_url(row['url'])}) · [Page]({md_url(row['source_page'])}) | `{row['md5'][:12]}` |"
                 )
             (categories / filename(start)).write_text("\n".join(lines) + "\n")
-    index.append(
-        f"| [Character palettes](assets/palettes/) | {len(pal)} palettes | [Swatches](assets/palettes/README.md) |"
-    )
-    index.append(
-        "| [Noto Serif JP](assets/fonts/noto-serif-jp/) | 1 font family | [Font and license](assets/fonts/noto-serif-jp/README.md) |"
-    )
     totals = sum(int(r["bytes"]) for r in rows)
     summary = {
         "unique_images": len(rows),
@@ -201,14 +202,44 @@ def build():
         "categories": dict(sorted(Counter(r["category"] for r in rows).items())),
     }
     write_json(CAT / "summary.json", summary)
-    template = (ROOT / "scripts/readme.template.md").read_text()
-    (ROOT / "README.md").write_text(
-        template.replace("@@INDEX@@", "\n".join(index))
-        .replace("@@IMAGES@@", f"{len(rows):,}")
-        .replace("@@MIB@@", f"{totals / 2**20:,.1f}")
-        .replace("@@PAGES@@", str(len(pages["pages"])))
-        .replace("@@URLS@@", f"{summary['distinct_asset_urls']:,}")
-    )
+    for lang in ("en", "ja"):
+        japanese = lang == "ja"
+        suffix = ".ja" if japanese else ""
+        names = JAPANESE_NAMES if japanese else NAMES
+        header = (
+            "| フォルダー | 画像数 | タイトル一覧 |"
+            if japanese
+            else "| Folder | Files | Title index |"
+        )
+        label = "一覧を見る" if japanese else "View titles"
+        index = [header, "| --- | ---: | --- |"]
+        for key in ORDER:
+            if by[key]:
+                index.append(
+                    f"| [{names[key]}](assets/media/{key}/) | {len(by[key]):,} | [{label}](catalog/categories/{key}.md) |"
+                )
+        if japanese:
+            index.extend(
+                [
+                    f"| [キャラクター配色見本](assets/palettes/) | {len(pal)} 組 | [色見本](assets/palettes/README.md) |",
+                    "| [Noto Serif JP](assets/fonts/noto-serif-jp/) | 1 書体 | [フォントとライセンス](assets/fonts/noto-serif-jp/README.md) |",
+                ]
+            )
+        else:
+            index.extend(
+                [
+                    f"| [Character palettes](assets/palettes/) | {len(pal)} palettes | [Swatches](assets/palettes/README.md) |",
+                    "| [Noto Serif JP](assets/fonts/noto-serif-jp/) | 1 font family | [Font and license](assets/fonts/noto-serif-jp/README.md) |",
+                ]
+            )
+        template = (ROOT / f"scripts/readme{suffix}.template.md").read_text()
+        (ROOT / f"README{suffix}.md").write_text(
+            template.replace("@@INDEX@@", "\n".join(index))
+            .replace("@@IMAGES@@", f"{len(rows):,}")
+            .replace("@@MIB@@", f"{totals / 2**20:,.1f}")
+            .replace("@@PAGES@@", str(len(pages["pages"])))
+            .replace("@@URLS@@", f"{summary['distinct_asset_urls']:,}")
+        )
     template = (ROOT / "scripts/gallery.template.html").read_text()
     data = [
         (

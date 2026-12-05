@@ -177,6 +177,22 @@
       "image_urls": 0
     },
     {
+      "page": "https://game.mages.co.jp/re-zero/",
+      "image_urls": 2
+    },
+    {
+      "page": "https://game.mages.co.jp/re-zero/character/",
+      "image_urls": 10
+    },
+    {
+      "page": "https://game.mages.co.jp/re-zero/product/",
+      "image_urls": 23
+    },
+    {
+      "page": "https://game.mages.co.jp/re-zero/system/",
+      "image_urls": 8
+    },
+    {
       "page": "https://prtimes.jp/main/html/rd/p/000003385.000005397.html",
       "image_urls": 0
     },
@@ -1403,6 +1419,50 @@
     {
       "page": "https://re-zero.com/story/",
       "image_urls": 3
+    },
+    {
+      "page": "https://ws-tcg.com/cardlist/search/?title_number=RZ&show_page_count=120&page_num=1",
+      "image_urls": 120
+    },
+    {
+      "page": "https://ws-tcg.com/cardlist/search/?title_number=RZ&show_page_count=120&page_num=2",
+      "image_urls": 119
+    },
+    {
+      "page": "https://ws-tcg.com/cardlist/search/?title_number=RZ&show_page_count=120&page_num=3",
+      "image_urls": 120
+    },
+    {
+      "page": "https://ws-tcg.com/cardlist/search/?title_number=RZ&show_page_count=120&page_num=4",
+      "image_urls": 120
+    },
+    {
+      "page": "https://ws-tcg.com/cardlist/search/?title_number=RZ&show_page_count=120&page_num=5",
+      "image_urls": 120
+    },
+    {
+      "page": "https://ws-tcg.com/cardlist/search/?title_number=RZ&show_page_count=120&page_num=6",
+      "image_urls": 120
+    },
+    {
+      "page": "https://ws-tcg.com/cardlist/search/?title_number=RZ&show_page_count=120&page_num=7",
+      "image_urls": 120
+    },
+    {
+      "page": "https://ws-tcg.com/cardlist/search/?title_number=RZ&show_page_count=120&page_num=8",
+      "image_urls": 120
+    },
+    {
+      "page": "https://ws-tcg.com/cardlist/search/?title_number=RZ&show_page_count=120&page_num=9",
+      "image_urls": 66
+    },
+    {
+      "page": "https://www.spike-chunsoft.co.jp/pages/re-zero/",
+      "image_urls": 27
+    },
+    {
+      "page": "https://www.spike-chunsoft.co.jp/pages/re-zero/benefits/",
+      "image_urls": 13
     }
   ],
   "page_errors": [

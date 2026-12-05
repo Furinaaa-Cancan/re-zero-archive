@@ -1,0 +1,55 @@
+# 『Re:ゼロから始める異世界生活』ファンアーカイブ
+
+[English](README.md) · **日本語**
+
+『Re:ゼロから始める異世界生活』の画像を出典付きでまとめた非公式の資料集です。キャラクターの立ち絵、キービジュアル、アニメの場面写真、ゲーム画面、カード、書影、グッズの画像を種類別に探せます。
+
+[画像フォルダーを開く](assets/media/) · [全ファイル一覧](catalog/assets.csv) · [出典一覧](catalog/provenance.csv)
+
+2026年12月4日時点で、@@PAGES@@ 件の公開ページを調査し、@@URLS@@ 件の画像 URL を確認しました。重複を除いた **@@IMAGES@@ 点（@@MIB@@ MiB）** を収録しています。各ファイルは配信元の形式・解像度のまま保存しています。
+
+## 画像を探す・ダウンロードする
+
+下の表からフォルダーを開き、ファイル名を選ぶと GitHub 上で画像を確認できます。元の画像を保存するには、ファイル画面の **Download raw file** を選んでください。タイトル一覧には画像の寸法と出典へのリンクがあります。ヴァイスシュヴァルツのカードはファイル名からも収録セットとカード番号を確認できます。
+
+@@INDEX@@
+
+まとめて保存する場合は、GitHub の **Code → Download ZIP** を選ぶか、このリポジトリをクローンしてください。展開後に [gallery.html](gallery.html) をブラウザーで開くと、オフラインでタイトル、キャラクター名、ファイル名を検索できます。`Emilia`、`レム`、`RZ/S46-T19` などで検索できます。
+
+## 主な出典と収録範囲
+
+- **アニメ・原作小説**　各話の先行カット、劇場作品の場面写真、書影、告知イラストを、[TVアニメ公式サイト](https://re-zero-anime.jp/tv/)、[『Memory Snow』](https://re-zero-anime.jp/memorysnow/)、[『氷結の絆』](https://re-zero-anime.jp/hyoketsu/)、[原作公式サイト](https://re-zero.com/)と[原作ニュース](https://re-zero.com/news/)から収録しています。
+- **ゲーム・カード**　[『DEATH OR KISS』](https://game.mages.co.jp/re-zero/)の立ち絵、ゲーム画面、店舗特典を収録しています。[『偽りの王選候補』公式サイト](https://www.spike-chunsoft.co.jp/pages/re-zero/)は参照先です。画像の配信元では自動取得が制限されています。カードには『Lost in Memories』の記憶結晶と[ヴァイスシュヴァルツ日本語版のカード](https://ws-tcg.com/cardlist/search/?title_number=RZ)があります。セガの[ラム・レム誕生日特集](https://prtimes.jp/main/html/rd/p/000004302.000005397.html)も出典のひとつです。
+- **イベント・グッズ**　[パ・リーグ6球団とのコラボ](https://re-zero-anime.jp/pl/)や[アニメ10周年記念サイト](https://10th.re-zero-anime.jp/)の公開画像を収録しています。アクリルスタンドの画像は商品見本です。配色見本は収録した立ち絵から抽出しています。
+
+調査した公開ページは[ページ一覧](catalog/sources.json)で確認できます。会員限定コンテンツ、未公開の制作素材、アニメ本編の全カット、各ゲームの全画像は収録範囲外です。[取得できなかった画像 URL](catalog/download-errors.json)と[分類別の件数](catalog/summary.json)も公開しています。
+
+## ファイルを検証・復元する
+
+閲覧にはソフトウェアのインストールは不要です。手元のファイルを検証する場合は Python 3.10 以降を用意し、リポジトリ直下で次のコマンドを実行してください。
+
+```sh
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python scripts/archive.py verify --category character-art
+```
+
+`--category character-art` を省くと全画像を検証します。指定した分類の不足ファイルを配信元から復元するには、`python scripts/archive.py fetch --category character-art` を実行してください。
+
+全ファイル一覧には寸法、バイト数、保存先、配信元 URL、MD5、SHA-256 を記録しています。内容が同一のファイルは1件にまとめ、トリミング、解像度、エンコードが異なる画像は個別に収録しています。
+
+## アーカイブを再構築する
+
+```sh
+python scripts/archive.py discover
+python scripts/archive.py collect
+python scripts/archive.py verify
+python scripts/build_catalog.py
+```
+
+収集スクリプトは指定した公開ページを巡回し、画像形式を確認して一覧を作成します。ファイル名には配信元に由来する識別子と MD5 の先頭12文字を使い、検証にはハッシュ値全体を使います。最後のコマンドで英語版・日本語版 README、分類別の一覧、オフラインギャラリーを再生成します。
+
+## クレジット・利用について
+
+本アーカイブは非営利のファン活動における資料閲覧を目的としています。キャラクター、ロゴ、イラスト、場面写真、商品画像の権利は各権利者に帰属します。再利用の際は出典を明記し、権利者の利用条件をご確認ください。同梱フォントには SIL Open Font License が適用されます。表記の訂正や削除のご依頼は、ファイルへのリンクまたは MD5 を添えて Issue からお知らせください。

@@ -1,9 +1,18 @@
-# Game cards
+# Game cards · ゲーム・トレーディングカード
 
-26 original images. Open a filename above to preview it, then choose **Download raw file** to save it.
+1,051 original images. Open a filename above to preview it, then choose **Download raw file** to save it.
 
-[Titles, dimensions, and sources](../../../catalog/categories/cards.md) · [All categories](../../../README.md)
+1,051 点を収録しています。ファイル名を選んで画像を確認し、**Download raw file** から保存できます。
 
-<a href="./release-image-5397-4946-5397-4946-fbe239d25ffe6cc769d82d25f999ef71-930x265--64efa4b57b63.jpg"><img src="./release-image-5397-4946-5397-4946-fbe239d25ffe6cc769d82d25f999ef71-930x265--64efa4b57b63.jpg" alt="カスタム記憶結晶「しゃかりき頑張って作るからね！」" width="160"></a>
-<a href="./release-image-5397-4924-5397-4924-8614a1201d5d988ab8864ee585bd5cfe-930x265--5012c8b5562a.jpg"><img src="./release-image-5397-4924-5397-4924-8614a1201d5d988ab8864ee585bd5cfe-930x265--5012c8b5562a.jpg" alt="記憶結晶「わかった。助けるよ★3」" width="160"></a>
-<a href="./release-image-5397-4924-5397-4924-de9b5338f5e008356531058a20137251-533x300--9641e1633a7d.jpg"><img src="./release-image-5397-4924-5397-4924-de9b5338f5e008356531058a20137251-533x300--9641e1633a7d.jpg" alt="記憶結晶「ルグニカの氷の女王★3」" width="160"></a>
+[Title index / タイトル一覧](../../../catalog/categories/cards.md) · [English guide](../../../README.md) · [日本語ガイド](../../../README.ja.md)
+
+- [Rz s116](./weiss-schwarz/rz-s116/) (228 images)
+- [Rz s132](./weiss-schwarz/rz-s132/) (258 images)
+- [Rz s46](./weiss-schwarz/rz-s46/) (199 images)
+- [Rz s55](./weiss-schwarz/rz-s55/) (142 images)
+- [Rz s68](./weiss-schwarz/rz-s68/) (136 images)
+- [Rz se35](./weiss-schwarz/rz-se35/) (62 images)
+
+<a href="./weiss-schwarz/rz-s68/rz-s68-104--520a74db620b.png"><img src="./weiss-schwarz/rz-s68/rz-s68-104--520a74db620b.png" alt="ドット エミリア&amp;パック [Memory Snow] · RZ/S68-104" width="160"></a>
+<a href="./weiss-schwarz/rz-s55/rz-s55-025--deb9016c0f49.png"><img src="./weiss-schwarz/rz-s55/rz-s55-025--deb9016c0f49.png" alt="剣撃 · RZ/S55-025" width="160"></a>
+<a href="./weiss-schwarz/rz-s55/rz-s55-095--e2ab725fede2.png"><img src="./weiss-schwarz/rz-s55/rz-s55-095--e2ab725fede2.png" alt="贖罪の記憶 · RZ/S55-095" width="160"></a>
