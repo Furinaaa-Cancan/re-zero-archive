@@ -1,11 +1,12 @@
 # Game cards
 
-1,051 images · Page 6 of 11 · [Image folder](../../assets/media/cards/) · [All categories](../../README.md)
+1,052 images · Page 6 of 11 · [Image folder](../../assets/media/cards/) · [All categories](../../README.md)
 
 [1](cards.md) · [2](cards-2.md) · [3](cards-3.md) · [4](cards-4.md) · [5](cards-5.md) · 6 · [7](cards-7.md) · [8](cards-8.md) · [9](cards-9.md) · [10](cards-10.md) · [11](cards-11.md)
 
 | Title | Dimensions | Image | Source | MD5 prefix |
 | --- | ---: | --- | --- | --- |
+| 大罪司教「暴食」担当 ルイ · RZ/S132-049 | 460 × 643 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s132/rz-s132-049--483ecd146fe2.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s132/rz_s132_049.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS132-049) | `483ecd146fe2` |
 | 大罪司教「暴食」担当 ルイ · RZ/S132-049S | 460 × 643 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s132/rz-s132-049s--6a1cd8b7a42b.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s132/rz_s132_049s.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS132-049S) | `6a1cd8b7a42b` |
 | 大罪司教「暴食」担当 ロイ · RZ/S132-052 | 460 × 643 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s132/rz-s132-052--5e80a870da3f.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s132/rz_s132_052.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS132-052) | `5e80a870da3f` |
 | 大罪司教「暴食」担当 ロイ · RZ/S132-052S | 460 × 643 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s132/rz-s132-052s--c4cd87058045.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s132/rz_s132_052s.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS132-052S) | `c4cd87058045` |
@@ -105,4 +106,3 @@
 | 思い出せない恐怖 エミリア · RZ/S116-040 | 400 × 559 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s116/rz-s116-040--0155c331535b.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s116/rz_s116_040.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS116-040) | `0155c331535b` |
 | 思い出せない恐怖 エミリア · RZ/S116-040S | 400 × 559 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s116/rz-s116-040s--e1fd2967c8c7.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s116/rz_s116_040s.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS116-040S) | `e1fd2967c8c7` |
 | 思い出に残る1日 ラム · RZ/S68-035 | 400 × 559 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s68/rz-s68-035--ed87adde584f.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s68/rz_s68_035.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS68-035) | `ed87adde584f` |
-| 急いで登校 レム · RZ/S55-064 | 400 × 559 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s55/rz-s55-064--47abfb8f60a5.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s55/rz_s55_064.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS55-064) | `47abfb8f60a5` |

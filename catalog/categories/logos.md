@@ -1,11 +1,12 @@
 # Logos
 
-14 images · Page 1 of 1 · [Image folder](../../assets/media/logos/) · [All categories](../../README.md)
+15 images · Page 1 of 1 · [Image folder](../../assets/media/logos/) · [All categories](../../README.md)
 
 1
 
 | Title | Dimensions | Image | Source | MD5 prefix |
 | --- | ---: | --- | --- | --- |
+| Re:Zero 10th Anniversary Exhibition | 1200 × 640 | [Preview](../../assets/media/logos/10th-anniversary-exhibition/kv-logo--8b12782ba49a.png) | [Original file](https://10th-exhibition.re-zero-anime.jp/files/100/ex/assets/img/top/kv_logo.png) · [Page](https://10th-exhibition.re-zero-anime.jp/) | `8b12782ba49a` |
 | Re:ゼロから始める異世界生 | 438 × 200 | [Preview](../../assets/media/logos/tv-images-common-logo--bc8b68f4ea0b.webp) | [Original file](https://re-zero-anime.jp/tv/images/common/logo.webp) · [Page](https://re-zero-anime.jp/tv/) | `bc8b68f4ea0b` |
 | Re:ゼロから始める異世界生活 | 330 × 62 | [Preview](../../assets/media/logos/common-img-header-logo01--c69f56c6a2b1.png) | [Original file](https://re-zero.com/common/img/header_logo01.png) · [Page](https://re-zero.com/) | `c69f56c6a2b1` |
 | Re:ゼロから始める異世界生活 Memory Snow | 280 × 150 | [Preview](../../assets/media/logos/memorysnow-images-top-header-logo--161a4dbab7c8.png) | [Original file](https://re-zero-anime.jp/memorysnow/images/top-header-logo.png) · [Page](https://re-zero-anime.jp/memorysnow/) | `161a4dbab7c8` |

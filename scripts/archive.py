@@ -423,11 +423,13 @@ def discover():
                         assets[u] = row
         print("discovery", len(seen), "pages,", len(assets), "asset URLs", flush=True)
     from card_sources import discover_cards
-
+    from event_sources import discover_events
     from game_sources import discover_games
 
     for page, items, error in chain(
-        discover_cards(http().get, permitted), discover_games(http().get, permitted)
+        discover_cards(http().get, permitted),
+        discover_games(http().get, permitted),
+        discover_events(http().get, permitted),
     ):
         if error:
             errors.append({"page": page, "error": error})
@@ -467,6 +469,19 @@ def download(row):
     ):
         key = slug(row["title"].split(" / ")[0]) + "-" + key
     folder = Path("assets/media") / row["category"]
+    event_folder = {
+        "10th-exhibition.re-zero-anime.jp": "10th-anniversary-exhibition",
+        "7taizai.netmarble.jp": "grand-cross",
+        "www.monster-strike.com": "monster-strike",
+        "colopl.co.jp": "shironeko-project",
+        "sb.gungho.jp": "summons-board",
+        "puyopuyoquest.sega-net.com": "puyo-puyo-quest",
+    }.get(urlsplit(row["source_page"]).hostname)
+    if event_folder:
+        folder /= event_folder
+        key = slug(Path(unquote(urlsplit(url).path)).stem) or key
+        if event_folder == "puyo-puyo-quest":
+            key = slug(row["title"].split(" / ")[0])
     if row["category"] == "cards" and urlsplit(url).hostname == "ws-tcg.com":
         key = slug(Path(urlsplit(url).path).stem)
         folder /= "weiss-schwarz"

@@ -1,6 +1,6 @@
 # Character icons
 
-48 images · Page 1 of 1 · [Image folder](../../assets/media/character-icons/) · [All categories](../../README.md)
+56 images · Page 1 of 1 · [Image folder](../../assets/media/character-icons/) · [All categories](../../README.md)
 
 1
 
@@ -54,3 +54,11 @@
 | 7b | 300 × 300 | [Preview](../../assets/media/character-icons/tv-assets-character-n-7b--b8d88064fc9d.webp) | [Original file](https://re-zero-anime.jp/tv/assets/character/n/7b.webp) · [Page](https://re-zero-anime.jp/tv/character/) | `b8d88064fc9d` |
 | 8b | 300 × 300 | [Preview](../../assets/media/character-icons/tv-assets-character-n-8b--fe75734b8aa9.webp) | [Original file](https://re-zero-anime.jp/tv/assets/character/n/8b.webp) · [Page](https://re-zero-anime.jp/tv/character/) | `fe75734b8aa9` |
 | 9b | 300 × 300 | [Preview](../../assets/media/character-icons/tv-assets-character-n-9b--b4e8aba5db42.webp) | [Original file](https://re-zero-anime.jp/tv/assets/character/n/9b.webp) · [Page](https://re-zero-anime.jp/tv/character/) | `b4e8aba5db42` |
+| Grand Cross · 【リゼロ】双子メイドの妹 レム · pc | 88 × 88 | [Preview](../../assets/media/character-icons/grand-cross/characters-bt02-on-pc--e00b3baadde0.jpg) | [Original file](https://7taizai.netmarble.jp/event/rezero/images/characters_bt02_on_pc.jpg) · [Page](https://7taizai.netmarble.jp/event/rezero/) | `e00b3baadde0` |
+| Grand Cross · 【リゼロ】双子メイドの妹 レム · sp | 160 × 160 | [Preview](../../assets/media/character-icons/grand-cross/characters-bt02-on-sp--fab5d747930f.jpg) | [Original file](https://7taizai.netmarble.jp/event/rezero/images/characters_bt02_on_sp.jpg) · [Page](https://7taizai.netmarble.jp/event/rezero/) | `fab5d747930f` |
+| Grand Cross · 【リゼロ】双子メイドの姉 ラム · pc | 88 × 88 | [Preview](../../assets/media/character-icons/grand-cross/characters-bt03-on-pc--be25bf5916d9.jpg) | [Original file](https://7taizai.netmarble.jp/event/rezero/images/characters_bt03_on_pc.jpg) · [Page](https://7taizai.netmarble.jp/event/rezero/) | `be25bf5916d9` |
+| Grand Cross · 【リゼロ】双子メイドの姉 ラム · sp | 160 × 160 | [Preview](../../assets/media/character-icons/grand-cross/characters-bt03-on-sp--0a348177a1f1.jpg) | [Original file](https://7taizai.netmarble.jp/event/rezero/images/characters_bt03_on_sp.jpg) · [Page](https://7taizai.netmarble.jp/event/rezero/) | `0a348177a1f1` |
+| Grand Cross · 【リゼロ】王選候補者 エミリア · pc | 88 × 88 | [Preview](../../assets/media/character-icons/grand-cross/characters-bt01-on-pc--6de9cdaab718.jpg) | [Original file](https://7taizai.netmarble.jp/event/rezero/images/characters_bt01_on_pc.jpg) · [Page](https://7taizai.netmarble.jp/event/rezero/) | `6de9cdaab718` |
+| Grand Cross · 【リゼロ】王選候補者 エミリア · sp | 160 × 160 | [Preview](../../assets/media/character-icons/grand-cross/characters-bt01-on-sp--f157c0f6a55c.jpg) | [Original file](https://7taizai.netmarble.jp/event/rezero/images/characters_bt01_on_sp.jpg) · [Page](https://7taizai.netmarble.jp/event/rezero/) | `f157c0f6a55c` |
+| Grand Cross · 【リゼロ】禁書庫の司書 ベアトリス · pc | 88 × 88 | [Preview](../../assets/media/character-icons/grand-cross/characters-bt04-on-pc--d1f44631181c.jpg) | [Original file](https://7taizai.netmarble.jp/event/rezero/images/characters_bt04_on_pc.jpg) · [Page](https://7taizai.netmarble.jp/event/rezero/) | `d1f44631181c` |
+| Grand Cross · 【リゼロ】禁書庫の司書 ベアトリス · sp | 160 × 160 | [Preview](../../assets/media/character-icons/grand-cross/characters-bt04-on-sp--adc4025a4a61.jpg) | [Original file](https://7taizai.netmarble.jp/event/rezero/images/characters_bt04_on_sp.jpg) · [Page](https://7taizai.netmarble.jp/event/rezero/) | `adc4025a4a61` |

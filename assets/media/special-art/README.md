@@ -1,8 +1,8 @@
 # Special illustrations and event artwork · 描き下ろし・イベントイラスト
 
-230 original images. Open a filename above to preview it, then choose **Download raw file** to save it.
+236 original images. Open a filename above to preview it, then choose **Download raw file** to save it.
 
-230 点を収録しています。ファイル名を選んで画像を確認し、**Download raw file** から保存できます。
+236 点を収録しています。ファイル名を選んで画像を確認し、**Download raw file** から保存できます。
 
 [Title index / タイトル一覧](../../../catalog/categories/special-art.md) · [English guide](../../../README.md) · [日本語ガイド](../../../README.ja.md)
 

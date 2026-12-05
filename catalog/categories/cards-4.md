@@ -1,11 +1,12 @@
 # Game cards
 
-1,051 images · Page 4 of 11 · [Image folder](../../assets/media/cards/) · [All categories](../../README.md)
+1,052 images · Page 4 of 11 · [Image folder](../../assets/media/cards/) · [All categories](../../README.md)
 
 [1](cards.md) · [2](cards-2.md) · [3](cards-3.md) · 4 · [5](cards-5.md) · [6](cards-6.md) · [7](cards-7.md) · [8](cards-8.md) · [9](cards-9.md) · [10](cards-10.md) · [11](cards-11.md)
 
 | Title | Dimensions | Image | Source | MD5 prefix |
 | --- | ---: | --- | --- | --- |
+| プリシラの騎士 アルデバラン · RZ/S46-020 | 400 × 558 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s46/rz-s46-020--aec4dc340604.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s46/rz_s46_020.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS46-020) | `aec4dc340604` |
 | プリステラへの招待状 エミリア · RZ/S132-025 | 460 × 643 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s132/rz-s132-025--d2cc76a25966.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s132/rz_s132_025.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS132-025) | `d2cc76a25966` |
 | プリステラへの招待状 エミリア · RZ/S132-025S | 460 × 643 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s132/rz-s132-025s--78cc408d0e1a.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s132/rz_s132_025s.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS132-025S) | `78cc408d0e1a` |
 | ベテランメイド フレデリカ · RZ/S116-054 | 400 × 559 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s116/rz-s116-054--780bbb468498.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s116/rz_s116_054.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS116-054) | `780bbb468498` |
@@ -105,4 +106,3 @@
 | 優雅なティータイムを エキドナ · RZ/S116-004S | 400 × 559 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s116/rz-s116-004s--805800e9ddac.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s116/rz_s116_004s.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS116-004S) | `805800e9ddac` |
 | 優雅なティータイムを スバル · RZ/S116-017 | 400 × 559 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s116/rz-s116-017--cb634f73cc5d.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s116/rz_s116_017.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS116-017) | `cb634f73cc5d` |
 | 優雅なティータイムを スバル · RZ/S116-017S | 400 × 559 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s116/rz-s116-017s--bdc5ad8c78a9.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s116/rz_s116_017s.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS116-017S) | `bdc5ad8c78a9` |
-| 先代剣聖 テレシア · RZ/S46-002 | 400 × 558 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s46/rz-s46-002--50fa4b394bb7.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s46/rz_s46_002.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS46-002) | `50fa4b394bb7` |

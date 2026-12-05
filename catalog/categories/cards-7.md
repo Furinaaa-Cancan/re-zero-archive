@@ -1,11 +1,12 @@
 # Game cards
 
-1,051 images · Page 7 of 11 · [Image folder](../../assets/media/cards/) · [All categories](../../README.md)
+1,052 images · Page 7 of 11 · [Image folder](../../assets/media/cards/) · [All categories](../../README.md)
 
 [1](cards.md) · [2](cards-2.md) · [3](cards-3.md) · [4](cards-4.md) · [5](cards-5.md) · [6](cards-6.md) · 7 · [8](cards-8.md) · [9](cards-9.md) · [10](cards-10.md) · [11](cards-11.md)
 
 | Title | Dimensions | Image | Source | MD5 prefix |
 | --- | ---: | --- | --- | --- |
+| 急いで登校 レム · RZ/S55-064 | 400 × 559 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s55/rz-s55-064--47abfb8f60a5.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s55/rz_s55_064.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS55-064) | `47abfb8f60a5` |
 | 急いで登校 レム · RZ/S55-064S | 400 × 559 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s55/rz-s55-064s--e9c1f7b5ffee.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s55/rz_s55_064s.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS55-064S) | `e9c1f7b5ffee` |
 | 急発進 レム · RZ/S55-085 | 400 × 559 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s55/rz-s55-085--cd97f0be0416.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s55/rz_s55_085.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS55-085) | `cd97f0be0416` |
 | 怪奇！マヨ人間 · RZ/S68-093 | 400 × 559 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s68/rz-s68-093--5cc1e89d4816.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s68/rz_s68_093.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS68-093) | `5cc1e89d4816` |
@@ -105,4 +106,3 @@
 | 未来のこと レム · RZ/S55-074 | 400 × 559 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s55/rz-s55-074--63dcc3c48a25.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s55/rz_s55_074.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS55-074) | `63dcc3c48a25` |
 | 未来をうたおう、君と一緒に エミリア · RZ/S116-026 | 400 × 559 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s116/rz-s116-026--737bb8370fa8.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s116/rz_s116_026.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS116-026) | `737bb8370fa8` |
 | 未来をうたおう、君と一緒に エミリア · RZ/S116-026S | 400 × 559 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s116/rz-s116-026s--f443d70fc385.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s116/rz_s116_026s.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS116-026S) | `f443d70fc385` |
-| 未来をうたおう、君と一緒に エミリア · RZ/S116-026SP | 400 × 559 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s116/rz-s116-026sp--f8568e7bb24a.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s116/rz_s116_026sp.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS116-026SP) | `f8568e7bb24a` |

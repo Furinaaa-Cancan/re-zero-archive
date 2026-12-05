@@ -1,11 +1,12 @@
 # Game cards · ゲーム・トレーディングカード
 
-1,051 original images. Open a filename above to preview it, then choose **Download raw file** to save it.
+1,052 original images. Open a filename above to preview it, then choose **Download raw file** to save it.
 
-1,051 点を収録しています。ファイル名を選んで画像を確認し、**Download raw file** から保存できます。
+1,052 点を収録しています。ファイル名を選んで画像を確認し、**Download raw file** から保存できます。
 
 [Title index / タイトル一覧](../../../catalog/categories/cards.md) · [English guide](../../../README.md) · [日本語ガイド](../../../README.ja.md)
 
+- [Monster strike](./monster-strike/) (1 images)
 - [Rz s116](./weiss-schwarz/rz-s116/) (228 images)
 - [Rz s132](./weiss-schwarz/rz-s132/) (258 images)
 - [Rz s46](./weiss-schwarz/rz-s46/) (199 images)

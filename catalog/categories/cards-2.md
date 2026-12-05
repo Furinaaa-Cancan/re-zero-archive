@@ -1,11 +1,12 @@
 # Game cards
 
-1,051 images · Page 2 of 11 · [Image folder](../../assets/media/cards/) · [All categories](../../README.md)
+1,052 images · Page 2 of 11 · [Image folder](../../assets/media/cards/) · [All categories](../../README.md)
 
 [1](cards.md) · 2 · [3](cards-3.md) · [4](cards-4.md) · [5](cards-5.md) · [6](cards-6.md) · [7](cards-7.md) · [8](cards-8.md) · [9](cards-9.md) · [10](cards-10.md) · [11](cards-11.md)
 
 | Title | Dimensions | Image | Source | MD5 prefix |
 | --- | ---: | --- | --- | --- |
+| かけがえのない友情 オットー · RZ/S116-093S | 400 × 559 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s116/rz-s116-093s--e2966b29b52c.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s116/rz_s116_093s.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS116-093S) | `e2966b29b52c` |
 | かけがえのない友情 スバル · RZ/S116-091 | 400 × 559 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s116/rz-s116-091--fdced43fe16c.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s116/rz_s116_091.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS116-091) | `fdced43fe16c` |
 | かけがえのない友情 スバル · RZ/S116-091S | 400 × 559 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s116/rz-s116-091s--a223f97bd25d.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s116/rz_s116_091s.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS116-091S) | `a223f97bd25d` |
 | かけがえのない存在 レム · RZ/S116-076 | 400 × 559 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s116/rz-s116-076--a9e1469992c4.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s116/rz_s116_076.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS116-076) | `a9e1469992c4` |
@@ -105,4 +106,3 @@
 | オンステージ！ クルシュ · RZ/S132-001SP | 460 × 643 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s132/rz-s132-001sp--b4ca5357a8e9.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s132/rz_s132_001sp.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS132-001SP) | `b4ca5357a8e9` |
 | オンステージ！ クルシュ · RZ/S132-113S | 460 × 643 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s132/rz-s132-113s--59ccbeb02859.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s132/rz_s132_113s.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS132-113S) | `59ccbeb02859` |
 | オンステージ！ スバル · RZ/S132-006 | 460 × 643 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s132/rz-s132-006--248530c9680e.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s132/rz_s132_006.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS132-006) | `248530c9680e` |
-| オンステージ！ スバル · RZ/S132-006S | 460 × 643 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s132/rz-s132-006s--cfe350455e86.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s132/rz_s132_006s.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS132-006S) | `cfe350455e86` |

@@ -1,11 +1,12 @@
 # Publicity images · 告知・広報画像
 
-1,317 original images. Open a filename above to preview it, then choose **Download raw file** to save it.
+1,346 original images. Open a filename above to preview it, then choose **Download raw file** to save it.
 
-1,317 点を収録しています。ファイル名を選んで画像を確認し、**Download raw file** から保存できます。
+1,346 点を収録しています。ファイル名を選んで画像を確認し、**Download raw file** から保存できます。
 
 [Title index / タイトル一覧](../../../catalog/categories/publicity.md) · [English guide](../../../README.md) · [日本語ガイド](../../../README.ja.md)
 
+- [10th anniversary exhibition](./10th-anniversary-exhibition/) (29 images)
 - [Anniversary news](./anniversary-news/) (66 images)
 - [Novel news](./novel-news/) (372 images)
 

@@ -1,11 +1,12 @@
 # Game cards
 
-1,051 images · Page 3 of 11 · [Image folder](../../assets/media/cards/) · [All categories](../../README.md)
+1,052 images · Page 3 of 11 · [Image folder](../../assets/media/cards/) · [All categories](../../README.md)
 
 [1](cards.md) · [2](cards-2.md) · 3 · [4](cards-4.md) · [5](cards-5.md) · [6](cards-6.md) · [7](cards-7.md) · [8](cards-8.md) · [9](cards-9.md) · [10](cards-10.md) · [11](cards-11.md)
 
 | Title | Dimensions | Image | Source | MD5 prefix |
 | --- | ---: | --- | --- | --- |
+| オンステージ！ スバル · RZ/S132-006S | 460 × 643 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s132/rz-s132-006s--cfe350455e86.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s132/rz_s132_006s.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS132-006S) | `cfe350455e86` |
 | オンステージ！ スバル · RZ/S132-006SP | 460 × 643 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s132/rz-s132-006sp--6f1e3c3da4d9.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s132/rz_s132_006sp.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS132-006SP) | `6f1e3c3da4d9` |
 | オンステージ！ フェルト · RZ/S132-004 | 460 × 643 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s132/rz-s132-004--c3dd69d0d6fd.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s132/rz_s132_004.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS132-004) | `c3dd69d0d6fd` |
 | オンステージ！ フェルト · RZ/S132-004S | 460 × 643 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s132/rz-s132-004s--0de85e55d924.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s132/rz_s132_004s.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS132-004S) | `0de85e55d924` |
@@ -105,4 +106,3 @@
 | パックにメロメロ エミリア · RZ/S68-074 | 400 × 559 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s68/rz-s68-074--b779a1db62fe.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s68/rz_s68_074.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS68-074) | `b779a1db62fe` |
 | フェルトの騎士 ラインハルト · RZ/S46-011 | 400 × 558 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s46/rz-s46-011--035e2981c59c.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s46/rz_s46_011.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS46-011) | `035e2981c59c` |
 | フェルトを庇うエミリア · RZ/S55-075 | 400 × 559 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s55/rz-s55-075--8101bf69fc6c.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s55/rz_s55_075.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS55-075) | `8101bf69fc6c` |
-| プリシラの騎士 アルデバラン · RZ/S46-020 | 400 × 558 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s46/rz-s46-020--aec4dc340604.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s46/rz_s46_020.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS46-020) | `aec4dc340604` |

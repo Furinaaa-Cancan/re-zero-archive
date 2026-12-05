@@ -1,11 +1,12 @@
 # Game cards
 
-1,051 images · Page 9 of 11 · [Image folder](../../assets/media/cards/) · [All categories](../../README.md)
+1,052 images · Page 9 of 11 · [Image folder](../../assets/media/cards/) · [All categories](../../README.md)
 
 [1](cards.md) · [2](cards-2.md) · [3](cards-3.md) · [4](cards-4.md) · [5](cards-5.md) · [6](cards-6.md) · [7](cards-7.md) · [8](cards-8.md) · 9 · [10](cards-10.md) · [11](cards-11.md)
 
 | Title | Dimensions | Image | Source | MD5 prefix |
 | --- | ---: | --- | --- | --- |
+| 異世界常夏生活 レム · RZ/S55-060SP | 400 × 559 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s55/rz-s55-060sp--4b05a528fc6b.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s55/rz_s55_060sp.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS55-060SP) | `4b05a528fc6b` |
 | 異世界常夏生活♪ · RZ/S46-P09 | 400 × 558 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s46/rz-s46-p09--f924e06dea31.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s46/rz_s46_p09.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS46-P09) | `f924e06dea31` |
 | 異世界流？の扇動 スバル · RZ/S68-010 | 400 × 559 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s68/rz-s68-010--55433ffe938a.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s68/rz_s68_010.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS68-010) | `55433ffe938a` |
 | 異常気象？ スバル · RZ/S68-040 | 400 × 559 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s68/rz-s68-040--e2704094f215.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s68/rz_s68_040.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS68-040) | `e2704094f215` |
@@ -105,4 +106,3 @@
 | 自慢の料理 · RZ/S55-052R | 559 × 400 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s55/rz-s55-052r--f8d3e555b720.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s55/rz_s55_052r.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS55-052R) | `f8d3e555b720` |
 | 自慢話 ヨシュア · RZ/S132-035 | 460 × 643 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s132/rz-s132-035--5be79d844cff.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s132/rz_s132_035.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS132-035) | `5be79d844cff` |
 | 自慢話 ヨシュア · RZ/S132-035S | 460 × 643 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s132/rz-s132-035s--4bcddc9e6490.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s132/rz_s132_035s.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS132-035S) | `4bcddc9e6490` |
-| 自画自賛 ラム · RZ/S46-044 | 400 × 558 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s46/rz-s46-044--5c2bc74c923f.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s46/rz_s46_044.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS46-044) | `5c2bc74c923f` |

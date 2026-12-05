@@ -1,11 +1,12 @@
 # Game cards
 
-1,051 images · Page 5 of 11 · [Image folder](../../assets/media/cards/) · [All categories](../../README.md)
+1,052 images · Page 5 of 11 · [Image folder](../../assets/media/cards/) · [All categories](../../README.md)
 
 [1](cards.md) · [2](cards-2.md) · [3](cards-3.md) · [4](cards-4.md) · 5 · [6](cards-6.md) · [7](cards-7.md) · [8](cards-8.md) · [9](cards-9.md) · [10](cards-10.md) · [11](cards-11.md)
 
 | Title | Dimensions | Image | Source | MD5 prefix |
 | --- | ---: | --- | --- | --- |
+| 先代剣聖 テレシア · RZ/S46-002 | 400 × 558 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s46/rz-s46-002--50fa4b394bb7.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s46/rz_s46_002.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS46-002) | `50fa4b394bb7` |
 | 八つ腕のクルガン · RZ/S132-054 | 460 × 643 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s132/rz-s132-054--fb941b763265.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s132/rz_s132_054.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS132-054) | `fb941b763265` |
 | 八つ腕のクルガン · RZ/S132-054S | 460 × 643 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s132/rz-s132-054s--6baab1ae014a.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s132/rz_s132_054s.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS132-054S) | `6baab1ae014a` |
 | 公爵家当主 クルシュ · RZ/S46-003 | 400 × 558 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s46/rz-s46-003--e699ca2cad57.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s46/rz_s46_003.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS46-003) | `e699ca2cad57` |
@@ -105,4 +106,3 @@
 | 大罪司教「憤怒」担当 シリウス · RZ/S132-043S | 460 × 643 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s132/rz-s132-043s--9b083851a63d.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s132/rz_s132_043s.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS132-043S) | `9b083851a63d` |
 | 大罪司教「暴食」担当 ライ · RZ/S132-042 | 460 × 643 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s132/rz-s132-042--b014ca942900.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s132/rz_s132_042.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS132-042) | `b014ca942900` |
 | 大罪司教「暴食」担当 ライ · RZ/S132-042S | 460 × 643 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s132/rz-s132-042s--7fa07bc7c335.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s132/rz_s132_042s.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS132-042S) | `7fa07bc7c335` |
-| 大罪司教「暴食」担当 ルイ · RZ/S132-049 | 460 × 643 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s132/rz-s132-049--483ecd146fe2.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s132/rz_s132_049.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS132-049) | `483ecd146fe2` |

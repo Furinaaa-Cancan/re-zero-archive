@@ -1,6 +1,6 @@
 # Special illustrations and event artwork
 
-230 images · Page 3 of 3 · [Image folder](../../assets/media/special-art/) · [All categories](../../README.md)
+236 images · Page 3 of 3 · [Image folder](../../assets/media/special-art/) · [All categories](../../README.md)
 
 [1](special-art.md) · [2](special-art-2.md) · 3
 
@@ -10,6 +10,12 @@
 | 9a | 1280 × 853 | [Preview](../../assets/media/special-art/tv-assets-event-report-9a--c0c7771393a7.webp) | [Original file](https://re-zero-anime.jp/tv/assets/event/report/9a.webp) · [Page](https://re-zero-anime.jp/tv/event/tv3.html) | `c0c7771393a7` |
 | 9b | 1280 × 853 | [Preview](../../assets/media/special-art/tv-assets-event-report-9b--126ad0140cfe.webp) | [Original file](https://re-zero-anime.jp/tv/assets/event/report/9b.webp) · [Page](https://re-zero-anime.jp/tv/event/tv3.html) | `126ad0140cfe` |
 | 9c | 1280 × 853 | [Preview](../../assets/media/special-art/tv-assets-event-report-9c--ed4b4b34aa95.webp) | [Original file](https://re-zero-anime.jp/tv/assets/event/report/9c.webp) · [Page](https://re-zero-anime.jp/tv/event/tv3.html) | `ed4b4b34aa95` |
+| Lost in Memories · mobile wallpaper sample 1 (SEGA press preview) | 207 × 450 | [Preview](../../assets/media/special-art/i-5397-3269-resize-d5397-3269-879573-1--85b050893147.jpg) | [Original file](https://prtimes.jp/i/5397/3269/resize/d5397-3269-879573-1.jpg) · [Page](https://prtimes.jp/main/html/rd/p/000003269.000005397.html) | `85b050893147` |
+| Lost in Memories · mobile wallpaper sample 2 (SEGA press preview) | 207 × 450 | [Preview](../../assets/media/special-art/i-5397-3269-resize-d5397-3269-305478-2--3bc3f178933e.jpg) | [Original file](https://prtimes.jp/i/5397/3269/resize/d5397-3269-305478-2.jpg) · [Page](https://prtimes.jp/main/html/rd/p/000003269.000005397.html) | `3bc3f178933e` |
+| Lost in Memories · mobile wallpaper sample 3 (SEGA press preview) | 207 × 450 | [Preview](../../assets/media/special-art/i-5397-3269-resize-d5397-3269-253342-4--47f9ba1dd86f.jpg) | [Original file](https://prtimes.jp/i/5397/3269/resize/d5397-3269-253342-4.jpg) · [Page](https://prtimes.jp/main/html/rd/p/000003269.000005397.html) | `47f9ba1dd86f` |
+| Lost in Memories · second campaign · mobile wallpaper sample (SEGA press preview) | 207 × 450 | [Preview](../../assets/media/special-art/i-5397-3342-resize-d5397-3342-640606-2--ea5d81de9446.jpg) | [Original file](https://prtimes.jp/i/5397/3342/resize/d5397-3342-640606-2.jpg) · [Page](https://prtimes.jp/main/html/rd/p/000003342.000005397.html) | `ea5d81de9446` |
+| Lost in Memories · second campaign · social icon sample sheet (SEGA press preview) | 650 × 331 | [Preview](../../assets/media/special-art/i-5397-3342-resize-d5397-3342-635105-1--f590bd96d194.jpg) | [Original file](https://prtimes.jp/i/5397/3342/resize/d5397-3342-635105-1.jpg) · [Page](https://prtimes.jp/main/html/rd/p/000003342.000005397.html) | `f590bd96d194` |
+| Lost in Memories · social icon sample sheet (SEGA press preview) | 650 × 390 | [Preview](../../assets/media/special-art/i-5397-3269-resize-d5397-3269-143574-3--72fc10d7e20a.jpg) | [Original file](https://prtimes.jp/i/5397/3269/resize/d5397-3269-143574-3.jpg) · [Page](https://prtimes.jp/main/html/rd/p/000003269.000005397.html) | `72fc10d7e20a` |
 | Memory Snow · introduction illustration | 1800 × 761 | [Preview](../../assets/media/special-art/memorysnow-images-top-intro-fig2--7a9e57b07cd9.png) | [Original file](https://re-zero-anime.jp/memorysnow/images/top-intro-fig2.png) · [Page](https://re-zero-anime.jp/memorysnow/) | `7a9e57b07cd9` |
 | abema | 640 × 239 | [Preview](../../assets/media/special-art/tv-assets-event-sponsd-abema--36354e81f522.webp) | [Original file](https://re-zero-anime.jp/tv/assets/event/sponsd/abema.webp) · [Page](https://re-zero-anime.jp/tv/event/tv3.html) | `36354e81f522` |
 | bandai | 659 × 643 | [Preview](../../assets/media/special-art/tv-assets-event-sponsd-bandai--79e45c214571.webp) | [Original file](https://re-zero-anime.jp/tv/assets/event/sponsd/bandai.webp) · [Page](https://re-zero-anime.jp/tv/event/tv3.html) | `79e45c214571` |

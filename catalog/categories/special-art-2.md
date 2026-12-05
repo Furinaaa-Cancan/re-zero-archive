@@ -1,6 +1,6 @@
 # Special illustrations and event artwork
 
-230 images · Page 2 of 3 · [Image folder](../../assets/media/special-art/) · [All categories](../../README.md)
+236 images · Page 2 of 3 · [Image folder](../../assets/media/special-art/) · [All categories](../../README.md)
 
 [1](special-art.md) · 2 · [3](special-art-3.md)
 

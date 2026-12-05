@@ -1,11 +1,12 @@
 # Game cards
 
-1,051 images · Page 11 of 11 · [Image folder](../../assets/media/cards/) · [All categories](../../README.md)
+1,052 images · Page 11 of 11 · [Image folder](../../assets/media/cards/) · [All categories](../../README.md)
 
 [1](cards.md) · [2](cards-2.md) · [3](cards-3.md) · [4](cards-4.md) · [5](cards-5.md) · [6](cards-6.md) · [7](cards-7.md) · [8](cards-8.md) · [9](cards-9.md) · [10](cards-10.md) · 11
 
 | Title | Dimensions | Image | Source | MD5 prefix |
 | --- | ---: | --- | --- | --- |
+| 雪うさぎとペトラ · RZ/S68-003S | 400 × 559 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s68/rz-s68-003s--4bbead630d66.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s68/rz_s68_003s.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS68-003S) | `4bbead630d66` |
 | 雪まつりへ参戦！ · RZ/S68-050 | 559 × 400 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s68/rz-s68-050--711a7f42ed4b.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s68/rz_s68_050.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS68-050) | `711a7f42ed4b` |
 | 雪まつりへ参戦！ · RZ/S68-050R | 559 × 400 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s68/rz-s68-050r--410242a97560.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s68/rz_s68_050r.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS68-050R) | `410242a97560` |
 | 青色髪のメイド レム · RZ/S46-060 | 400 × 558 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s46/rz-s46-060--a14065338f48.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s46/rz_s46_060.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS46-060) | `a14065338f48` |

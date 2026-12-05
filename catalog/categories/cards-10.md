@@ -1,11 +1,12 @@
 # Game cards
 
-1,051 images · Page 10 of 11 · [Image folder](../../assets/media/cards/) · [All categories](../../README.md)
+1,052 images · Page 10 of 11 · [Image folder](../../assets/media/cards/) · [All categories](../../README.md)
 
 [1](cards.md) · [2](cards-2.md) · [3](cards-3.md) · [4](cards-4.md) · [5](cards-5.md) · [6](cards-6.md) · [7](cards-7.md) · [8](cards-8.md) · [9](cards-9.md) · 10 · [11](cards-11.md)
 
 | Title | Dimensions | Image | Source | MD5 prefix |
 | --- | ---: | --- | --- | --- |
+| 自画自賛 ラム · RZ/S46-044 | 400 × 558 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s46/rz-s46-044--5c2bc74c923f.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s46/rz_s46_044.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS46-044) | `5c2bc74c923f` |
 | 舐めプの末路 レグルス · RZ/S132-057 | 460 × 643 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s132/rz-s132-057--a3f1ffdd556f.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s132/rz_s132_057.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS132-057) | `a3f1ffdd556f` |
 | 舐めプの末路 レグルス · RZ/S132-057S | 460 × 643 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s132/rz-s132-057s--b9294deb61d7.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s132/rz_s132_057s.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS132-057S) | `b9294deb61d7` |
 | 花嫁からの絶縁状 エミリア · RZ/S132-092 | 460 × 643 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s132/rz-s132-092--a0c0f0038c39.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s132/rz_s132_092.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS132-092) | `a0c0f0038c39` |
@@ -105,4 +106,3 @@
 | 隠せぬ苛立ち レグルス · RZ/S132-047S | 460 × 643 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s132/rz-s132-047s--4177a5ae29d9.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s132/rz_s132_047s.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS132-047S) | `4177a5ae29d9` |
 | 雪うさぎ · RZ/S68-001 | 400 × 559 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s68/rz-s68-001--3cca7dd410e5.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s68/rz_s68_001.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS68-001) | `3cca7dd410e5` |
 | 雪うさぎとペトラ · RZ/S68-003 | 400 × 559 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s68/rz-s68-003--e123bbdcd58a.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s68/rz_s68_003.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS68-003) | `e123bbdcd58a` |
-| 雪うさぎとペトラ · RZ/S68-003S | 400 × 559 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s68/rz-s68-003s--4bbead630d66.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s68/rz_s68_003s.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS68-003S) | `4bbead630d66` |

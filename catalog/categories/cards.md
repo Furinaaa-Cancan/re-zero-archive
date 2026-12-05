@@ -1,6 +1,6 @@
 # Game cards
 
-1,051 images · Page 1 of 11 · [Image folder](../../assets/media/cards/) · [All categories](../../README.md)
+1,052 images · Page 1 of 11 · [Image folder](../../assets/media/cards/) · [All categories](../../README.md)
 
 1 · [2](cards-2.md) · [3](cards-3.md) · [4](cards-4.md) · [5](cards-5.md) · [6](cards-6.md) · [7](cards-7.md) · [8](cards-8.md) · [9](cards-9.md) · [10](cards-10.md) · [11](cards-11.md)
 
@@ -16,6 +16,7 @@
 | Happy Christmas ラム · RZ/S116-047S | 400 × 559 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s116/rz-s116-047s--ea4240310270.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s116/rz_s116_047s.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS116-047S) | `ea4240310270` |
 | Happy Christmas レム · RZ/S116-081 | 400 × 559 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s116/rz-s116-081--3d7635c9b141.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s116/rz_s116_081.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS116-081) | `3d7635c9b141` |
 | Happy Christmas レム · RZ/S116-081S | 400 × 559 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s116/rz-s116-081s--8a9f7927c389.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s116/rz_s116_081s.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS116-081S) | `8a9f7927c389` |
+| Monster Strike · collaboration Striker Card preview | 660 × 430 | [Preview](../../assets/media/cards/monster-strike/sigreubq20261008b--406a850cb857.png) | [Original file](https://www.monster-strike.com/assets_mt/upload/SigReuBq20261008b.png) · [Page](https://www.monster-strike.com/news/20260926_1.html) | `406a850cb857` |
 | SDエミリア · RZ/S55-104 | 400 × 559 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s55/rz-s55-104--baba4017a79e.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s55/rz_s55_104.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS55-104) | `baba4017a79e` |
 | SDフェルト · RZ/S55-101 | 400 × 559 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s55/rz-s55-101--c24fca74ea1a.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s55/rz_s55_101.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS55-101) | `c24fca74ea1a` |
 | SDベアトリス · RZ/S55-103 | 400 × 559 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s55/rz-s55-103--a0ffd47928b4.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s55/rz_s55_103.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS55-103) | `a0ffd47928b4` |
@@ -105,4 +106,3 @@
 | お勉強 ラム · RZ/S55-030 | 400 × 559 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s55/rz-s55-030--9597df8a3bb5.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s55/rz_s55_030.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS55-030) | `9597df8a3bb5` |
 | お見送り エミリア · RZ/S55-079 | 400 × 559 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s55/rz-s55-079--944a5d91ce4d.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s55/rz_s55_079.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS55-079) | `944a5d91ce4d` |
 | かけがえのない友情 オットー · RZ/S116-093 | 400 × 559 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s116/rz-s116-093--5549b253c325.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s116/rz_s116_093.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS116-093) | `5549b253c325` |
-| かけがえのない友情 オットー · RZ/S116-093S | 400 × 559 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s116/rz-s116-093s--e2966b29b52c.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s116/rz_s116_093s.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS116-093S) | `e2966b29b52c` |

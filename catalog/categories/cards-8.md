@@ -1,11 +1,12 @@
 # Game cards
 
-1,051 images · Page 8 of 11 · [Image folder](../../assets/media/cards/) · [All categories](../../README.md)
+1,052 images · Page 8 of 11 · [Image folder](../../assets/media/cards/) · [All categories](../../README.md)
 
 [1](cards.md) · [2](cards-2.md) · [3](cards-3.md) · [4](cards-4.md) · [5](cards-5.md) · [6](cards-6.md) · [7](cards-7.md) · 8 · [9](cards-9.md) · [10](cards-10.md) · [11](cards-11.md)
 
 | Title | Dimensions | Image | Source | MD5 prefix |
 | --- | ---: | --- | --- | --- |
+| 未来をうたおう、君と一緒に エミリア · RZ/S116-026SP | 400 × 559 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s116/rz-s116-026sp--f8568e7bb24a.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s116/rz_s116_026sp.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS116-026SP) | `f8568e7bb24a` |
 | 村への訪問 エミリア · RZ/SE35-26 | 400 × 559 | [Preview](../../assets/media/cards/weiss-schwarz/rz-se35/rz-se35-26--f89ea449c2c5.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_se35/rz_se35_26.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FSE35-26) | `f89ea449c2c5` |
 | 桃色髪のメイド ラム · RZ/S46-030 | 400 × 558 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s46/rz-s46-030--60cf43bd9123.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s46/rz_s46_030.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS46-030) | `60cf43bd9123` |
 | 桃色髪のメイド ラム · RZ/S46-030SP | 400 × 558 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s46/rz-s46-030sp--bd53e09869d3.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s46/rz_s46_030sp.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS46-030SP) | `bd53e09869d3` |
@@ -105,4 +106,3 @@
 | 異世界常夏生活 ラム · RZ/S55-027 | 400 × 559 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s55/rz-s55-027--8492d396dc3f.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s55/rz_s55_027.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS55-027) | `8492d396dc3f` |
 | 異世界常夏生活 ラム · RZ/S55-027SP | 400 × 559 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s55/rz-s55-027sp--ba5394e98fb3.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s55/rz_s55_027sp.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS55-027SP) | `ba5394e98fb3` |
 | 異世界常夏生活 レム · RZ/S55-060 | 400 × 559 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s55/rz-s55-060--5e7b4d7cf2b7.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s55/rz_s55_060.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS55-060) | `5e7b4d7cf2b7` |
-| 異世界常夏生活 レム · RZ/S55-060SP | 400 × 559 | [Preview](../../assets/media/cards/weiss-schwarz/rz-s55/rz-s55-060sp--4b05a528fc6b.png) | [Original file](https://ws-tcg.com/wordpress/wp-content/images/cardlist/r/rz_s55/rz_s55_060sp.png) · [Page](https://ws-tcg.com/cardlist/?cardno=RZ%2FS55-060SP) | `4b05a528fc6b` |
